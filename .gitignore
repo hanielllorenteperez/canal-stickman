@@ -1,0 +1,8 @@
+node_modules/
+.cache/
+.remotion/
+salida/
+fotos/
+*.log
+__pycache__/
+.env

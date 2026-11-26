@@ -1,0 +1,238 @@
+{
+ "voz": "es-ES-AlvaroNeural",
+ "ritmo": "-4%",
+ "escenas": [
+  {
+   "escena": "s1",
+   "texto": "Son las once y cuarenta de la noche. Estás en medio del océano Atlántico. Bajo tus pies, algo cruje. Casi nadie le da importancia."
+  },
+  {
+   "escena": "s1",
+   "texto": "Pero en dos horas y cuarenta minutos, el barco más famoso del mundo estará en el fondo del mar."
+  },
+  {
+   "escena": "s1",
+   "texto": "A bordo hay unas dos mil doscientas personas. Solo unas setecientas verán el amanecer."
+  },
+  {
+   "escena": "s1",
+   "texto": "La pregunta es sencilla: ¿serías una de ellas?"
+  },
+  {
+   "escena": "s2",
+   "texto": "Diez de abril de mil novecientos doce. Puerto de Southampton, en Inglaterra. Delante de ti está el Titanic, rumbo a Nueva York. Es su primer viaje."
+  },
+  {
+   "escena": "s2",
+   "texto": "Es enorme. Cuatro chimeneas. Una gran escalera. Comedores que parecen palacios."
+  },
+  {
+   "escena": "s2",
+   "texto": "Pero tu experiencia dependerá de una cosa: el billete que tengas en la mano."
+  },
+  {
+   "escena": "s2",
+   "texto": "En primera clase viajan millonarios. En segunda, profesores, comerciantes, familias. En tercera, cientos de emigrantes que buscan una vida nueva."
+  },
+  {
+   "escena": "s2",
+   "texto": "Guarda ese billete. Esta noche va a pesar más de lo que imaginas."
+  },
+  {
+   "escena": "s2",
+   "texto": "Y hay otro detalle que casi nadie mira. En la cubierta hay veinte botes salvavidas. Caben en ellos unas mil ciento setenta y ocho personas. A bordo sois muchas más."
+  },
+  {
+   "escena": "s2",
+   "texto": "¿Y era ilegal? No. La ley de la época exigía todavía menos."
+  },
+  {
+   "escena": "s3",
+   "texto": "Catorce de abril. Cuarto día completo en el mar."
+  },
+  {
+   "escena": "s3",
+   "texto": "Durante el día, la radio recibe varios avisos de otros barcos. Todos dicen casi lo mismo: hay hielo delante. Icebergs. Grandes campos de hielo."
+  },
+  {
+   "escena": "s3",
+   "texto": "El Titanic no reduce la velocidad. Navega a unos veintidós nudos, cerca de cuarenta kilómetros por hora."
+  },
+  {
+   "escena": "s3",
+   "texto": "La noche es clara y helada. No hay luna. El mar está tan quieto que parece un espejo. Y eso es un problema: sin olas rompiendo contra su base, un iceberg es mucho más difícil de ver."
+  },
+  {
+   "escena": "s3",
+   "texto": "Arriba, en la cofa, dos vigías miran la oscuridad. No tienen prismáticos."
+  },
+  {
+   "escena": "s4",
+   "texto": "Once y treinta y nueve. El vigía Frederick Fleet ve una sombra. Toca la campana tres veces. Coge el teléfono y grita: ¡iceberg al frente!"
+  },
+  {
+   "escena": "s4",
+   "texto": "El barco intenta girar. Demasiado tarde."
+  },
+  {
+   "escena": "s4",
+   "texto": "El hielo roza el costado derecho durante unos segundos. No hay una gran explosión. Muchos apenas lo notan."
+  },
+  {
+   "escena": "s4",
+   "texto": "Pero abajo está entrando el agua."
+  },
+  {
+   "escena": "s4",
+   "texto": "El casco está dividido en dieciséis compartimentos. El Titanic podía seguir a flote con dos inundados. Esta noche se han abierto al menos cinco."
+  },
+  {
+   "escena": "s4",
+   "texto": "El diseñador del barco, Thomas Andrews, está a bordo. Hace sus cálculos. Y le dice al capitán que el barco está condenado."
+  },
+  {
+   "escena": "s5",
+   "texto": "Tú estás en tu camarote. Hace frío fuera. Dentro hay luz y calor. Todo parece normal."
+  },
+  {
+   "escena": "s5",
+   "texto": "Primer consejo para sobrevivir: levántate. Abrígate con todo lo que tengas. Ponte el chaleco salvavidas. Y sube."
+  },
+  {
+   "escena": "s5",
+   "texto": "Si viajas en tercera clase, esto es mucho más difícil. Estás lejos de los botes, entre pasillos y escaleras."
+  },
+  {
+   "escena": "s5",
+   "texto": "Mientras tanto, los radiotelegrafistas piden ayuda sin parar. C, Q, D. S, O, S."
+  },
+  {
+   "escena": "s6",
+   "texto": "Doce y cuarenta y cinco. Baja el primer bote. Tiene sitio para sesenta y cinco personas."
+  },
+  {
+   "escena": "s6",
+   "texto": "Lleva unas veintiocho."
+  },
+  {
+   "escena": "s6",
+   "texto": "¿Por qué? Porque casi nadie cree todavía que el barco se hunda. Bajar de noche a un mar helado, en una barca pequeña, parece mucho más peligroso que quedarse en un gigante iluminado."
+  },
+  {
+   "escena": "s6",
+   "texto": "Segundo consejo: si te ofrecen un sitio, no lo pienses."
+  },
+  {
+   "escena": "s6",
+   "texto": "La orden es mujeres y niños primero. Y las cifras lo muestran."
+  },
+  {
+   "escena": "s6",
+   "texto": "Si eres una mujer de primera clase, tienes un noventa y siete por ciento de posibilidades de salvarte. Si eres una mujer de tercera, más o menos la mitad."
+  },
+  {
+   "escena": "s6",
+   "texto": "Si eres un hombre de primera, una de cada tres. De tercera, trece de cada cien. Y de segunda, apenas ocho."
+  },
+  {
+   "escena": "s6",
+   "texto": "Piensa en tu billete. ¿Cuál era tu número?"
+  },
+  {
+   "escena": "s7",
+   "texto": "Desde la cubierta se ven unas luces a lo lejos. Un barco."
+  },
+  {
+   "escena": "s7",
+   "texto": "Desde el Titanic lanzan cohetes blancos. Uno, otro, otro. Ocho en total."
+  },
+  {
+   "escena": "s7",
+   "texto": "Cerca está el Californian, parado por el hielo. Algunos de sus tripulantes ven los cohetes. Pero su radio está apagada, porque el operador se ha ido a dormir. Y el barco no acude."
+  },
+  {
+   "escena": "s7",
+   "texto": "Otro barco sí ha oído la llamada: el Carpathia. Da la vuelta y avanza a toda máquina. Pero tardará horas."
+  },
+  {
+   "escena": "s7",
+   "texto": "Y el Titanic no tiene horas."
+  },
+  {
+   "escena": "s8",
+   "texto": "En medio del miedo, suena música. Los músicos del barco tocan para calmar a la gente."
+  },
+  {
+   "escena": "s8",
+   "texto": "Se ha contado muchas veces cuál fue su última canción. La verdad es que los testigos no se ponen de acuerdo."
+  },
+  {
+   "escena": "s8",
+   "texto": "La proa ya está bajo el agua. La cubierta se inclina cada vez más. Quedan pocos botes. Ahora todos quieren subir."
+  },
+  {
+   "escena": "s9",
+   "texto": "Las luces se apagan. El casco se parte. Y a las dos y veinte de la madrugada, el Titanic desaparece."
+  },
+  {
+   "escena": "s9",
+   "texto": "Si no estás en un bote, estás en el agua. A dos grados bajo cero."
+  },
+  {
+   "escena": "s9",
+   "texto": "El primer peligro no es lo que crees. El golpe de frío te corta la respiración. El corazón se dispara. No puedes controlar el cuerpo. Casi todos los que cayeron al agua murieron en un plazo de quince a treinta minutos."
+  },
+  {
+   "escena": "s9",
+   "texto": "Tercer consejo: sal del agua como sea. Sube a lo que flote."
+  },
+  {
+   "escena": "s9",
+   "texto": "Eso hicieron varios hombres con un bote que había quedado boca abajo. Aguantaron encima de él, en la oscuridad, intentando no caerse."
+  },
+  {
+   "escena": "s9",
+   "texto": "¿Y los botes con sitios libres? Muchos no volvieron, por miedo a que los desesperados los volcaran. Solo uno regresó por su cuenta a buscar supervivientes. Encontró a cuatro personas con vida. Una de ellas murió poco después."
+  },
+  {
+   "escena": "s10",
+   "texto": "Hay una historia que parece inventada. Charles Joughin, jefe de panaderos del barco, bebió algo de licor, tiró sillas al agua para que sirvieran de flotadores y aguantó en el barco hasta el final."
+  },
+  {
+   "escena": "s10",
+   "texto": "Él contó que pasó unas dos horas en el agua helada, y que la bebida le quitó el frío."
+  },
+  {
+   "escena": "s10",
+   "texto": "Sobrevivió, eso es cierto. Pero hoy se duda mucho de esas dos horas. Y no lo imites: el alcohol hace que el cuerpo pierda calor más deprisa."
+  },
+  {
+   "escena": "s11",
+   "texto": "Hacia las cuatro de la mañana aparece el Carpathia. Recoge, bote a bote, a unas setecientas personas."
+  },
+  {
+   "escena": "s11",
+   "texto": "Unas mil quinientas no volvieron."
+  },
+  {
+   "escena": "s11",
+   "texto": "Después de aquella noche cambiaron las normas. En mil novecientos catorce se firmó un convenio internacional para la seguridad en el mar. Botes para todos, simulacros y radios atentas también de noche."
+  },
+  {
+   "escena": "s12",
+   "texto": "Repasemos. Para tener una oportunidad necesitabas levantarte pronto, llegar a la cubierta, aceptar un sitio en un bote y no caer al agua."
+  },
+  {
+   "escena": "s12",
+   "texto": "Pero seamos sinceros: no todo dependía de ti. Dependía de tu clase, de si eras hombre o mujer, del lado del barco al que fuiste y de la suerte."
+  },
+  {
+   "escena": "s12",
+   "texto": "Ahora dime: con un billete de tercera en la mano, ¿habrías llegado al amanecer?"
+  },
+  {
+   "escena": "s12",
+   "texto": "Escríbelo abajo. Y dime qué noche de la historia quieres que sobrevivamos la próxima vez."
+  }
+ ]
+}

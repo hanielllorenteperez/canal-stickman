@@ -1,0 +1,14 @@
+{
+  "voz": "es-ES-AlvaroNeural",
+  "ritmo": "-4%",
+  "escenas": [
+    { "escena": "gancho", "texto": "¿Sobrevivirías una sola noche en la Edad de Hielo?" },
+    { "escena": "frio", "texto": "Hace veinte mil años, en buena parte de Europa, el invierno podía bajar de veinte grados bajo cero." },
+    { "escena": "tiembla", "texto": "Tú llegas con tu ropa de hoy. Muy pronto empiezas a temblar: tu cuerpo intenta fabricar calor." },
+    { "escena": "agua", "texto": "Y si te mojas, es mucho peor. El agua conduce el calor unas veinticinco veces mejor que el aire." },
+    { "escena": "coser", "texto": "Tus antepasados lo sabían. Cosían pieles con agujas de hueso, en capas y bien ajustadas." },
+    { "escena": "fuego", "texto": "Y cuidaban el fuego como si fuera su vida. Porque lo era." },
+    { "escena": "mamut", "texto": "En algunos lugares, hasta levantaban refugios con huesos de mamut." },
+    { "escena": "final", "texto": "Entonces, dime: ¿tú habrías llegado al amanecer?" }
+  ]
+}
