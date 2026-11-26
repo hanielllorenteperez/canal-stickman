@@ -35,9 +35,9 @@ jobs:
           NOMBRE=$(tr -d '[:space:]' < montar.txt)
           npx remotion render src/index.tsx "$NOMBRE" "salida/$NOMBRE.mp4" --concurrency=100%
 
-      - name: Guardar el vídeo para descargar (30 días)
+      - name: Guardar el vídeo para descargar (7 días)
         uses: actions/upload-artifact@v4
         with:
           name: video
           path: salida/*.mp4
-          retention-days: 30
+          retention-days: 7
