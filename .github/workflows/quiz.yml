@@ -87,7 +87,7 @@ jobs:
           for N in ${{ steps.elegir.outputs.lista }}; do
             echo "::group::$N"
             if python quiz_voz.py "quiz/hoy/$N.json" && \
-               npx remotion render src/index.tsx QuizAuto "salida/$N.mp4" --props="public/quiz/$N/props.json" --concurrency=100% --log=warn; then
+               npx remotion render src/quiz/raiz.tsx QuizAuto "salida/$N.mp4" --props="public/quiz/$N/props.json" --concurrency=100% --log=warn; then
               ls -la "salida/$N.mp4"
             else
               echo "::warning::Falló el montaje de $N"
