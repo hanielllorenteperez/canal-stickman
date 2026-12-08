@@ -1,6 +1,6 @@
 {
- "_nota": "activa=false: la fábrica diaria NO sube nada hasta que Haniel dé el sí. horas_utc = cuándo se hace público cada Short (UTC; España = +1, México = -6, Argentina = -3).",
- "activa": false,
+ "_nota": "activa=true desde el 08/12/2026 (sí de Haniel). Poner false para apagarla. horas_utc = cuándo se hace público cada Short (UTC; España = +1, México = -6, Argentina = -3).",
+ "activa": true,
  "por_dia": 6,
  "modo": "programado",
  "horas_utc": ["12:00", "15:00", "18:00", "21:00", "00:00", "03:00"]
