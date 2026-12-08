@@ -127,7 +127,7 @@ jobs:
           echo "" >> ESTADO-BOT.md
           echo "### $(date -u '+%Y-%m-%d %H:%M') UTC · pedidos ${{ steps.plan.outputs.cuantos }} · montados $HECHOS · subida: ${{ steps.plan.outputs.subir }} · [run]($RUN)" >> ESTADO-BOT.md
           [ -f salida/subidos.txt ] && cat salida/subidos.txt >> ESTADO-BOT.md || echo "- (nada subido)" >> ESTADO-BOT.md
-          git add ESTADO-BOT.md quiz/estado-bot.json 2>/dev/null || true
+          git add ESTADO-BOT.md; [ -f quiz/estado-bot.json ] && git add quiz/estado-bot.json || true
           if git diff --cached --quiet; then echo "Libreta sin cambios."; exit 0; fi
           git commit -q -m "Libreta del bot del quiz"
           for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
