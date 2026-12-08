@@ -43,18 +43,18 @@ export const PortadaQuiz: React.FC = () => {
     <AbsoluteFill style={{ background: FONDO }}>
       <Fuente />
       {/* zona segura central 1235×338 (se ve en todos los aparatos) */}
-      <div style={{ position: "absolute", left: 406, top: 407, width: 1235, height: 338, display: "flex", alignItems: "center", gap: 40 }}>
-        <svg width={260} height={338} style={{ flexShrink: 0 }}>
-          <Palo x={130} y={330} t={0.72} cara="feliz" pose={{ bi: [-20, -8], bd: [110, 160], pi: [-12, -6], pd: [12, 6] }} />
+      <div style={{ position: "absolute", left: 406, top: 407, width: 1235, height: 338, display: "flex", alignItems: "center", justifyContent: "center", gap: 24 }}>
+        <svg width={190} height={338} style={{ flexShrink: 0 }}>
+          <Palo x={95} y={330} t={0.62} cara="feliz" pose={{ bi: [-20, -8], bd: [110, 160], pi: [-12, -6], pd: [12, 6] }} />
         </svg>
         <div style={{ display: "flex", flexDirection: "column", gap: 14 }}>
           <div style={{ display: "flex", alignItems: "center", gap: 26 }}>
-            <Bandera w={130} />
-            <div style={{ fontFamily: FUENTE, fontWeight: 700, fontSize: 92, whiteSpace: "nowrap", color: "#fff", WebkitTextStroke: `10px ${TINTA}`, paintOrder: "stroke fill", lineHeight: 1 }}>
+            <Bandera w={96} />
+            <div style={{ fontFamily: FUENTE, fontWeight: 700, fontSize: 74, whiteSpace: "nowrap", color: "#fff", WebkitTextStroke: `9px ${TINTA}`, paintOrder: "stroke fill", lineHeight: 1 }}>
               ¿Lo sabes en <span style={{ color: "#ffd23f" }}>Inglés?</span>
             </div>
           </div>
-          <div style={{ fontFamily: FUENTE, fontWeight: 700, fontSize: 46, whiteSpace: "nowrap", color: TINTA, background: "#fff", border: `7px solid ${TINTA}`, borderRadius: 999, padding: "6px 30px", alignSelf: "flex-start" }}>
+          <div style={{ fontFamily: FUENTE, fontWeight: 700, fontSize: 38, whiteSpace: "nowrap", color: TINTA, background: "#fff", border: `7px solid ${TINTA}`, borderRadius: 999, padding: "6px 30px", alignSelf: "flex-start" }}>
             Una palabra nueva en cada Short
           </div>
         </div>

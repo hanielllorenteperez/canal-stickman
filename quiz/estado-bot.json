@@ -2,10 +2,15 @@
  "ciclo": 1,
  "usadas": [
   "bell",
+  "broom",
+  "hammer",
   "headphones",
   "maracas",
   "radio",
-  "speaker"
+  "scissors",
+  "socks",
+  "speaker",
+  "umbrella"
  ],
  "shorts": [
   {
@@ -21,8 +26,24 @@
    ],
    "titulo": "Quiz de inglés: música 🇺🇸 ¿Aciertas las 5? #shorts",
    "url": "https://youtube.com/shorts/MAaKrB05TG8",
-   "modo": "privado",
+   "modo": "privado → publicado a mano 08/12",
    "publica": null
+  },
+  {
+   "nombre": "muestra-1",
+   "fecha": "2026-12-08T20:10:00.000Z",
+   "tema": "mezcla",
+   "palabras": [
+    "Umbrella",
+    "Scissors",
+    "Hammer",
+    "Broom",
+    "Socks"
+   ],
+   "titulo": "¿Sabes decir estas 5 cosas en inglés? 🇺🇸 #shorts",
+   "url": "https://youtube.com/shorts/ZJyAmIOn43A",
+   "modo": "a mano",
+   "publica": "2026-12-09T00:15:00.000Z"
   }
  ]
 }
