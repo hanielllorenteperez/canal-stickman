@@ -38,7 +38,7 @@ export const LogoQuiz: React.FC = () => (
 );
 
 export const PortadaQuiz: React.FC = () => {
-  const objs = ["umbrella", "scissors", "hammer", "broom", "socks", "key", "teapot"];
+  const objs = ["umbrella", "scissors", "", "broom", "socks", "key", "teapot"]; // hueco 3: martillo quitado (08/12, Haniel)
   return (
     <AbsoluteFill style={{ background: FONDO }}>
       <Fuente />
@@ -61,6 +61,7 @@ export const PortadaQuiz: React.FC = () => {
       </div>
       {/* objetos flotando fuera de la zona segura (se ven en TV/ordenador) */}
       {objs.map((o, i) => {
+        if (!o) return null;
         const izq = i % 2 === 0;
         const x = izq ? 60 + (i % 3) * 120 : 1700 + (i % 3) * 90;
         const y = 120 + i * 130;
