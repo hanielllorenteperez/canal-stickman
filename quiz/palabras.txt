@@ -1,0 +1,553 @@
+# Lista de palabras del concurso «¿Lo sabes en Inglés?»
+# Una por línea:  tema | español | inglés | cómo suena (para hispanohablantes) | dibujo de Microsoft Fluent Emoji (MIT)
+# La sílaba fuerte va en MAYÚSCULAS. Se pueden añadir líneas nuevas cuando se quiera: la fábrica las usa solas.
+# Temas (frase que dice Palo al empezar):
+@frutas | frutas | estas cinco frutas
+@verduras | verduras | estas cinco verduras
+@comida | comida | estas cinco comidas
+@cocina | la cocina | estas cinco cosas de la cocina
+@casa | la casa | estas cinco cosas de casa
+@bano | el baño | estas cinco cosas del baño
+@ropa | ropa | estas cinco cosas para vestir
+@cuerpo | el cuerpo | estas cinco partes del cuerpo
+@granja | la granja | estos cinco animales de la granja
+@salvajes | animales salvajes | estos cinco animales salvajes
+@mar | el mar | estos cinco animales del mar
+@bichos | bichos | estos cinco bichos
+@escuela | el colegio | estas cinco cosas del colegio
+@herramientas | herramientas | estas cinco herramientas
+@transporte | transportes | estos cinco medios de transporte
+@musica | música | estas cinco cosas de música
+@deportes | deportes | estas cinco cosas de deporte
+@naturaleza | la naturaleza | estas cinco cosas de la naturaleza
+@juegos | juegos y fiestas | estas cinco cosas para jugar
+@tecnologia | tecnología | estas cinco cosas de tecnología
+@lugares | lugares | estos cinco lugares
+@viaje | viajes | estas cinco cosas de viaje
+@salud | el médico | estas cinco cosas del médico
+@mezcla | mezcla | estas cinco cosas
+
+frutas | manzana | Apple | Á-pel | Red apple
+frutas | plátano | Banana | ba-NÁ-na | Banana
+frutas | uvas | Grapes | greips | Grapes
+frutas | fresa | Strawberry | STRÓ-be-ri | Strawberry
+frutas | cerezas | Cherries | CHÉ-ris | Cherries
+frutas | piña | Pineapple | PÁI-na-pel | Pineapple
+frutas | sandía | Watermelon | GUÓ-ter-me-lon | Watermelon
+frutas | limón | Lemon | LÉ-mon | Lemon
+frutas | lima | Lime | láim | Lime
+frutas | pera | Pear | per | Pear
+frutas | melocotón | Peach | piich | Peach
+frutas | coco | Coconut | KÓU-ko-nat | Coconut
+frutas | melón | Melon | MÉ-lon | Melon
+frutas | arándanos | Blueberries | BLÚ-be-ris | Blueberries
+frutas | aguacate | Avocado | a-vo-KÁ-dou | Avocado
+frutas | aceituna | Olive | Ó-liv | Olive
+frutas | manzana verde | Green apple | grin Á-pel | Green apple
+frutas | castaña | Chestnut | CHÉS-nat | Chestnut
+frutas | cacahuetes | Peanuts | PÍ-nats | Peanuts
+frutas | mandarina | Tangerine | tan-ye-RÍN | Tangerine
+
+verduras | zanahoria | Carrot | KÁ-rrot | Carrot
+verduras | tomate | Tomato | to-MÉI-tou | Tomato
+verduras | patata | Potato | po-TÉI-tou | Potato
+verduras | cebolla | Onion | Á-nion | Onion
+verduras | ajo | Garlic | GÁR-lik | Garlic
+verduras | brócoli | Broccoli | BRÓ-ko-li | Broccoli
+verduras | pepino | Cucumber | KIÚ-kam-ber | Cucumber
+verduras | berenjena | Eggplant | ÉG-plant | Eggplant
+verduras | pimiento | Pepper | PÉ-per | Bell pepper
+verduras | guindilla | Chili pepper | CHÍ-li PÉ-per | Hot pepper
+verduras | maíz | Corn | korn | Ear of corn
+verduras | lechuga | Lettuce | LÉ-tis | Leafy green
+verduras | guisantes | Peas | piis | Pea pod
+verduras | jengibre | Ginger | YÍN-yer | Ginger root
+verduras | boniato | Sweet potato | suit po-TÉI-tou | Roasted sweet potato
+verduras | judías | Beans | biins | Beans
+verduras | ensalada | Salad | SÁ-lad | Green salad
+verduras | champiñón | Mushroom | MÁSH-rum | Brown mushroom
+
+comida | pan | Bread | bred | Bread
+comida | queso | Cheese | chiis | Cheese wedge
+comida | huevo | Egg | eg | Egg
+comida | hamburguesa | Hamburger | JÁM-bur-guer | Hamburger
+comida | patatas fritas | French fries | french fráis | French fries
+comida | perrito caliente | Hot dog | jot dog | Hot dog
+comida | palomitas | Popcorn | PÓP-korn | Popcorn
+comida | galleta | Cookie | KÚ-ki | Cookie
+comida | tarta de cumpleaños | Birthday cake | BÉRZ-dei keik | Birthday cake
+comida | magdalena | Cupcake | KÁP-keik | Cupcake
+comida | rosquilla | Doughnut | DÓU-nat | Doughnut
+comida | helado | Ice cream | áis kriim | Ice cream
+comida | caramelo | Candy | KÁN-di | Candy
+comida | piruleta | Lollipop | LÓ-li-pop | Lollipop
+comida | miel | Honey | JÁ-ni | Honey pot
+comida | mantequilla | Butter | BÁ-ter | Butter
+comida | leche | Milk | milk | Glass of milk
+comida | arroz | Rice | rais | Cooked rice
+comida | espaguetis | Spaghetti | spa-GUÉ-ti | Spaghetti
+comida | tortitas | Pancakes | PÁN-keiks | Pancakes
+comida | gofre | Waffle | GUÓ-fel | Waffle
+comida | beicon | Bacon | BÉI-kon | Bacon
+comida | sal | Salt | solt | Salt
+comida | muslo de pollo | Chicken leg | CHÍ-ken leg | Poultry leg
+comida | filete | Steak | steik | Cut of meat
+comida | tarta | Pie | pai | Pie
+comida | chocolatina | Chocolate bar | CHÓ-ko-let bar | Chocolate bar
+comida | café | Coffee | KÓ-fi | Hot beverage
+comida | zumo | Juice | yuus | Beverage box
+comida | pastel | Cake | keik | Shortcake
+comida | sándwich | Sandwich | SÁND-uich | Sandwich
+comida | cereales | Cereal | SÍ-rial | Bowl with spoon
+
+cocina | tetera | Teapot | TÍ-pot | Teapot
+cocina | cuchara | Spoon | spuun | Spoon
+cocina | cuchillo | Knife | naif | Kitchen knife
+cocina | cubiertos | Cutlery | KÁT-le-ri | Fork and knife
+cocina | taza | Cup | kap | Teacup without handle
+cocina | vaso | Glass | glas | Tumbler glass
+cocina | copa de vino | Wine glass | uáin glas | Wine glass
+cocina | tarro | Jar | yar | Jar
+cocina | plato | Plate | pleit | Fork and knife with plate
+cocina | sartén | Frying pan | FRÁI-ing pan | Cooking
+cocina | olla | Pot | pot | Pot of food
+cocina | palillos | Chopsticks | CHÓP-stiks | Chopsticks
+cocina | fiambrera | Lunch box | lanch boks | Bento box
+cocina | lata | Can | kan | Canned food
+cocina | cesta | Basket | BÁS-ket | Basket
+cocina | biberón | Baby bottle | BÉI-bi BÓ-tel | Baby bottle
+
+casa | casa | House | jaus | House
+casa | puerta | Door | dor | Door
+casa | ventana | Window | UÍN-dou | Window
+casa | cama | Bed | bed | Bed
+casa | silla | Chair | cher | Chair
+casa | sofá | Couch | kauch | Couch and lamp
+casa | espejo | Mirror | MÍ-rror | Mirror
+casa | llave | Key | kii | Key
+casa | vela | Candle | KÁN-del | Candle
+casa | bombilla | Light bulb | lait balb | Light bulb
+casa | escoba | Broom | bruum | Broom
+casa | cubo | Bucket | BÁ-ket | Bucket
+casa | despertador | Alarm clock | a-LÁRM klok | Alarm clock
+casa | cuadro | Picture | PÍK-cher | Framed picture
+casa | papelera | Trash can | trash kan | Wastebasket
+casa | planta | Plant | plant | Potted plant
+casa | caja | Box | boks | Package
+casa | regalo | Gift | guift | Wrapped gift
+casa | linterna | Flashlight | FLÁSH-lait | Flashlight
+casa | pila | Battery | BÁ-te-ri | Battery
+casa | enchufe | Plug | plag | Electric plug
+casa | candado | Lock | lok | Locked
+casa | leña | Wood | gud | Wood
+casa | reloj | Watch | uoch | Watch
+casa | reloj de arena | Hourglass | ÁUR-glas | Hourglass done
+casa | hilo | Thread | zred | Thread
+casa | aguja | Needle | NÍ-del | Sewing needle
+casa | imperdible | Safety pin | SÉIF-ti pin | Safety pin
+casa | ovillo de lana | Yarn | yarn | Yarn
+casa | ascensor | Elevator | É-le-vei-ter | Elevator
+
+bano | bañera | Bathtub | BÁZ-tab | Bathtub
+bano | ducha | Shower | SHÁ-uer | Shower
+bano | jabón | Soap | soup | Soap
+bano | esponja | Sponge | spanch | Sponge
+bano | cepillo de dientes | Toothbrush | TÚZ-brash | Toothbrush
+bano | váter | Toilet | TÓI-let | Toilet
+bano | desatascador | Plunger | PLÁN-yer | Plunger
+bano | papel higiénico | Toilet paper | TÓI-let PÉI-per | Roll of paper
+bano | cuchilla de afeitar | Razor | RÉI-sor | Razor
+bano | crema | Lotion | LÓU-shon | Lotion bottle
+bano | burbujas | Bubbles | BÁ-bels | Bubbles
+bano | pintalabios | Lipstick | LÍP-stik | Lipstick
+
+ropa | camiseta | T-shirt | TÍ-shert | T-shirt
+ropa | vaqueros | Jeans | yiins | Jeans
+ropa | vestido | Dress | dres | Dress
+ropa | abrigo | Coat | kout | Coat
+ropa | bufanda | Scarf | skarf | Scarf
+ropa | guantes | Gloves | glavs | Gloves
+ropa | calcetines | Socks | soks | Socks
+ropa | corbata | Tie | tai | Necktie
+ropa | gorra | Cap | kap | Billed cap
+ropa | sombrero de copa | Top hat | top jat | Top hat
+ropa | sombrero | Hat | jat | Womans hat
+ropa | bota | Boot | buut | Womans boot
+ropa | bota de montaña | Hiking boot | JÁI-king buut | Hiking boot
+ropa | zapatilla | Sneaker | SNÍ-ker | Running shoe
+ropa | zapato | Shoe | shuu | Mans shoe
+ropa | zapato de tacón | High heel | jai jiil | High-heeled shoe
+ropa | chancla | Flip-flop | FLIP-flop | Thong sandal
+ropa | sandalia | Sandal | SÁN-dal | Womans sandal
+ropa | pantalones cortos | Shorts | shorts | Shorts
+ropa | bañador | Swimsuit | SUÍM-suut | One-piece swimsuit
+ropa | calzoncillos | Underwear | ÁN-der-uer | Briefs
+ropa | blusa | Blouse | blaus | Womans clothes
+ropa | bolso | Handbag | JÁND-bag | Purse
+ropa | mochila | Backpack | BÁK-pak | Backpack
+ropa | maletín | Briefcase | BRÍF-keis | Briefcase
+ropa | gafas | Glasses | GLÁ-ses | Glasses
+ropa | gafas de sol | Sunglasses | SÁN-gla-ses | Sunglasses
+ropa | anillo | Ring | ring | Ring
+ropa | corona | Crown | kraun | Crown
+ropa | bata | Lab coat | lab kout | Lab coat
+ropa | zapatillas de ballet | Ballet shoes | ba-LÉI shuus | Ballet shoes
+ropa | chaleco | Vest | vest | Safety vest
+ropa | casco | Helmet | JÉL-met | Rescue workers helmet
+ropa | birrete | Graduation cap | gra-yu-ÉI-shon kap | Graduation cap
+
+cuerpo | oreja | Ear | íer | Ear
+cuerpo | nariz | Nose | nous | Nose
+cuerpo | ojo | Eye | ai | Eye
+cuerpo | boca | Mouth | mauz | Mouth
+cuerpo | lengua | Tongue | tang | Tongue
+cuerpo | diente | Tooth | tuuz | Tooth
+cuerpo | pierna | Leg | leg | Leg
+cuerpo | pie | Foot | fut | Foot
+cuerpo | cerebro | Brain | brein | Brain
+cuerpo | pulmones | Lungs | langs | Lungs
+cuerpo | corazón | Heart | jart | Anatomical heart
+cuerpo | hueso | Bone | boun | Bone
+cuerpo | músculo | Muscle | MÁ-sel | Flexed biceps
+
+granja | perro | Dog | dog | Dog
+granja | gato | Cat | kat | Cat
+granja | vaca | Cow | kau | Cow
+granja | cerdo | Pig | pig | Pig
+granja | caballo | Horse | jors | Horse
+granja | oveja | Sheep | shiip | Ewe
+granja | cabra | Goat | gout | Goat
+granja | gallina | Chicken | CHÍ-ken | Chicken
+granja | gallo | Rooster | RÚS-ter | Rooster
+granja | pollito | Chick | chik | Baby chick
+granja | pato | Duck | dak | Duck
+granja | pavo | Turkey | TÉR-ki | Turkey
+granja | burro | Donkey | DÓN-ki | Donkey
+granja | conejo | Rabbit | RÁ-bit | Rabbit
+granja | ratón | Mouse | maus | Mouse
+granja | ganso | Goose | guus | Goose
+granja | búfalo | Buffalo | BÁ-fa-lou | Water buffalo
+granja | paloma | Dove | dav | Dove
+granja | pájaro | Bird | berd | Bird
+granja | tractor | Tractor | TRÁK-ter | Tractor
+
+salvajes | león | Lion | LÁI-on | Lion
+salvajes | tigre | Tiger | TÁI-guer | Tiger
+salvajes | elefante | Elephant | É-le-fant | Elephant
+salvajes | jirafa | Giraffe | yi-RÁF | Giraffe
+salvajes | cebra | Zebra | SÍ-bra | Zebra
+salvajes | mono | Monkey | MÁN-ki | Monkey
+salvajes | oso | Bear | ber | Bear
+salvajes | oso polar | Polar bear | PÓU-lar ber | Polar bear
+salvajes | lobo | Wolf | uulf | Wolf
+salvajes | zorro | Fox | foks | Fox
+salvajes | ciervo | Deer | díer | Deer
+salvajes | canguro | Kangaroo | kan-ga-RÚ | Kangaroo
+salvajes | hipopótamo | Hippo | JÍ-pou | Hippopotamus
+salvajes | rinoceronte | Rhino | RÁI-nou | Rhinoceros
+salvajes | camello | Camel | KÁ-mel | Two-hump camel
+salvajes | serpiente | Snake | sneik | Snake
+salvajes | cocodrilo | Crocodile | KRÓ-ko-dail | Crocodile
+salvajes | tortuga | Turtle | TÉR-tel | Turtle
+salvajes | rana | Frog | frog | Frog
+salvajes | lagarto | Lizard | LÍ-sard | Lizard
+salvajes | murciélago | Bat | bat | Bat
+salvajes | búho | Owl | aul | Owl
+salvajes | águila | Eagle | Í-guel | Eagle
+salvajes | loro | Parrot | PÁ-rrot | Parrot
+salvajes | pingüino | Penguin | PÉN-guin | Penguin
+salvajes | flamenco | Flamingo | fla-MÍN-gou | Flamingo
+salvajes | pavo real | Peacock | PÍ-kok | Peacock
+salvajes | cisne | Swan | suon | Swan
+salvajes | erizo | Hedgehog | JÉCH-jog | Hedgehog
+salvajes | ardilla | Chipmunk | CHÍP-mank | Chipmunk
+salvajes | mapache | Raccoon | ra-KÚN | Raccoon
+salvajes | mofeta | Skunk | skank | Skunk
+salvajes | perezoso | Sloth | slouz | Sloth
+salvajes | nutria | Otter | Ó-ter | Otter
+salvajes | castor | Beaver | BÍ-ver | Beaver
+salvajes | tejón | Badger | BÁ-yer | Badger
+salvajes | alce | Moose | muus | Moose
+salvajes | jabalí | Wild boar | uáild bor | Boar
+salvajes | leopardo | Leopard | LÉ-pard | Leopard
+salvajes | gorila | Gorilla | go-RÍ-la | Gorilla
+salvajes | unicornio | Unicorn | IÚ-ni-korn | Unicorn
+salvajes | dragón | Dragon | DRÁ-gon | Dragon
+salvajes | dinosaurio | Dinosaur | DÁI-no-sor | T-rex
+salvajes | mamut | Mammoth | MÁ-moz | Mammoth
+
+mar | pez | Fish | fish | Fish
+mar | tiburón | Shark | shark | Shark
+mar | ballena | Whale | ueil | Whale
+mar | delfín | Dolphin | DÓL-fin | Dolphin
+mar | pulpo | Octopus | ÓK-to-pus | Octopus
+mar | cangrejo | Crab | krab | Crab
+mar | langosta | Lobster | LÓBS-ter | Lobster
+mar | calamar | Squid | skuid | Squid
+mar | medusa | Jellyfish | YÉ-li-fish | Jellyfish
+mar | foca | Seal | siil | Seal
+mar | concha | Shell | shel | Spiral shell
+mar | ostra | Oyster | ÓIS-ter | Oyster
+mar | pez globo | Blowfish | BLÓU-fish | Blowfish
+mar | pez tropical | Tropical fish | TRÓ-pi-kal fish | Tropical fish
+mar | coral | Coral | KÓ-ral | Coral
+
+bichos | hormiga | Ant | ant | Ant
+bichos | abeja | Bee | bii | Honeybee
+bichos | mariposa | Butterfly | BÁ-ter-flai | Butterfly
+bichos | mariquita | Ladybug | LÉI-di-bag | Lady beetle
+bichos | araña | Spider | SPÁI-der | Spider
+bichos | telaraña | Spider web | SPÁI-der ueb | Spider web
+bichos | mosca | Fly | flai | Fly
+bichos | mosquito | Mosquito | mos-KÍ-tou | Mosquito
+bichos | escarabajo | Beetle | BÍ-tel | Beetle
+bichos | grillo | Cricket | KRÍ-ket | Cricket
+bichos | cucaracha | Cockroach | KÓK-rouch | Cockroach
+bichos | gusano | Worm | uorm | Worm
+bichos | escorpión | Scorpion | SKÓR-pion | Scorpion
+bichos | oruga | Caterpillar | KÁ-ter-pi-lar | Bug
+
+escuela | libro | Book | buk | Closed book
+escuela | libros | Books | buks | Books
+escuela | cuaderno | Notebook | NÓUT-buk | Notebook
+escuela | lápiz | Pencil | PÉN-sil | Pencil
+escuela | bolígrafo | Pen | pen | Pen
+escuela | cera | Crayon | KRÉI-on | Crayon
+escuela | regla | Ruler | RÚ-ler | Straight ruler
+escuela | escuadra | Set square | set skuer | Triangular ruler
+escuela | clip | Paperclip | PÉI-per-klip | Paperclip
+escuela | chincheta | Pushpin | PÚSH-pin | Pushpin
+escuela | calendario | Calendar | KÁ-len-dar | Calendar
+escuela | portapapeles | Clipboard | KLÍP-bord | Clipboard
+escuela | sobre | Envelope | ÉN-ve-loup | Envelope
+escuela | buzón | Mailbox | MÉIL-boks | Postbox
+escuela | periódico | Newspaper | NIÚS-pei-per | Newspaper
+escuela | pincel | Paintbrush | PÉINT-brash | Paintbrush
+escuela | lupa | Magnifying glass | MÁG-ni-fai-ing glas | Magnifying glass tilted left
+escuela | microscopio | Microscope | MÁI-kros-koup | Microscope
+escuela | telescopio | Telescope | TÉ-les-koup | Telescope
+escuela | tubo de ensayo | Test tube | test tiub | Test tube
+escuela | mapa | Map | map | World map
+escuela | etiqueta | Label | LÉI-bel | Label
+escuela | pergamino | Scroll | skroul | Scroll
+escuela | recibo | Receipt | ri-SÍIT | Receipt
+escuela | ábaco | Abacus | Á-ba-kus | Abacus
+escuela | archivador | Filing cabinet | FÁI-ling KÁ-bi-net | File cabinet
+
+herramientas | martillo | Hammer | JÁ-mer | Hammer
+herramientas | llave inglesa | Wrench | rench | Wrench
+herramientas | destornillador | Screwdriver | SKRÚ-drai-ver | Screwdriver
+herramientas | sierra | Saw | soo | Carpentry saw
+herramientas | hacha | Axe | aks | Axe
+herramientas | tuerca y tornillo | Nut and bolt | nat and boult | Nut and bolt
+herramientas | engranaje | Gear | guíer | Gear
+herramientas | caja de herramientas | Toolbox | TÚL-boks | Toolbox
+herramientas | pico | Pickaxe | PÍK-aks | Pick
+herramientas | gancho | Hook | juk | Hook
+herramientas | cadena | Chain | chein | Chains
+herramientas | ladrillo | Brick | brik | Brick
+herramientas | nudo | Knot | not | Knot
+herramientas | escalera | Ladder | LÁ-der | Ladder
+herramientas | imán | Magnet | MÁG-net | Magnet
+herramientas | tornillo de banco | Clamp | klamp | Clamp
+herramientas | extintor | Fire extinguisher | FÁI-er eks-TÍN-gui-sher | Fire extinguisher
+
+transporte | coche | Car | kar | Automobile
+transporte | autobús | Bus | bas | Bus
+transporte | camión | Truck | trak | Delivery truck
+transporte | bicicleta | Bicycle | BÁI-si-kel | Bicycle
+transporte | moto | Motorcycle | MÓU-ter-sai-kel | Motorcycle
+transporte | avión | Airplane | ÉR-plein | Airplane
+transporte | helicóptero | Helicopter | JÉ-li-kop-ter | Helicopter
+transporte | barco | Ship | ship | Ship
+transporte | velero | Sailboat | SÉIL-bout | Sailboat
+transporte | canoa | Canoe | ka-NÚ | Canoe
+transporte | tren | Train | trein | Locomotive
+transporte | cohete | Rocket | RÓ-ket | Rocket
+transporte | ambulancia | Ambulance | ÁM-biu-lans | Ambulance
+transporte | camión de bomberos | Fire truck | FÁI-er trak | Fire engine
+transporte | patinete | Scooter | SKÚ-ter | Kick scooter
+transporte | monopatín | Skateboard | SKÉIT-bord | Skateboard
+transporte | patín | Roller skate | RÓU-ler skeit | Roller skate
+transporte | trineo | Sled | sled | Sled
+transporte | paracaídas | Parachute | PÁ-ra-shuut | Parachute
+transporte | furgoneta | Van | van | Minibus
+transporte | semáforo | Traffic light | TRÁ-fik lait | Vertical traffic light
+transporte | surtidor de gasolina | Gas pump | gas pamp | Fuel pump
+transporte | rueda | Wheel | uiil | Wheel
+transporte | lancha | Speedboat | SPÍID-bout | Speedboat
+transporte | satélite | Satellite | SÁ-te-lait | Satellite
+transporte | camioneta | Pickup truck | PÍ-kap trak | Pickup truck
+
+musica | guitarra | Guitar | gui-TÁR | Guitar
+musica | violín | Violin | vai-o-LÍN | Violin
+musica | tambor | Drum | dram | Drum
+musica | trompeta | Trumpet | TRÁM-pet | Trumpet
+musica | saxofón | Saxophone | SÁK-so-foun | Saxophone
+musica | acordeón | Accordion | a-KÓR-di-on | Accordion
+musica | flauta | Flute | fluut | Flute
+musica | micrófono | Microphone | MÁI-kro-foun | Microphone
+musica | auriculares | Headphones | JÉD-founs | Headphone
+musica | altavoz | Speaker | SPÍ-ker | Speaker high volume
+musica | radio | Radio | RÉI-diou | Radio
+musica | nota musical | Musical note | MIÚ-si-kal nout | Musical note
+musica | campana | Bell | bel | Bell
+musica | megáfono | Megaphone | MÉ-ga-foun | Megaphone
+musica | piano | Piano | pi-Á-nou | Musical keyboard
+musica | maracas | Maracas | ma-RÁ-kas | Maracas
+musica | banjo | Banjo | BÁN-you | Banjo
+musica | partitura | Sheet music | shiit MIÚ-sik | Musical score
+
+deportes | balón de fútbol | Soccer ball | SÓ-ker bol | Soccer ball
+deportes | baloncesto | Basketball | BÁS-ket-bol | Basketball
+deportes | béisbol | Baseball | BÉIS-bol | Baseball
+deportes | voleibol | Volleyball | VÓ-li-bol | Volleyball
+deportes | bolos | Bowling | BÓU-ling | Bowling
+deportes | patín de hielo | Ice skate | áis skeit | Ice skate
+deportes | esquís | Skis | skiis | Skis
+deportes | portería | Goal | goul | Goal net
+deportes | palo de hockey | Hockey stick | JÓ-ki stik | Ice hockey
+deportes | raqueta | Racket | RÁ-ket | Badminton
+deportes | medalla de oro | Gold medal | gould MÉ-dal | 1st place medal
+deportes | caña de pescar | Fishing rod | FÍ-shing rod | Fishing pole
+deportes | arco y flecha | Bow and arrow | bou and Á-rrou | Bow and arrow
+deportes | trofeo | Trophy | TRÓU-fi | Trophy
+deportes | medalla | Medal | MÉ-dal | Sports medal
+deportes | pelota de tenis | Tennis ball | TÉ-nis bol | Tennis
+deportes | balón de rugby | Rugby ball | RÁG-bi bol | Rugby football
+deportes | guantes de boxeo | Boxing gloves | BÓK-sing glavs | Boxing glove
+deportes | diana | Target | TÁR-guet | Bullseye
+
+naturaleza | sol | Sun | san | Sun
+naturaleza | luna | Moon | muun | Crescent moon
+naturaleza | estrella | Star | star | Star
+naturaleza | nube | Cloud | klaud | Cloud
+naturaleza | lluvia | Rain | rein | Cloud with rain
+naturaleza | nieve | Snow | snou | Cloud with snow
+naturaleza | rayo | Lightning | LÁIT-ning | High voltage
+naturaleza | arcoíris | Rainbow | RÉIN-bou | Rainbow
+naturaleza | copo de nieve | Snowflake | SNÓU-fleik | Snowflake
+naturaleza | muñeco de nieve | Snowman | SNÓU-man | Snowman
+naturaleza | fuego | Fire | FÁI-er | Fire
+naturaleza | gota | Drop | drop | Droplet
+naturaleza | ola | Wave | ueiv | Water wave
+naturaleza | montaña | Mountain | MÁUN-ten | Mountain
+naturaleza | volcán | Volcano | vol-KÉI-nou | Volcano
+naturaleza | isla | Island | ÁI-land | Desert island
+naturaleza | desierto | Desert | DÉ-sert | Desert
+naturaleza | árbol | Tree | trii | Deciduous tree
+naturaleza | pino | Pine tree | pain trii | Evergreen tree
+naturaleza | flor | Flower | FLÁ-uer | Blossom
+naturaleza | rosa | Rose | rous | Rose
+naturaleza | girasol | Sunflower | SÁN-fla-uer | Sunflower
+naturaleza | tulipán | Tulip | TIÚ-lip | Tulip
+naturaleza | hoja | Leaf | liif | Maple leaf
+naturaleza | trébol | Clover | KLÓU-ver | Four leaf clover
+naturaleza | seta | Toadstool | TÓUD-stuul | Mushroom
+naturaleza | piedra | Rock | rok | Rock
+naturaleza | pluma | Feather | FÉ-der | Feather
+naturaleza | nido | Nest | nest | Nest with eggs
+naturaleza | planeta | Planet | PLÁ-net | Ringed planet
+naturaleza | cometa | Comet | KÓ-met | Comet
+naturaleza | hielo | Ice | ais | Ice
+naturaleza | niebla | Fog | fog | Fog
+naturaleza | brote | Sprout | spraut | Seedling
+naturaleza | cactus | Cactus | KÁK-tus | Cactus
+naturaleza | tornado | Tornado | tor-NÉI-dou | Tornado
+naturaleza | palmera | Palm tree | paam trii | Palm tree
+naturaleza | caracol | Snail | sneil | Snail
+
+juegos | globo | Balloon | ba-LÚUN | Balloon
+juegos | cometa | Kite | kait | Kite
+juegos | osito de peluche | Teddy bear | TÉ-di ber | Teddy bear
+juegos | dado | Dice | dais | Game die
+juegos | pieza de puzle | Puzzle piece | PÁ-sel piis | Puzzle piece
+juegos | fuegos artificiales | Fireworks | FÁI-er-uorks | Fireworks
+juegos | muñecas rusas | Nesting dolls | NÉS-ting dols | Nesting dolls
+juegos | pistola de agua | Water gun | GUÓ-ter gan | Water pistol
+juegos | mando | Controller | kon-TRÓU-ler | Video game
+juegos | varita mágica | Magic wand | MÁ-yik uond | Magic wand
+juegos | bola de cristal | Crystal ball | KRÍS-tal bol | Crystal ball
+juegos | calabaza | Pumpkin | PÁMP-kin | Jack-o-lantern
+juegos | árbol de Navidad | Christmas tree | KRÍS-mas trii | Christmas tree
+juegos | noria | Ferris wheel | FÉ-rris uiil | Ferris wheel
+juegos | montaña rusa | Roller coaster | RÓU-ler KÓUS-ter | Roller coaster
+juegos | tiovivo | Carousel | ka-ru-SÉL | Carousel horse
+juegos | circo | Circus | SÉR-kus | Circus tent
+juegos | ajedrez | Chess | ches | Chess pawn
+juegos | carta | Card | kard | Joker
+juegos | bola de discoteca | Disco ball | DÍS-kou bol | Mirror ball
+juegos | lazo | Ribbon | RÍ-bon | Ribbon
+juegos | bumerán | Boomerang | BÚ-me-rang | Boomerang
+juegos | yoyó | Yo-yo | IÓU-iou | Yo-yo
+juegos | piñata | Piñata | pi-NIÁ-ta | Piñata
+juegos | confeti | Confetti | kon-FÉ-ti | Confetti ball
+juegos | petardo | Firecracker | FÁI-er-kra-ker | Firecracker
+juegos | farolillo | Lantern | LÁN-tern | Red paper lantern
+
+tecnologia | ordenador | Computer | kom-PIÚ-ter | Desktop computer
+tecnologia | portátil | Laptop | LÁP-top | Laptop
+tecnologia | móvil | Cell phone | sel foun | Mobile phone
+tecnologia | teléfono | Telephone | TÉ-le-foun | Telephone
+tecnologia | televisión | Television | TÉ-le-vi-shon | Television
+tecnologia | teclado | Keyboard | KÍ-bord | Keyboard
+tecnologia | impresora | Printer | PRÍN-ter | Printer
+tecnologia | cámara de fotos | Camera | KÁ-me-ra | Camera
+tecnologia | videocámara | Video camera | VÍ-diou KÁ-me-ra | Video camera
+tecnologia | antena parabólica | Satellite dish | SÁ-te-lait dish | Satellite antenna
+tecnologia | disquete | Floppy disk | FLÓ-pi disk | Floppy disk
+tecnologia | tarjeta de crédito | Credit card | KRÉ-dit kard | Credit card
+tecnologia | moneda | Coin | koin | Coin
+tecnologia | billete | Banknote | BÁNK-nout | Dollar banknote
+tecnologia | bolsa de dinero | Money bag | MÁ-ni bag | Money bag
+tecnologia | carrito de la compra | Shopping cart | SHÓ-ping kart | Shopping cart
+tecnologia | bolsas de la compra | Shopping bags | SHÓ-ping bags | Shopping bags
+tecnologia | robot | Robot | RÓU-bot | Robot
+tecnologia | joystick | Joystick | YÓIS-tik | Joystick
+tecnologia | cinta de vídeo | Videotape | VÍ-diou-teip | Videocassette
+tecnologia | DVD | Disc | disk | Dvd
+tecnologia | cronómetro | Stopwatch | STÓP-uoch | Stopwatch
+
+lugares | castillo | Castle | KÁ-sel | Castle
+lugares | escuela | School | skuul | School
+lugares | hospital | Hospital | JÓS-pi-tal | Hospital
+lugares | banco | Bank | bank | Bank
+lugares | iglesia | Church | cherch | Church
+lugares | fábrica | Factory | FÁK-to-ri | Factory
+lugares | tienda | Store | stor | Convenience store
+lugares | oficina de correos | Post office | poust Ó-fis | Post office
+lugares | estadio | Stadium | STÉI-diom | Stadium
+lugares | puente | Bridge | brich | Bridge at night
+lugares | fuente | Fountain | FÁUN-ten | Fountain
+lugares | cabaña | Hut | jat | Hut
+lugares | ciudad | City | SÍ-ti | Cityscape
+lugares | playa | Beach | biich | Beach with umbrella
+lugares | estación | Station | STÉI-shon | Station
+lugares | hotel | Hotel | jou-TÉL | Hotel
+lugares | casas | Houses | JÁU-ses | Houses
+lugares | edificio de oficinas | Office building | Ó-fis BÍL-ding | Office building
+lugares | grandes almacenes | Department store | di-PÁRT-ment stor | Department store
+lugares | casa encantada | Haunted house | JÓN-ted jaus | Derelict house
+lugares | casa con jardín | House with garden | jaus uiz GÁR-den | House with garden
+
+viaje | maleta | Suitcase | SÚUT-keis | Luggage
+viaje | entrada | Ticket | TÍ-ket | Ticket
+viaje | brújula | Compass | KÁM-pas | Compass
+viaje | tienda de campaña | Tent | tent | Tent
+viaje | ancla | Anchor | ÁN-kor | Anchor
+viaje | sombrilla | Beach umbrella | biich am-BRÉ-la | Umbrella on ground
+viaje | paraguas | Umbrella | am-BRÉ-la | Umbrella
+viaje | hoguera | Campfire | KÁMP-faier | Camping
+viaje | billete de avión | Plane ticket | plein TÍ-ket | Admission tickets
+
+salud | tirita | Band-aid | BÁND-eid | Adhesive bandage
+salud | pastilla | Pill | pil | Pill
+salud | jeringuilla | Syringe | si-RÍNCH | Syringe
+salud | estetoscopio | Stethoscope | STÉ-zos-koup | Stethoscope
+salud | muleta | Crutch | krach | Crutch
+salud | termómetro | Thermometer | zer-MÓ-me-ter | Thermometer
+salud | sangre | Blood | blad | Drop of blood
+salud | microbio | Germ | yerm | Microbe
+salud | radiografía | X-ray | EKS-rei | X-ray
+salud | silla de ruedas | Wheelchair | UÍIL-cher | Manual wheelchair
+salud | ADN | DNA | di-en-ÉI | Dna

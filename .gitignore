@@ -6,3 +6,7 @@ fotos/
 *.log
 __pycache__/
 .env
+public/quiz/img/
+quiz/hoy/
+public/quiz/q2*/
+src/quiz/q2*.json

@@ -1,0 +1,80 @@
+{
+ "receta": {
+  "idioma": "inglés",
+  "bandera": "us",
+  "voz_es": "es-ES-AlvaroNeural",
+  "ritmo_es": "-4%",
+  "voz_en": "en-US-AndrewNeural",
+  "intro": "¿Sabes decir estas cinco cosas en inglés? ¡A ver si aciertas todas!",
+  "titulo": "¿Lo sabes en INGLÉS?",
+  "outro": "¿Cuántas acertaste? Escríbelo en los comentarios y suscríbete para aprender más.",
+  "musica": "gracia--mischief-maker.mp3",
+  "objetos": [
+   {
+    "es": "paraguas",
+    "en": "Umbrella",
+    "suena": "am-BRÉ-la",
+    "img": "umbrella.png",
+    "color": "#7c5cff"
+   },
+   {
+    "es": "tijeras",
+    "en": "Scissors",
+    "suena": "SÍ-sors",
+    "img": "scissors.png",
+    "color": "#ff5c8a"
+   },
+   {
+    "es": "martillo",
+    "en": "Hammer",
+    "suena": "JÁ-mer",
+    "img": "hammer.png",
+    "color": "#ff9f1c"
+   },
+   {
+    "es": "escoba",
+    "en": "Broom",
+    "suena": "brum",
+    "img": "broom.png",
+    "color": "#2ec4b6"
+   },
+   {
+    "es": "calcetines",
+    "en": "Socks",
+    "suena": "soks",
+    "img": "socks.png",
+    "color": "#3a86ff"
+   }
+  ]
+ },
+ "carpeta": "quiz/muestra-1",
+ "objetos": [
+  {
+   "q": 2.88,
+   "a": 1.872,
+   "l": 2.064
+  },
+  {
+   "q": 2.928,
+   "a": 1.872,
+   "l": 2.304
+  },
+  {
+   "q": 2.856,
+   "a": 1.872,
+   "l": 1.872
+  },
+  {
+   "q": 2.784,
+   "a": 1.872,
+   "l": 1.872
+  },
+  {
+   "q": 3.072,
+   "a": 1.872,
+   "l": 2.16
+  }
+ ],
+ "intro": 5.88,
+ "outro": 6.504
+}
