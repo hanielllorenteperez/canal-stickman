@@ -7,6 +7,7 @@ name: Comentarios
 on:
   schedule:
     - cron: "30 11 * * *"
+    - cron: "55 11 * * *"   # respaldo (GitHub a veces se salta horas); leer 2 veces no hace daño
   push:
     paths:
       - "comentarios/respuestas.json"

@@ -5,7 +5,12 @@ name: Fabrica quiz ingles
 
 on:
   schedule:
+    # GitHub a veces se salta horas programadas (pasó el 09/12): se dan 4 oportunidades al día y,
+    # si ese día (UTC) ya se hizo la tanda, las siguientes no hacen nada.
     - cron: "20 8 * * *"   # 08:20 UTC, justo después de que YouTube renueve el cupo diario
+    - cron: "50 10 * * *"
+    - cron: "35 14 * * *"
+    - cron: "25 19 * * *"
   push:
     paths:
       - "quiz/probar.json"   # cambiar este archivo = lanzar una prueba (cuántos y cómo subir, dentro)
@@ -45,7 +50,10 @@ jobs:
           if [ "${{ github.event_name }}" = "schedule" ]; then
             ACTIVA=$(python3 -c "import json;print(json.load(open('quiz/config.json'))['activa'])")
             if [ "$ACTIVA" != "True" ]; then echo "La fábrica está apagada (quiz/config.json: activa=false)."; echo "cuantos=0" >> "$GITHUB_OUTPUT"; exit 0; fi
-            echo "cuantos=$(python3 -c "import json;print(json.load(open('quiz/config.json'))['por_dia'])")" >> "$GITHUB_OUTPUT"
+            HECHOS=$(python3 -c "import json,datetime;h=datetime.datetime.utcnow().strftime('%Y-%m-%d');e=json.load(open('quiz/estado-bot.json'));print(sum(1 for s in e.get('shorts',[]) if str(s.get('fecha','')).startswith(h) and str(s.get('modo','')).startswith('programado')))")
+            POR_DIA=$(python3 -c "import json;print(json.load(open('quiz/config.json'))['por_dia'])")
+            if [ "$HECHOS" -ge "$POR_DIA" ]; then echo "La tanda de hoy ya está hecha ($HECHOS Shorts)."; echo "cuantos=0" >> "$GITHUB_OUTPUT"; exit 0; fi
+            echo "cuantos=$((POR_DIA - HECHOS))" >> "$GITHUB_OUTPUT"
             echo "subir=$(python3 -c "import json;print(json.load(open('quiz/config.json'))['modo'])")" >> "$GITHUB_OUTPUT"
           elif [ "${{ github.event_name }}" = "push" ]; then
             echo "cuantos=$(python3 -c "import json;print(json.load(open('quiz/probar.json'))['cuantos'])")" >> "$GITHUB_OUTPUT"
