@@ -2,14 +2,44 @@
  "ciclo": 1,
  "usadas": [
   "bell",
+  "bone",
+  "books",
   "broom",
+  "bus",
+  "cake",
+  "calendar",
+  "chicken leg",
+  "chili pepper",
+  "coral",
+  "corn",
+  "crab",
+  "eggplant",
+  "fire truck",
+  "gas pump",
   "hammer",
   "headphones",
+  "heart",
+  "ice cream",
+  "jellyfish",
+  "juice",
+  "leg",
+  "mailbox",
   "maracas",
+  "oyster",
+  "peas",
+  "pie",
+  "pushpin",
   "radio",
+  "salad",
   "scissors",
+  "scroll",
+  "seal",
+  "skateboard",
   "socks",
   "speaker",
+  "tongue",
+  "tooth",
+  "traffic light",
   "umbrella"
  ],
  "shorts": [
@@ -44,6 +74,102 @@
    "url": "https://youtube.com/shorts/ZJyAmIOn43A",
    "modo": "a mano",
    "publica": "2026-12-09T00:15:00.000Z"
+  },
+  {
+   "nombre": "q20261209-1823-1",
+   "fecha": "2026-12-09T18:45:15.000Z",
+   "tema": "cuerpo",
+   "palabras": [
+    "Bone",
+    "Tongue",
+    "Tooth",
+    "Leg",
+    "Heart"
+   ],
+   "titulo": "Quiz de inglés: el cuerpo 🇺🇸 ¿Aciertas las 5? #shorts",
+   "url": "https://youtube.com/shorts/jLGL0w956UI",
+   "modo": "programado",
+   "publica": "2026-12-09T21:00:00.000Z"
+  },
+  {
+   "nombre": "q20261209-1823-2",
+   "fecha": "2026-12-09T18:45:17.000Z",
+   "tema": "escuela",
+   "palabras": [
+    "Books",
+    "Scroll",
+    "Mailbox",
+    "Calendar",
+    "Pushpin"
+   ],
+   "titulo": "¿Aciertas estas 5 palabras en inglés? (el colegio) 🇺🇸 #shorts",
+   "url": "https://youtube.com/shorts/A-JS3lXxct0",
+   "modo": "programado",
+   "publica": "2026-12-10T00:00:00.000Z"
+  },
+  {
+   "nombre": "q20261209-1823-3",
+   "fecha": "2026-12-09T18:45:19.000Z",
+   "tema": "comida",
+   "palabras": [
+    "Chicken leg",
+    "Pie",
+    "Juice",
+    "Cake",
+    "Ice cream"
+   ],
+   "titulo": "¿Sabes decir estas 5 comidas en inglés? 🇺🇸 #shorts",
+   "url": "https://youtube.com/shorts/jlAbsvGJlgc",
+   "modo": "programado",
+   "publica": "2026-12-10T03:00:00.000Z"
+  },
+  {
+   "nombre": "q20261209-1823-4",
+   "fecha": "2026-12-09T18:45:22.000Z",
+   "tema": "verduras",
+   "palabras": [
+    "Chili pepper",
+    "Corn",
+    "Salad",
+    "Eggplant",
+    "Peas"
+   ],
+   "titulo": "Quiz de inglés: verduras 🇺🇸 ¿Aciertas las 5? #shorts",
+   "url": "https://youtube.com/shorts/LhdsNWmXu-w",
+   "modo": "programado",
+   "publica": "2026-12-10T12:00:00.000Z"
+  },
+  {
+   "nombre": "q20261209-1823-5",
+   "fecha": "2026-12-09T18:45:26.000Z",
+   "tema": "transporte",
+   "palabras": [
+    "Skateboard",
+    "Fire truck",
+    "Traffic light",
+    "Gas pump",
+    "Bus"
+   ],
+   "titulo": "Quiz de inglés: transportes 🇺🇸 ¿Aciertas las 5? #shorts",
+   "url": "https://youtube.com/shorts/vDGiUXxt9VI",
+   "modo": "programado",
+   "publica": "2026-12-10T15:00:00.000Z"
+  },
+  {
+   "nombre": "q20261209-1823-6",
+   "fecha": "2026-12-09T18:45:29.000Z",
+   "tema": "mar",
+   "palabras": [
+    "Crab",
+    "Coral",
+    "Seal",
+    "Oyster",
+    "Jellyfish"
+   ],
+   "titulo": "¿Aciertas estas 5 palabras en inglés? (el mar) 🇺🇸 #shorts",
+   "url": "https://youtube.com/shorts/spbp4VlhPes",
+   "modo": "programado",
+   "publica": "2026-12-10T18:00:00.000Z"
   }
  ]
 }
