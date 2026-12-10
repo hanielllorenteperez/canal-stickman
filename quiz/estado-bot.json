@@ -1,46 +1,76 @@
 {
  "ciclo": 1,
  "usadas": [
+  "baseball",
   "bell",
+  "blowfish",
   "bone",
   "books",
+  "bowling",
+  "brick",
   "broom",
+  "bubbles",
   "bus",
   "cake",
   "calendar",
+  "carousel",
+  "chain",
   "chicken leg",
   "chili pepper",
+  "circus",
+  "clamp",
   "coral",
   "corn",
   "crab",
+  "crystal ball",
+  "dolphin",
   "eggplant",
+  "envelope",
+  "ferris wheel",
+  "fire extinguisher",
   "fire truck",
+  "fireworks",
   "gas pump",
   "hammer",
   "headphones",
   "heart",
+  "hockey stick",
   "ice cream",
   "jellyfish",
   "juice",
   "leg",
+  "lobster",
+  "lotion",
   "mailbox",
+  "map",
   "maracas",
+  "octopus",
   "oyster",
+  "paintbrush",
   "peas",
+  "pencil",
+  "pickaxe",
   "pie",
+  "plunger",
   "pushpin",
+  "racket",
   "radio",
+  "receipt",
   "salad",
   "scissors",
   "scroll",
   "seal",
   "skateboard",
+  "soap",
   "socks",
   "speaker",
+  "sponge",
   "tongue",
   "tooth",
   "traffic light",
-  "umbrella"
+  "tropical fish",
+  "umbrella",
+  "volleyball"
  ],
  "shorts": [
   {
@@ -170,6 +200,102 @@
    "url": "https://youtube.com/shorts/spbp4VlhPes",
    "modo": "programado",
    "publica": "2026-12-10T18:00:00.000Z"
+  },
+  {
+   "nombre": "q20261210-0824-1",
+   "fecha": "2026-12-10T08:45:17.000Z",
+   "tema": "bano",
+   "palabras": [
+    "Lotion",
+    "Plunger",
+    "Sponge",
+    "Bubbles",
+    "Soap"
+   ],
+   "titulo": "¿Aciertas estas 5 palabras en inglés? (el baño) 🇺🇸 #shorts",
+   "url": "https://youtube.com/shorts/B_99vOkT8j8",
+   "modo": "programado",
+   "publica": "2026-12-10T21:00:00.000Z"
+  },
+  {
+   "nombre": "q20261210-0824-2",
+   "fecha": "2026-12-10T08:45:19.000Z",
+   "tema": "juegos",
+   "palabras": [
+    "Crystal ball",
+    "Ferris wheel",
+    "Carousel",
+    "Fireworks",
+    "Circus"
+   ],
+   "titulo": "¿Cómo se dice «bola de cristal» en inglés? 🤔 Quiz de juegos y fiestas #shorts",
+   "url": "https://youtube.com/shorts/QLrdcO-8iTw",
+   "modo": "programado",
+   "publica": "2026-12-11T00:00:00.000Z"
+  },
+  {
+   "nombre": "q20261210-0824-3",
+   "fecha": "2026-12-10T08:45:22.000Z",
+   "tema": "deportes",
+   "palabras": [
+    "Baseball",
+    "Bowling",
+    "Volleyball",
+    "Hockey stick",
+    "Racket"
+   ],
+   "titulo": "¿Aciertas estas 5 palabras en inglés? (deportes) 🇺🇸 #shorts",
+   "url": "https://youtube.com/shorts/jcds0mNc16Y",
+   "modo": "programado",
+   "publica": "2026-12-11T03:00:00.000Z"
+  },
+  {
+   "nombre": "q20261210-0824-4",
+   "fecha": "2026-12-10T08:45:24.000Z",
+   "tema": "escuela",
+   "palabras": [
+    "Pencil",
+    "Envelope",
+    "Map",
+    "Receipt",
+    "Paintbrush"
+   ],
+   "titulo": "¿Sabes decir estas 5 cosas del colegio en inglés? 🇺🇸 #shorts",
+   "url": "https://youtube.com/shorts/EYY7O8penQI",
+   "modo": "programado",
+   "publica": "2026-12-11T12:00:00.000Z"
+  },
+  {
+   "nombre": "q20261210-0824-5",
+   "fecha": "2026-12-10T08:45:28.000Z",
+   "tema": "herramientas",
+   "palabras": [
+    "Clamp",
+    "Brick",
+    "Fire extinguisher",
+    "Chain",
+    "Pickaxe"
+   ],
+   "titulo": "¿Sabes decir estas 5 herramientas en inglés? 🇺🇸 #shorts",
+   "url": "https://youtube.com/shorts/bhJVQosxc-o",
+   "modo": "programado",
+   "publica": "2026-12-11T15:00:00.000Z"
+  },
+  {
+   "nombre": "q20261210-0824-6",
+   "fecha": "2026-12-10T08:45:30.000Z",
+   "tema": "mar",
+   "palabras": [
+    "Tropical fish",
+    "Dolphin",
+    "Lobster",
+    "Octopus",
+    "Blowfish"
+   ],
+   "titulo": "¿Sabes decir estos 5 animales del mar en inglés? 🇺🇸 #shorts",
+   "url": "https://youtube.com/shorts/JmIFL6s_ghs",
+   "modo": "programado",
+   "publica": "2026-12-11T18:00:00.000Z"
   }
  ]
 }

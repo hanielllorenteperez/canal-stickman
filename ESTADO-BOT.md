@@ -13,3 +13,11 @@ Las palabras ya usadas están en `quiz/estado-bot.json` (no se repiten hasta que
 - Quiz de inglés: verduras 🇺🇸 ¿Aciertas las 5? #shorts → https://youtube.com/shorts/LhdsNWmXu-w (público el 2026-12-10T12:00:00.000Z UTC)
 - Quiz de inglés: transportes 🇺🇸 ¿Aciertas las 5? #shorts → https://youtube.com/shorts/vDGiUXxt9VI (público el 2026-12-10T15:00:00.000Z UTC)
 - ¿Aciertas estas 5 palabras en inglés? (el mar) 🇺🇸 #shorts → https://youtube.com/shorts/spbp4VlhPes (público el 2026-12-10T18:00:00.000Z UTC)
+
+### 2026-12-10 08:45 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/canal-stickman/actions/runs/48504211993)
+- ¿Aciertas estas 5 palabras en inglés? (el baño) 🇺🇸 #shorts → https://youtube.com/shorts/B_99vOkT8j8 (público el 2026-12-10T21:00:00.000Z UTC)
+- ¿Cómo se dice «bola de cristal» en inglés? 🤔 Quiz de juegos y fiestas #shorts → https://youtube.com/shorts/QLrdcO-8iTw (público el 2026-12-11T00:00:00.000Z UTC)
+- ¿Aciertas estas 5 palabras en inglés? (deportes) 🇺🇸 #shorts → https://youtube.com/shorts/jcds0mNc16Y (público el 2026-12-11T03:00:00.000Z UTC)
+- ¿Sabes decir estas 5 cosas del colegio en inglés? 🇺🇸 #shorts → https://youtube.com/shorts/EYY7O8penQI (público el 2026-12-11T12:00:00.000Z UTC)
+- ¿Sabes decir estas 5 herramientas en inglés? 🇺🇸 #shorts → https://youtube.com/shorts/bhJVQosxc-o (público el 2026-12-11T15:00:00.000Z UTC)
+- ¿Sabes decir estos 5 animales del mar en inglés? 🇺🇸 #shorts → https://youtube.com/shorts/JmIFL6s_ghs (público el 2026-12-11T18:00:00.000Z UTC)
