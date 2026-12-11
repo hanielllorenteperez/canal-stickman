@@ -27,3 +27,6 @@ Las palabras ya usadas están en `quiz/estado-bot.json` (no se repiten hasta que
 - ¿Cómo se dice «ventana» en inglés? 🤔 Quiz de la casa #shorts → https://youtube.com/shorts/dRC2sGWy2vg (público el 2026-12-12T00:00:00.000Z UTC)
 - ¿Cómo se dice «diana» en inglés? 🤔 Quiz de deportes #shorts → https://youtube.com/shorts/C1TdSN-Gh2c (público el 2026-12-12T03:00:00.000Z UTC)
 - ¿Cómo se dice «cebolla» en inglés? 🤔 Quiz de verduras #shorts → https://youtube.com/shorts/Qxvp84NgxfE (público el 2026-12-12T12:00:00.000Z UTC)
+
+### 2026-12-11 03:59 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/canal-stickman/actions/runs/48709352826)
+- (nada subido)
