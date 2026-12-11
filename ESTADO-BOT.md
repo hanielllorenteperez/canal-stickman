@@ -33,3 +33,7 @@ Las palabras ya usadas están en `quiz/estado-bot.json` (no se repiten hasta que
 
 ### 2026-12-11 07:21 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/canal-stickman/actions/runs/48734822924)
 - (nada subido)
+
+### 2026-12-11 09:52 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/canal-stickman/actions/runs/48757537440)
+- ¿Sabes decir estos 5 bichos en inglés? 🇺🇸 #shorts → https://youtube.com/shorts/GVO---BJS6c (público el 2026-12-12T15:00:00.000Z UTC)
+- ¿Sabes decir estas 5 cosas del médico en inglés? 🇺🇸 #shorts → https://youtube.com/shorts/shoOmsnFCgI (público el 2026-12-12T18:00:00.000Z UTC)

@@ -3,6 +3,8 @@
  "usadas": [
   "baseball",
   "beans",
+  "bee",
+  "beetle",
   "bell",
   "blowfish",
   "bone",
@@ -28,7 +30,9 @@
   "coral",
   "corn",
   "crab",
+  "crutch",
   "crystal ball",
+  "dna",
   "dolphin",
   "eggplant",
   "elevator",
@@ -37,6 +41,7 @@
   "fire extinguisher",
   "fire truck",
   "fireworks",
+  "fly",
   "gas pump",
   "gloves",
   "hammer",
@@ -48,6 +53,7 @@
   "ice skate",
   "jellyfish",
   "juice",
+  "ladybug",
   "leg",
   "lettuce",
   "lobster",
@@ -56,6 +62,7 @@
   "map",
   "maracas",
   "medal",
+  "mosquito",
   "octopus",
   "onion",
   "oyster",
@@ -81,7 +88,9 @@
   "speaker",
   "sponge",
   "sweet potato",
+  "syringe",
   "target",
+  "thermometer",
   "thread",
   "tongue",
   "tooth",
@@ -90,6 +99,7 @@
   "umbrella",
   "underwear",
   "volleyball",
+  "wheelchair",
   "window"
  ],
  "shorts": [
@@ -380,6 +390,38 @@
    "url": "https://youtube.com/shorts/Qxvp84NgxfE",
    "modo": "programado",
    "publica": "2026-12-12T12:00:00.000Z"
+  },
+  {
+   "nombre": "q20261211-0948-1",
+   "fecha": "2026-12-11T09:52:33.000Z",
+   "tema": "bichos",
+   "palabras": [
+    "Fly",
+    "Beetle",
+    "Bee",
+    "Mosquito",
+    "Ladybug"
+   ],
+   "titulo": "¿Sabes decir estos 5 bichos en inglés? 🇺🇸 #shorts",
+   "url": "https://youtube.com/shorts/GVO---BJS6c",
+   "modo": "programado",
+   "publica": "2026-12-12T15:00:00.000Z"
+  },
+  {
+   "nombre": "q20261211-0948-2",
+   "fecha": "2026-12-11T09:52:35.000Z",
+   "tema": "salud",
+   "palabras": [
+    "Thermometer",
+    "Wheelchair",
+    "DNA",
+    "Syringe",
+    "Crutch"
+   ],
+   "titulo": "¿Sabes decir estas 5 cosas del médico en inglés? 🇺🇸 #shorts",
+   "url": "https://youtube.com/shorts/shoOmsnFCgI",
+   "modo": "programado",
+   "publica": "2026-12-12T18:00:00.000Z"
   }
  ]
 }
