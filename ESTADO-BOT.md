@@ -21,3 +21,9 @@ Las palabras ya usadas están en `quiz/estado-bot.json` (no se repiten hasta que
 - ¿Sabes decir estas 5 cosas del colegio en inglés? 🇺🇸 #shorts → https://youtube.com/shorts/EYY7O8penQI (público el 2026-12-11T12:00:00.000Z UTC)
 - ¿Sabes decir estas 5 herramientas en inglés? 🇺🇸 #shorts → https://youtube.com/shorts/bhJVQosxc-o (público el 2026-12-11T15:00:00.000Z UTC)
 - ¿Sabes decir estos 5 animales del mar en inglés? 🇺🇸 #shorts → https://youtube.com/shorts/JmIFL6s_ghs (público el 2026-12-11T18:00:00.000Z UTC)
+
+### 2026-12-11 01:58 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/canal-stickman/actions/runs/48692133229)
+- ¿Sabes decir estas 5 cosas para vestir en inglés? 🇺🇸 #shorts → https://youtube.com/shorts/nVY4ZnoNTfU (público el 2026-12-11T21:00:00.000Z UTC)
+- ¿Cómo se dice «ventana» en inglés? 🤔 Quiz de la casa #shorts → https://youtube.com/shorts/dRC2sGWy2vg (público el 2026-12-12T00:00:00.000Z UTC)
+- ¿Cómo se dice «diana» en inglés? 🤔 Quiz de deportes #shorts → https://youtube.com/shorts/C1TdSN-Gh2c (público el 2026-12-12T03:00:00.000Z UTC)
+- ¿Cómo se dice «cebolla» en inglés? 🤔 Quiz de verduras #shorts → https://youtube.com/shorts/Qxvp84NgxfE (público el 2026-12-12T12:00:00.000Z UTC)
