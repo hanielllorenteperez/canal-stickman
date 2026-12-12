@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-12T11:49:17Z",
+ "leido": "2026-12-12T18:55:06Z",
  "canal": {
   "nombre": "¿Lo sabes en Inglés?",
   "suscriptores": 5,
   "suscriptores_ocultos": false,
-  "vistas": 2764,
-  "videos": 17
+  "vistas": 2792,
+  "videos": 20
  },
  "videos": {
   "MAaKrB05TG8": {
@@ -51,7 +51,7 @@
   "LhdsNWmXu-w": {
    "titulo": "Quiz de inglés: verduras 🇺🇸 ¿Aciertas las 5? #shorts",
    "visible": "public",
-   "vistas": 479,
+   "vistas": 482,
    "likes": 3,
    "comentarios": 0,
    "ultimos": []
@@ -99,8 +99,8 @@
   "EYY7O8penQI": {
    "titulo": "¿Sabes decir estas 5 cosas del colegio en inglés? 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 538,
-   "likes": 6,
+   "vistas": 544,
+   "likes": 7,
    "comentarios": 0,
    "ultimos": []
   },
@@ -115,7 +115,7 @@
   "JmIFL6s_ghs": {
    "titulo": "¿Sabes decir estos 5 animales del mar en inglés? 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 9,
+   "vistas": 10,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -123,7 +123,7 @@
   "nVY4ZnoNTfU": {
    "titulo": "¿Sabes decir estas 5 cosas para vestir en inglés? 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 5,
+   "vistas": 7,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -131,7 +131,7 @@
   "dRC2sGWy2vg": {
    "titulo": "¿Cómo se dice «ventana» en inglés? 🤔 Quiz de la casa #shorts",
    "visible": "public",
-   "vistas": 3,
+   "vistas": 5,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -146,7 +146,7 @@
   },
   "Qxvp84NgxfE": {
    "titulo": "¿Cómo se dice «cebolla» en inglés? 🤔 Quiz de verduras #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
@@ -154,15 +154,15 @@
   },
   "GVO---BJS6c": {
    "titulo": "¿Sabes decir estos 5 bichos en inglés? 🇺🇸 #shorts",
-   "visible": "private",
-   "vistas": 0,
+   "visible": "public",
+   "vistas": 2,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
   },
   "shoOmsnFCgI": {
    "titulo": "¿Sabes decir estas 5 cosas del médico en inglés? 🇺🇸 #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
