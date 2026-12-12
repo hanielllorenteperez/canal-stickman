@@ -77,7 +77,7 @@ jobs:
       - name: Instalar programas
         if: steps.plan.outputs.cuantos != '0'
         run: |
-          pip install -q edge-tts av google-api-python-client google-auth
+          pip install -q edge-tts av numpy google-api-python-client google-auth
           npm ci --no-audit --no-fund
           fc-list | grep -i fredoka || echo "(Fredoka no está en el sistema: se carga desde public/quiz/fredoka.ttf)"
 

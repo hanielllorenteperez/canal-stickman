@@ -32,7 +32,7 @@ export const tiempos = (d: QuizDatos) => {
     const cuenta = q + s(o.q + 0.15);
     const revela = cuenta + s(3);
     const voz = revela + s(0.3);
-    const lenta = voz + s(o.a * 0.65); // repite la palabra despacio
+    const lenta = voz + s(o.a + 0.2); // repite la palabra despacio (o.a ya viene sin el silencio final)
     const dura = lenta + s(o.l + 0.6);
     t += dura;
     return { de, q, cuenta, revela, voz, lenta, dura };
@@ -304,6 +304,9 @@ export const Quiz: React.FC<{ d: QuizDatos }> = ({ d }) => {
         <Sequence key={i} from={o.de} durationInFrames={o.dura}><Pregunta d={d} i={i} t={o} /></Sequence>
       ))}
       <Sequence from={t.outro.de} durationInFrames={t.outro.dura}><Final d={d} /></Sequence>
+      {[...t.obj.map((o) => o.de), t.outro.de].map((b, k) => (
+        <Sequence key={`w${k}`} from={Math.max(0, b - 7)} durationInFrames={s(0.4)}><Audio src={staticFile(`${d.carpeta}/whoosh.wav`)} volume={0.6} /></Sequence>
+      ))}
       <Audio loop src={staticFile(`quiz/${d.receta.musica}`)}
         volume={(f) => (t.obj.some((o) => f >= o.de + o.voz - 3 && f < o.de + o.dura) ? 0.025 : 0.07)} />
     </AbsoluteFill>

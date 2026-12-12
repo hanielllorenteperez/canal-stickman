@@ -15,8 +15,17 @@ OUT.mkdir(parents=True, exist_ok=True)
 
 
 def dura(f):
+    """Segundos hasta el final de la voz, sin el silencio que edge-tts deja al final
+    (12/12, mejora copiada de Mundo Quiz: el vídeo va más ágil, sin huecos)."""
+    total, ultimo = 0.0, 0.0
     with av.open(str(f)) as c:
-        return sum(x.samples / x.sample_rate for x in c.decode(audio=0))
+        for x in c.decode(audio=0):
+            a = x.to_ndarray()
+            n = x.samples / x.sample_rate
+            if abs(a).max() > 0.02:
+                ultimo = total + n
+            total += n
+    return min(total, ultimo + 0.12) if ultimo else total
 
 
 async def decir(texto, voz, ritmo, destino, volumen="+0%"):
@@ -30,6 +39,18 @@ async def decir(texto, voz, ritmo, destino, volumen="+0%"):
             print("reintento", i + 1, e)
         await asyncio.sleep(2)
     raise SystemExit("No se pudo hacer la voz: " + texto)
+
+
+def whoosh(destino, seg=0.32, vol=0.22):
+    """Transición suave entre preguntas: tono que sube rápido («fiuu»). (12/12, copiado de Mundo Quiz.)"""
+    sr, n, fase, data = 44100, int(44100 * 0.32), 0.0, b""
+    for k in range(n):
+        t = k / n
+        fase += 2 * math.pi * (380 + 900 * t * t) / sr
+        v = vol * math.sin(math.pi * t) ** 2 * (math.sin(fase) + 0.25 * math.sin(2 * fase))
+        data += struct.pack("<h", int(max(-1, min(1, v)) * 32000))
+    with wave.open(str(destino), "wb") as w:
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes(data)
 
 
 def tono(destino, notas, vol=0.5):
@@ -59,6 +80,7 @@ async def main():
         print(n, o["en"], q, a, l)
     tono(OUT / "tic.wav", [(1300, 0.09)], 0.35)
     tono(OUT / "ding.wav", [(880, 0.12), (1320, 0.35)], 0.4)
+    whoosh(OUT / "whoosh.wav")
     tono(OUT / "pop.wav", [(520, 0.06), (780, 0.08)], 0.3)
     (AQUI / "src" / "quiz" / f"{NOMBRE}.json").write_text(json.dumps(datos, ensure_ascii=False, indent=1), encoding="utf-8")
     # para montar con: npx remotion render src/index.tsx QuizAuto x.mp4 --props=public/quiz/<nombre>/props.json
