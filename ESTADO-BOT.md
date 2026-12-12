@@ -37,3 +37,11 @@ Las palabras ya usadas están en `quiz/estado-bot.json` (no se repiten hasta que
 ### 2026-12-11 09:52 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/canal-stickman/actions/runs/48757537440)
 - ¿Sabes decir estos 5 bichos en inglés? 🇺🇸 #shorts → https://youtube.com/shorts/GVO---BJS6c (público el 2026-12-12T15:00:00.000Z UTC)
 - ¿Sabes decir estas 5 cosas del médico en inglés? 🇺🇸 #shorts → https://youtube.com/shorts/shoOmsnFCgI (público el 2026-12-12T18:00:00.000Z UTC)
+
+### 2026-12-12 01:57 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/canal-stickman/actions/runs/48914284122)
+- ¿Aciertas estas 5 palabras en inglés? (juegos y fiestas) 🇺🇸 #shorts → https://youtube.com/shorts/3Ed7hNBnbJk (público el 2026-12-12T21:00:00.000Z UTC)
+- Quiz de inglés: herramientas 🇺🇸 ¿Aciertas las 5? #shorts → https://youtube.com/shorts/0LRQOblzgW8 (público el 2026-12-13T00:00:00.000Z UTC)
+- ¿Sabes decir estos 5 lugares en inglés? 🇺🇸 #shorts → https://youtube.com/shorts/K7y-Lp1GsyE (público el 2026-12-13T03:00:00.000Z UTC)
+- ¿Cómo se dice «camioneta» en inglés? 🤔 Quiz de transportes #shorts → https://youtube.com/shorts/uHHoMGPz1Mg (público el 2026-12-13T12:00:00.000Z UTC)
+- ¿Sabes decir estas 5 cosas de tecnología en inglés? 🇺🇸 #shorts → https://youtube.com/shorts/K7YIBjEgksA (público el 2026-12-13T15:00:00.000Z UTC)
+- ¿Cómo se dice «limón» en inglés? 🤔 Quiz de frutas #shorts → https://youtube.com/shorts/ypuPnCmOVIk (público el 2026-12-13T18:00:00.000Z UTC)
