@@ -29,7 +29,7 @@ def dura(f):
 
 
 async def decir(texto, voz, ritmo, destino, volumen="+0%"):
-    for i in range(5):
+    for i in range(8):   # el servicio de voz a veces corta: más intentos y con más espera
         try:
             await edge_tts.Communicate(texto, voz, rate=ritmo, volume=volumen).save(str(destino))
             d = dura(destino)
@@ -37,7 +37,7 @@ async def decir(texto, voz, ritmo, destino, volumen="+0%"):
                 return round(d, 3)
         except Exception as e:
             print("reintento", i + 1, e)
-        await asyncio.sleep(2)
+        await asyncio.sleep(3 * (i + 1))
     raise SystemExit("No se pudo hacer la voz: " + texto)
 
 
