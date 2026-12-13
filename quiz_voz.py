@@ -72,7 +72,7 @@ async def main():
     datos["intro"] = await decir(r["intro"], r["voz_es"], r["ritmo_es"], OUT / "intro.mp3")
     datos["outro"] = await decir(r["outro"], r["voz_es"], r["ritmo_es"], OUT / "outro.mp3")
     for n, o in enumerate(r["objetos"], 1):
-        q = await decir(f"¿Cómo se dice {o['es']} en {r['idioma']}?", r["voz_es"], r["ritmo_es"], OUT / f"q{n}.mp3")
+        q = await decir(f"¿Qué es esto en {r['idioma']}?" if r.get("formato") == "sombra" else f"¿Cómo se dice {o['es']} en {r['idioma']}?", r["voz_es"], r["ritmo_es"], OUT / f"q{n}.mp3")
         # respuesta: una vez a ritmo normal y otra despacio, más alta que la voz en español
         a = await decir(f"{o['en']}.", r["voz_en"], "-5%", OUT / f"a{n}.mp3", "+60%")
         l = await decir(f"{o['en']}.", r["voz_en"], "-50%", OUT / f"l{n}.mp3", "+60%")

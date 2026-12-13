@@ -13,7 +13,7 @@ const FUENTE = "Fredoka, 'Arial Rounded MT Bold', 'Segoe UI', sans-serif";
 
 export type QuizDatos = {
   receta: {
-    idioma: string; titulo: string; musica: string;
+    idioma: string; titulo: string; musica: string; formato?: string; estilo?: number;
     objetos: { es: string; en: string; suena: string; img: string; color: string }[];
   };
   carpeta: string;
@@ -168,6 +168,7 @@ const Pregunta: React.FC<{ d: QuizDatos; i: number; t: ReturnType<typeof tiempos
   return (
     <AbsoluteFill>
       <Fondo color={o.color} />
+      {/* silueta: no se ve qué es hasta la respuesta */}
       <Cabecera titulo={d.receta.titulo} n={i} total={d.receta.objetos.length} />
       {/* tarjeta con el objeto */}
       <div style={{
@@ -175,8 +176,8 @@ const Pregunta: React.FC<{ d: QuizDatos; i: number; t: ReturnType<typeof tiempos
         border: `9px solid ${TINTA}`, boxShadow: `0 16px 0 ${TINTA}`, transform: `scale(${entra}) rotate(${(1 - entra) * -8}deg)`,
         display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center",
       }}>
-        <Img src={staticFile(`quiz/${o.img}`)} style={{ width: 470, height: 470, transform: `translateY(${flota}px) scale(${revelado ? 1 + 0.08 * Math.sin(Math.min(1, (f - t.revela) / 10) * Math.PI) : 1})`, filter: "drop-shadow(0 22px 18px rgba(0,0,0,.25))" }} />
-        <Texto size={cabe(o.es, 78, 1400)} color={TINTA} style={{ marginTop: 16, letterSpacing: 2, padding: "0 30px" }}>{o.es.toUpperCase()}</Texto>
+        <Img src={staticFile(`quiz/${o.img}`)} style={{ width: 470, height: 470, transform: `translateY(${flota}px) scale(${revelado ? 1 + 0.08 * Math.sin(Math.min(1, (f - t.revela) / 10) * Math.PI) : 1})`, filter: d.receta.formato === "sombra" && !revelado ? "brightness(0)" : "drop-shadow(0 22px 18px rgba(0,0,0,.25))" }} />
+        <Texto size={cabe(o.es, 78, 1400)} color={TINTA} style={{ marginTop: 16, letterSpacing: 2, padding: "0 30px" }}>{d.receta.formato === "sombra" && !revelado ? "¿ ? ?" : o.es.toUpperCase()}</Texto>
       </div>
       {/* cuenta atrás */}
       {enCuenta && (
@@ -231,7 +232,7 @@ const Inicio: React.FC<{ d: QuizDatos }> = ({ d }) => {
   const objs = d.receta.objetos;
   return (
     <AbsoluteFill>
-      <Fondo color="#7c5cff" />
+      <Fondo color={["#7c5cff", "#3a86ff", "#0fa451"][(d.receta.estilo || 0) % 3]} />
       <div style={{ position: "absolute", top: 230, width: "100%", display: "flex", flexDirection: "column", alignItems: "center", gap: 30, transform: `scale(${e})` }}>
         <Bandera w={220} />
         <Texto size={128} borde={10}>¿Lo sabes en<br /><span style={{ color: "#ffd23f" }}>INGLÉS?</span></Texto>
@@ -263,7 +264,7 @@ const Final: React.FC<{ d: QuizDatos }> = ({ d }) => {
   const objs = d.receta.objetos;
   return (
     <AbsoluteFill>
-      <Fondo color="#ff5c8a" />
+      <Fondo color={["#ff5c8a", "#ff9f1c", "#06a77d"][(d.receta.estilo || 0) % 3]} />
       <div style={{ position: "absolute", top: 190, width: "100%", transform: `scale(${spring({ frame: f, fps, config: { damping: 10 } })})` }}>
         <Texto size={120} borde={10}>¿Cuántas<br />acertaste?</Texto>
       </div>

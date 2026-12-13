@@ -134,7 +134,16 @@ def elegir(temas, palabras, estado, cuantos, semilla=None):
     return elegidos
 
 
-def textos(tema, info, cinco, rnd):
+def sin_repetir(opciones, previos, rnd):
+    """Un título que no se haya usado en los últimos 60 Shorts (ni en esta tanda)."""
+    libres = [t for t in opciones if t not in previos]
+    t = rnd.choice(libres or opciones)
+    previos.add(t)
+    return t
+
+
+def textos(tema, info, cinco, rnd, previos=None, formato='normal'):
+    previos = set() if previos is None else previos
     frase = info["frase"]
     masc = frase.startswith("estos")
     todas = "todos" if masc else "todas"
@@ -143,6 +152,10 @@ def textos(tema, info, cinco, rnd):
         f"Reto de inglés: ¿sabes decir {frase}? ¡Tienes tres segundos!",
         f"¡Vamos a jugar! ¿Sabes decir {frase} en inglés?",
         f"¿Te sabes {frase} en inglés? ¡A ver si aciertas {todas}!",
+        f"Cinco palabras en inglés. ¡Di la respuesta antes que yo!",
+        f"Escucha, piensa y repite. ¡Vamos con el inglés!",
+        f"A ver ese inglés: ¡tres segundos por palabra!",
+        f"Aprende {frase} en inglés jugando. ¡Empezamos!",
     ])
     outro = rnd.choice([
         "¿Cuántas acertaste? Escríbelo en los comentarios y suscríbete para aprender más.",
@@ -151,15 +164,28 @@ def textos(tema, info, cinco, rnd):
     ])
     f5 = frase.replace("cinco", "5")
     nombre = info["nombre"]
-    titulo = rnd.choice([
+    f1, f2 = cinco[1]['es'], cinco[2]['es']
+    titulos = [
         f"¿Sabes decir {f5} en inglés? 🇺🇸",
-        f"¿Cómo se dice «{cinco[0]['es']}» en inglés? 🤔 Quiz de {nombre}",
+        f"¿Cómo se dice «{cinco[0]['es']}» en inglés? 🤔",
         f"Quiz de inglés: {nombre} 🇺🇸 ¿Aciertas las 5?",
         f"¿Aciertas estas 5 palabras en inglés? ({nombre}) 🇺🇸",
-    ])
+        f"«{f1.capitalize()}» y «{f2}» en inglés, ¿las sabes? 🇺🇸",
+        f"5 palabras de {nombre} en inglés en 30 segundos ⏱️",
+        f"¿Sabrías decir «{f2}» en inglés? 🇺🇸",
+        f"Vocabulario de {nombre}: ¿cuánto inglés sabes? 🧠",
+        f"Aprende {nombre} en inglés jugando 🇺🇸",
+        f"Antes de que acabe el reloj: «{f1}» en inglés ⏳",
+        f"Mini clase de inglés: {nombre} 📚",
+    ]
     if tema == "mezcla":
-        titulo = rnd.choice(["¿Aciertas estas 5 palabras en inglés? 🇺🇸", "¿Cómo se dice en inglés? 🤔 5 palabras, 3 segundos"])
-    titulo = (titulo + " #shorts")[:100]
+        titulos = ["¿Aciertas estas 5 palabras en inglés? 🇺🇸", "¿Cómo se dice en inglés? 🤔 5 palabras, 3 segundos",
+                   f"«{f1.capitalize()}», «{f2}» y 3 más en inglés 🇺🇸", f"Mezcla de palabras en inglés: ¿cuántas sabes? 🧠"]
+    if formato == "sombra":
+        titulos = [f"Adivina la sombra y dilo en inglés 🇺🇸", f"¿Qué es esta sombra? Dilo en inglés 🕵️",
+                   f"Reto de sombras: {nombre} en inglés 👤", f"Solo ves la silueta… ¿lo sabes en inglés? 🇺🇸"]
+        intro = "Hoy solo ves la sombra. ¿Qué es, y cómo se dice en inglés?"
+    titulo = (sin_repetir(titulos, previos, rnd) + " #shorts")[:100]
     lista = ", ".join(f"{p['es']} → {p['en']}" for p in cinco)
     descripcion = (
         "¿Cuántas acertaste? 👇 Escríbelo en los comentarios.\n"
@@ -186,6 +212,7 @@ def preparar(cuantos):
     rnd = random.Random(ahora.timestamp())
     hechos = []
     n_color = len(estado["shorts"])
+    previos = {s.get("titulo", "").replace(" #shorts", "") for s in estado["shorts"][-60:]}
     for k, (tema, cinco) in enumerate(elegir(temas, palabras, tmp, cuantos, ahora.timestamp()), 1):
         # si falta algún dibujo, se cambia esa palabra por otra libre del mismo tema (o cualquiera)
         objetos = []
@@ -208,11 +235,13 @@ def preparar(cuantos):
         if len(objetos) < 5:
             print("  ⚠ no hay 5 palabras con dibujo; se salta este Short")
             continue
+        n = n_color + k - 1
+        formato = "sombra" if n % 4 == 3 else "normal"   # 1 de cada 4: adivinar por la silueta
         info = temas.get(tema, temas["mezcla"])
-        intro, outro, titulo, desc, etiq = textos(tema, info, [p for p, _ in objetos], rnd)
+        intro, outro, titulo, desc, etiq = textos(tema, info, [p for p, _ in objetos], rnd, previos, formato)
         nombre = f"q{ahora:%Y%m%d-%H%M}-{k}"
         receta = {
-            "idioma": "inglés", "bandera": "us",
+            "idioma": "inglés", "formato": formato, "estilo": n % 3, "bandera": "us",
             "voz_es": "es-ES-AlvaroNeural", "ritmo_es": "-4%", "voz_en": "en-US-AndrewNeural",
             "intro": intro, "titulo": "¿Lo sabes en INGLÉS?", "outro": outro, "musica": MUSICA[0],
             "objetos": [{"es": p["es"], "en": p["en"], "suena": p["suena"], "img": img,
