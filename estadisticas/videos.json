@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-13T09:17:20Z",
+ "leido": "2026-12-13T22:46:36Z",
  "canal": {
   "nombre": "¿Lo sabes en Inglés?",
   "suscriptores": 5,
   "suscriptores_ocultos": false,
-  "vistas": 2820,
-  "videos": 23
+  "vistas": 2825,
+  "videos": 27
  },
  "videos": {
   "MAaKrB05TG8": {
@@ -147,7 +147,7 @@
   "Qxvp84NgxfE": {
    "titulo": "¿Cómo se dice «cebolla» en inglés? 🤔 Quiz de verduras #shorts",
    "visible": "public",
-   "vistas": 1,
+   "vistas": 3,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -155,7 +155,7 @@
   "GVO---BJS6c": {
    "titulo": "¿Sabes decir estos 5 bichos en inglés? 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 4,
+   "vistas": 6,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -171,7 +171,7 @@
   "3Ed7hNBnbJk": {
    "titulo": "¿Aciertas estas 5 palabras en inglés? (juegos y fiestas) 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 1,
+   "vistas": 3,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -179,7 +179,7 @@
   "0LRQOblzgW8": {
    "titulo": "Quiz de inglés: herramientas 🇺🇸 ¿Aciertas las 5? #shorts",
    "visible": "public",
-   "vistas": 0,
+   "vistas": 2,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -187,38 +187,38 @@
   "K7y-Lp1GsyE": {
    "titulo": "¿Sabes decir estos 5 lugares en inglés? 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 0,
+   "vistas": 4,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
   },
   "uHHoMGPz1Mg": {
    "titulo": "¿Cómo se dice «camioneta» en inglés? 🤔 Quiz de transportes #shorts",
-   "visible": "private",
-   "vistas": 0,
+   "visible": "public",
+   "vistas": 3,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
   },
   "K7YIBjEgksA": {
    "titulo": "¿Sabes decir estas 5 cosas de tecnología en inglés? 🇺🇸 #shorts",
-   "visible": "private",
-   "vistas": 0,
+   "visible": "public",
+   "vistas": 1,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
   },
   "ypuPnCmOVIk": {
    "titulo": "¿Cómo se dice «limón» en inglés? 🤔 Quiz de frutas #shorts",
-   "visible": "private",
-   "vistas": 0,
+   "visible": "public",
+   "vistas": 3,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
   },
   "XSJDmIg34Ew": {
    "titulo": "¿Aciertas estas 5 palabras en inglés? (comida) 🇺🇸 #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
