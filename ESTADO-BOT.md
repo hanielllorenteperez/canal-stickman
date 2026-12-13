@@ -52,3 +52,6 @@ Las palabras ya usadas están en `quiz/estado-bot.json` (no se repiten hasta que
 - ¿Sabes decir estas 5 cosas de la naturaleza en inglés? 🇺🇸 #shorts → https://youtube.com/shorts/TvOviq58aQ0 (público el 2026-12-14T03:00:00.000Z UTC)
 - ¿Aciertas estas 5 palabras en inglés? (animales salvajes) 🇺🇸 #shorts → https://youtube.com/shorts/L2GjnxiqGsc (público el 2026-12-14T12:00:00.000Z UTC)
 - ¿Sabes decir estas 5 cosas de casa en inglés? 🇺🇸 #shorts → https://youtube.com/shorts/j_Y3s1HXedU (público el 2026-12-14T15:00:00.000Z UTC)
+
+### 2026-12-13 02:25 UTC · pedidos 1 · montados 1 · subida: programado · [run](https://github.com/hanielllorenteperez/canal-stickman/actions/runs/49056102949)
+- ¿Sabes decir estas 5 cosas para vestir en inglés? 🇺🇸 #shorts → https://youtube.com/shorts/Espj1tgVAc4 (público el 2026-12-14T18:00:00.000Z UTC)

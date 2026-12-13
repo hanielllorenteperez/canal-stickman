@@ -19,6 +19,7 @@
   "bowling",
   "box",
   "brick",
+  "briefcase",
   "broccoli",
   "broom",
   "bubbles",
@@ -79,6 +80,7 @@
   "juice",
   "kangaroo",
   "knife",
+  "lab coat",
   "ladybug",
   "leg",
   "lemon",
@@ -116,6 +118,7 @@
   "racket",
   "radio",
   "receipt",
+  "ring",
   "robot",
   "rocket",
   "roller coaster",
@@ -123,6 +126,7 @@
   "sailboat",
   "salad",
   "salt",
+  "scarf",
   "scissors",
   "scroll",
   "seal",
@@ -138,6 +142,7 @@
   "station",
   "sweet potato",
   "syringe",
+  "t-shirt",
   "target",
   "thermometer",
   "thread",
@@ -653,6 +658,22 @@
    "url": "https://youtube.com/shorts/j_Y3s1HXedU",
    "modo": "programado",
    "publica": "2026-12-14T15:00:00.000Z"
+  },
+  {
+   "nombre": "q20261213-0224-1",
+   "fecha": "2026-12-13T02:25:55.000Z",
+   "tema": "ropa",
+   "palabras": [
+    "T-shirt",
+    "Scarf",
+    "Ring",
+    "Briefcase",
+    "Lab coat"
+   ],
+   "titulo": "¿Sabes decir estas 5 cosas para vestir en inglés? 🇺🇸 #shorts",
+   "url": "https://youtube.com/shorts/Espj1tgVAc4",
+   "modo": "programado",
+   "publica": "2026-12-14T18:00:00.000Z"
   }
  ]
 }
