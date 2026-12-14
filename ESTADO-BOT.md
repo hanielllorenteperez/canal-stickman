@@ -67,3 +67,11 @@ Las palabras ya usadas están en `quiz/estado-bot.json` (no se repiten hasta que
 
 ### 2026-12-14 01:02 UTC · pedidos 2 · montados 2 · subida: no · [run](https://github.com/hanielllorenteperez/canal-stickman/actions/runs/49187997970)
 - (nada subido)
+
+### 2026-12-14 02:34 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/canal-stickman/actions/runs/49196892918)
+- Antes de que acabe el reloj: «patinete» en inglés ⏳ #shorts → https://youtube.com/shorts/ySAYjTp6GFo (público el 2026-12-14T21:00:00.000Z UTC)
+- Mini clase de inglés: tecnología 📚 #shorts → https://youtube.com/shorts/chmfcpO2Txo (público el 2026-12-15T00:00:00.000Z UTC)
+- Vocabulario de viajes: ¿cuánto inglés sabes? 🧠 #shorts → https://youtube.com/shorts/HGcxwX-dAvo (público el 2026-12-15T03:00:00.000Z UTC)
+- Reto de sombras: la casa en inglés 👤 #shorts → https://youtube.com/shorts/32DCkA8JM3Y (público el 2026-12-15T12:00:00.000Z UTC)
+- Quiz de inglés: ropa 🇺🇸 ¿Aciertas las 5? #shorts → https://youtube.com/shorts/S-cKs-66wXM (público el 2026-12-15T15:00:00.000Z UTC)
+- Vocabulario de lugares: ¿cuánto inglés sabes? 🧠 #shorts → https://youtube.com/shorts/ELY9iFiLhDo (público el 2026-12-15T18:00:00.000Z UTC)
