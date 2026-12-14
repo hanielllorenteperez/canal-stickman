@@ -14,12 +14,13 @@ const FUENTE = "Fredoka, 'Arial Rounded MT Bold', 'Segoe UI', sans-serif";
 export type QuizDatos = {
   receta: {
     idioma: string; titulo: string; musica: string; formato?: string; estilo?: number;
-    objetos: { es: string; en: string; suena: string; img: string; color: string }[];
+    vol?: number;
+    objetos: { es: string; en: string; suena: string; img: string; color: string; ej?: string; ej_es?: string }[];
   };
   carpeta: string;
   intro: number;
   outro: number;
-  objetos: { q: number; a: number; l: number }[];
+  objetos: { q: number; a: number; l: number; d?: number }[];
 };
 
 // ---------- tiempos ----------
@@ -33,9 +34,10 @@ export const tiempos = (d: QuizDatos) => {
     const revela = cuenta + s(3);
     const voz = revela + s(0.3);
     const lenta = voz + s(o.a + 0.2); // repite la palabra despacio (o.a ya viene sin el silencio final)
-    const dura = lenta + s(o.l + 0.6);
+    const dato = lenta + s(o.l + 0.4); // frase de ejemplo
+    const dura = o.d ? dato + s(o.d + 0.8) : lenta + s(o.l + 0.6);
     t += dura;
-    return { de, q, cuenta, revela, voz, lenta, dura };
+    return { de, q, cuenta, revela, voz, lenta, dato, dura };
   });
   const outro = { de: t, dura: s(d.outro + 1.6) };
   return { intro, obj, outro, total: t + outro.dura };
@@ -162,6 +164,7 @@ const Pregunta: React.FC<{ d: QuizDatos; i: number; t: ReturnType<typeof tiempos
   const num = Math.ceil(restante);
   const colorCuenta = num === 3 ? "#2ec4b6" : num === 2 ? "#ffd23f" : "#ff4d4d";
   const latido = 1 + 0.12 * Math.max(0, 1 - ((f - t.cuenta) % fps) / 8);
+  const ejemplo = !!(o.ej && d.objetos[i].d) && f >= t.dato;
   const habla = f >= t.q && f < t.q + s(d.objetos[i].q);
   const pose = revelado ? POSES.celebra : enCuenta ? POSES.piensa : POSES.señala;
 
@@ -197,7 +200,12 @@ const Pregunta: React.FC<{ d: QuizDatos; i: number; t: ReturnType<typeof tiempos
           <div style={{ transform: `scale(${sr})`, background: "#ffd23f", border: `9px solid ${TINTA}`, borderRadius: 40, padding: "6px 54px", boxShadow: `0 12px 0 ${TINTA}` }}>
             <Texto size={cabe(o.en, 150, 880)} color={TINTA}>{o.en.toUpperCase()}</Texto>
           </div>
-          <div style={{
+          {ejemplo ? (
+            <div style={{ width: 700, marginLeft: 260, background: "#fff", border: `7px solid ${TINTA}`, borderRadius: 36, padding: "18px 30px", boxShadow: `0 10px 0 ${TINTA}`, transform: `scale(${spring({ frame: f - t.dato, fps, config: { damping: 12 } })})` }}>
+              <Texto size={cabe(o.ej!, 58, 1150)} color={TINTA}>{o.ej}</Texto>
+              <Texto size={cabe(o.ej_es || "", 40, 1150)} color="#e2365b" style={{ marginTop: 10 }}>{o.ej_es}</Texto>
+            </div>
+          ) : <div style={{
             opacity: interpolate(f - t.revela, [8, 16], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }),
             background: f >= t.lenta ? "#fff" : "rgba(23,23,28,.82)", border: f >= t.lenta ? `6px solid ${TINTA}` : "6px solid transparent",
             borderRadius: 999, padding: "10px 38px",
@@ -206,7 +214,7 @@ const Pregunta: React.FC<{ d: QuizDatos; i: number; t: ReturnType<typeof tiempos
             {f >= t.lenta
               ? <Texto size={cabe("despacio: " + o.suena, 56, 800)} color={TINTA}>despacio: <span style={{ color: "#e2365b" }}>{o.suena}</span></Texto>
               : <Texto size={cabe("se pronuncia: " + o.suena, 52, 900)}>se pronuncia: <span style={{ color: "#ffd23f" }}>{o.suena}</span></Texto>}
-          </div>
+          </div>}
         </div>
       )}
       <svg width={1080} height={1920} style={{ position: "absolute" }}>
@@ -220,6 +228,7 @@ const Pregunta: React.FC<{ d: QuizDatos; i: number; t: ReturnType<typeof tiempos
       <Sequence from={t.revela} durationInFrames={s(0.6)}><Audio src={staticFile(`${d.carpeta}/ding.wav`)} volume={0.7} /></Sequence>
       <Sequence from={t.voz}><Audio src={staticFile(`${d.carpeta}/a${i + 1}.mp3`)} /></Sequence>
       <Sequence from={t.lenta}><Audio src={staticFile(`${d.carpeta}/l${i + 1}.mp3`)} /></Sequence>
+      {o.ej && d.objetos[i].d ? <Sequence from={t.dato}><Audio src={staticFile(`${d.carpeta}/d${i + 1}.mp3`)} /></Sequence> : null}
     </AbsoluteFill>
   );
 };
@@ -309,7 +318,7 @@ export const Quiz: React.FC<{ d: QuizDatos }> = ({ d }) => {
         <Sequence key={`w${k}`} from={Math.max(0, b - 7)} durationInFrames={s(0.4)}><Audio src={staticFile(`${d.carpeta}/whoosh.wav`)} volume={0.6} /></Sequence>
       ))}
       <Audio loop src={staticFile(`quiz/${d.receta.musica}`)}
-        volume={(f) => (t.obj.some((o) => f >= o.de + o.voz - 3 && f < o.de + o.dura) ? 0.025 : 0.07)} />
+        volume={(f) => (d.receta.vol ?? 1) * (t.obj.some((o) => f >= o.de + o.voz - 3 && f < o.de + o.dura) ? 0.025 : 0.07)} />
     </AbsoluteFill>
   );
 };

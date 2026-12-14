@@ -25,7 +25,19 @@ HOY = AQUI / "hoy"
 IMG = RAIZ / "public" / "quiz" / "img"
 FLUENT = "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/"
 COLORES = ["#7c5cff", "#ff5c8a", "#ff9f1c", "#2ec4b6", "#3a86ff", "#e2365b", "#06a77d", "#f15bb5", "#8338ec", "#fb5607"]
-MUSICA = ("gracia--mischief-maker.mp3", "Mischief Maker")
+# varias pistas por turno (13/12): la misma música en todos los vídeos cuenta como contenido repetitivo
+# (archivo, nombre para el crédito, volumen para que suenen igual)
+MUSICAS = [
+    ("gracia--mischief-maker.mp3", "Mischief Maker", 1.0),
+    ("sneaky-snitch.mp3", "Sneaky Snitch", 1.77),
+    ("investigations.mp3", "Investigations", 2.29),
+    ("monkeys-spinning-monkeys.mp3", "Monkeys Spinning Monkeys", 2.01),
+]
+EJEMPLOS = {}   # palabra en español -> (frase de ejemplo, traducción)
+for _l in (AQUI / "ejemplos.txt").read_text(encoding="utf-8").splitlines():
+    _p = [x.strip() for x in _l.split("|")]
+    if len(_p) == 4 and not _l.startswith("#") and _p[1]:
+        EJEMPLOS[_p[0]] = (_p[1], _p[3])
 
 
 # ---------- lista de palabras ----------
@@ -142,7 +154,7 @@ def sin_repetir(opciones, previos, rnd):
     return t
 
 
-def textos(tema, info, cinco, rnd, previos=None, formato='normal'):
+def textos(tema, info, cinco, rnd, previos=None, formato='normal', musica=MUSICAS[0]):
     previos = set() if previos is None else previos
     frase = info["frase"]
     masc = frase.startswith("estos")
@@ -191,7 +203,7 @@ def textos(tema, info, cinco, rnd, previos=None, formato='normal'):
         "¿Cuántas acertaste? 👇 Escríbelo en los comentarios.\n"
         f"Palabras de hoy: {lista}\n"
         "#aprenderingles #ingles #inglesfacil #shorts\n\n"
-        f"Música: «{MUSICA[1]}» Kevin MacLeod (incompetech.com), licencia CC BY 4.0.\n"
+        f"Música: «{musica[1]}» Kevin MacLeod (incompetech.com), licencia CC BY 4.0.\n"
         "Dibujos 3D: Microsoft Fluent Emoji (MIT)."
     )
     etiquetas = ["aprender inglés", "inglés fácil", "vocabulario en inglés", "cómo se dice en inglés",
@@ -238,13 +250,15 @@ def preparar(cuantos):
         n = n_color + k - 1
         formato = "sombra" if n % 4 == 3 else "normal"   # 1 de cada 4: adivinar por la silueta
         info = temas.get(tema, temas["mezcla"])
-        intro, outro, titulo, desc, etiq = textos(tema, info, [p for p, _ in objetos], rnd, previos, formato)
+        pista = MUSICAS[n % len(MUSICAS)]
+        intro, outro, titulo, desc, etiq = textos(tema, info, [p for p, _ in objetos], rnd, previos, formato, pista)
         nombre = f"q{ahora:%Y%m%d-%H%M}-{k}"
         receta = {
             "idioma": "inglés", "formato": formato, "estilo": n % 3, "bandera": "us",
             "voz_es": "es-ES-AlvaroNeural", "ritmo_es": "-4%", "voz_en": "en-US-AndrewNeural",
-            "intro": intro, "titulo": "¿Lo sabes en INGLÉS?", "outro": outro, "musica": MUSICA[0],
+            "intro": intro, "titulo": "¿Lo sabes en INGLÉS?", "outro": outro, "musica": pista[0], "vol": pista[2],
             "objetos": [{"es": p["es"], "en": p["en"], "suena": p["suena"], "img": img,
+                         "ej": EJEMPLOS.get(p["es"], ("", ""))[0], "ej_es": EJEMPLOS.get(p["es"], ("", ""))[1],
                          "color": COLORES[(n_color + k * 5 + i) % len(COLORES)]} for i, (p, img) in enumerate(objetos)],
             "tema": tema,
             "claves": [p["clave"] for p, _ in objetos],

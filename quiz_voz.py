@@ -76,7 +76,10 @@ async def main():
         # respuesta: una vez a ritmo normal y otra despacio, más alta que la voz en español
         a = await decir(f"{o['en']}.", r["voz_en"], "-5%", OUT / f"a{n}.mp3", "+60%")
         l = await decir(f"{o['en']}.", r["voz_en"], "-50%", OUT / f"l{n}.mp3", "+60%")
-        datos["objetos"].append({"q": q, "a": a, "l": l})
+        dato = {"q": q, "a": a, "l": l}
+        if o.get("ej"):   # frase de ejemplo tras la respuesta (13/12: más contenido propio)
+            dato["d"] = await decir(o["ej"], r["voz_en"], "-10%", OUT / f"d{n}.mp3", "+60%")
+        datos["objetos"].append(dato)
         print(n, o["en"], q, a, l)
     tono(OUT / "tic.wav", [(1300, 0.09)], 0.35)
     tono(OUT / "ding.wav", [(880, 0.12), (1320, 0.35)], 0.4)

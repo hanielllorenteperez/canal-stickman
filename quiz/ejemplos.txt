@@ -1,0 +1,502 @@
+# Frase de ejemplo por palabra (se oye y se lee tras la respuesta): palabra en español | inglés | portugués | traducción
+manzana|I eat an apple.|Eu como uma maçã.|Como una manzana.
+plátano|The banana is yellow.|A banana é amarela.|El plátano es amarillo.
+uvas|I love grapes.|Eu adoro uvas.|Me encantan las uvas.
+fresa|The strawberry is sweet.|O morango é doce.|La fresa es dulce.
+cerezas|Cherries are red.|As cerejas são vermelhas.|Las cerezas son rojas.
+piña|The pineapple is ripe.|O abacaxi está maduro.|La piña está madura.
+sandía|The watermelon is huge.|A melancia é enorme.|La sandía es enorme.
+limón|The lemon is sour.|O limão é azedo.|El limón es ácido.
+lima|Add some lime juice.|Coloque suco de limão.|Añade zumo de lima.
+pera|This pear is soft.|Esta pera está macia.|Esta pera está blanda.
+melocotón|The peach smells good.|O pêssego cheira bem.|El melocotón huele bien.
+coco|I drink coconut water.|Eu bebo água de coco.|Bebo agua de coco.
+melón|The melon is cold.|O melão está gelado.|El melón está frío.
+arándanos|I want some blueberries.|Quero alguns mirtilos.|Quiero unos arándanos.
+aguacate|The avocado is green.|O abacate é verde.|El aguacate es verde.
+aceituna|One olive, please.|Uma azeitona, por favor.|Una aceituna, por favor.
+manzana verde|I prefer green apples.|Prefiro maçã verde.|Prefiero la manzana verde.
+castaña|The chestnut is hot.|A castanha está quente.|La castaña está caliente.
+cacahuetes|He eats peanuts.|Ele come amendoim.|Él come cacahuetes.
+mandarina|Peel the tangerine.|Descasque a tangerina.|Pela la mandarina.
+zanahoria|Rabbits like carrots.|Os coelhos gostam de cenoura.|A los conejos les gusta la zanahoria.
+tomate|Cut the tomato.|Corte o tomate.|Corta el tomate.
+patata|The potato is big.|A batata é grande.|La patata es grande.
+cebolla|Onions make me cry.|A cebola me faz chorar.|La cebolla me hace llorar.
+ajo|Add a little garlic.|Coloque um pouco de alho.|Añade un poco de ajo.
+brócoli|Broccoli is healthy.|O brócolis é saudável.|El brócoli es sano.
+pepino|The cucumber is fresh.|O pepino está fresco.|El pepino está fresco.
+berenjena|I cook eggplant.|Eu cozinho berinjela.|Cocino berenjena.
+pimiento|The pepper is red.|O pimentão é vermelho.|El pimiento es rojo.
+guindilla|This chili pepper burns.|Essa pimenta arde.|Esta guindilla pica.
+maíz|I like corn.|Eu gosto de milho.|Me gusta el maíz.
+lechuga|Wash the lettuce.|Lave a alface.|Lava la lechuga.
+guisantes|I don't like peas.|Não gosto de ervilhas.|No me gustan los guisantes.
+jengibre|Ginger tea is good.|O chá de gengibre é bom.|El té de jengibre es bueno.
+boniato|The sweet potato is tasty.|A batata-doce é gostosa.|El boniato está rico.
+judías|We eat beans.|Nós comemos feijão.|Comemos judías.
+ensalada|The salad is ready.|A salada está pronta.|La ensalada está lista.
+champiñón|I want mushroom soup.|Quero sopa de cogumelo.|Quiero sopa de champiñón.
+pan|The bread is fresh.|O pão está fresco.|El pan está recién hecho.
+queso|I love cheese.|Eu adoro queijo.|Me encanta el queso.
+huevo|I fry an egg.|Eu frito um ovo.|Frío un huevo.
+hamburguesa|I want a hamburger.|Quero um hambúrguer.|Quiero una hamburguesa.
+patatas fritas|French fries, please.|Batata frita, por favor.|Patatas fritas, por favor.
+perrito caliente|He eats a hot dog.|Ele come um cachorro-quente.|Él come un perrito caliente.
+palomitas|Popcorn and a movie.|Pipoca e um filme.|Palomitas y una película.
+galleta|Do you want a cookie?|Você quer um biscoito?|¿Quieres una galleta?
+tarta de cumpleaños|Look at the birthday cake!|Olha o bolo de aniversário!|¡Mira la tarta de cumpleaños!
+magdalena|This cupcake is pink.|Este bolinho é rosa.|Esta magdalena es rosa.
+rosquilla|One doughnut, please.|Uma rosquinha, por favor.|Una rosquilla, por favor.
+helado|I want ice cream.|Quero sorvete.|Quiero helado.
+caramelo|The candy is sweet.|A bala é doce.|El caramelo es dulce.
+piruleta|She has a lollipop.|Ela tem um pirulito.|Ella tiene una piruleta.
+miel|Bees make honey.|As abelhas fazem mel.|Las abejas hacen miel.
+mantequilla|Bread and butter.|Pão com manteiga.|Pan con mantequilla.
+leche|I drink milk.|Eu bebo leite.|Bebo leche.
+arroz|We cook rice.|Nós cozinhamos arroz.|Cocinamos arroz.
+espaguetis|I love spaghetti.|Eu adoro espaguete.|Me encantan los espaguetis.
+tortitas|Pancakes for breakfast.|Panquecas no café da manhã.|Tortitas para desayunar.
+gofre|The waffle has honey.||El gofre lleva miel.
+beicon|The bacon is crispy.|O toucinho está crocante.|El beicon está crujiente.
+sal|Pass me the salt.|Me passa o sal.|Pásame la sal.
+muslo de pollo|I want a chicken leg.|Quero uma coxa de frango.|Quiero un muslo de pollo.
+filete|The steak is juicy.|O bife está suculento.|El filete está jugoso.
+tarta|The pie is warm.|A torta está quente.|La tarta está caliente.
+chocolatina|A chocolate bar, please.|Uma barra de chocolate, por favor.|Una chocolatina, por favor.
+café|Coffee in the morning.|Café de manhã.|Café por la mañana.
+zumo|I drink orange juice.|Eu bebo suco de laranja.|Bebo zumo de naranja.
+pastel|The cake is delicious.|O bolo está delicioso.|El pastel está delicioso.
+sándwich|I make a sandwich.|Eu faço um sanduíche.|Preparo un sándwich.
+cereales|Cereal with milk.|Cereal com leite.|Cereales con leche.
+tetera|The teapot is hot.|O bule está quente.|La tetera está caliente.
+cuchara|I need a spoon.|Preciso de uma colher.|Necesito una cuchara.
+cuchillo|Careful with the knife.|Cuidado com a faca.|Cuidado con el cuchillo.
+cubiertos|The cutlery is clean.|Os talheres estão limpos.|Los cubiertos están limpios.
+taza|A cup of tea.|Uma xícara de chá.|Una taza de té.
+vaso|A glass of water.|Um copo de água.|Un vaso de agua.
+copa de vino|This wine glass is elegant.|Essa taça de vinho é elegante.|Esta copa de vino es elegante.
+tarro|Open the jar.|Abra o pote.|Abre el tarro.
+plato|The plate is empty.|O prato está vazio.|El plato está vacío.
+sartén|Use the frying pan.|Use a frigideira.|Usa la sartén.
+olla|The pot is full.|A panela está cheia.|La olla está llena.
+palillos|I eat with chopsticks.|Eu como com hashi.|Como con palillos.
+fiambrera|My lunch box is blue.|Minha marmita é azul.|Mi fiambrera es azul.
+lata|Recycle the can.|Recicle a lata.|Recicla la lata.
+cesta|The basket has fruit.|A cesta tem frutas.|La cesta tiene fruta.
+biberón|The baby bottle is warm.|A mamadeira está morna.|El biberón está tibio.
+casa|My house is small.|Minha casa é pequena.|Mi casa es pequeña.
+puerta|Close the door.|Feche a porta.|Cierra la puerta.
+ventana|Open the window.|Abra a janela.|Abre la ventana.
+cama|I go to bed.|Eu vou para a cama.|Me voy a la cama.
+silla|Sit on the chair.|Sente na cadeira.|Siéntate en la silla.
+sofá|The couch is comfortable.|O sofá é confortável.|El sofá es cómodo.
+espejo|Look in the mirror.|Olhe no espelho.|Mírate en el espejo.
+llave|Where is my key?|Onde está minha chave?|¿Dónde está mi llave?
+vela|Light the candle.|Acenda a vela.|Enciende la vela.
+bombilla|Change the light bulb.|Troque a lâmpada.|Cambia la bombilla.
+escoba|I use the broom.|Eu uso a vassoura.|Uso la escoba.
+cubo|Fill the bucket.|Encha o balde.|Llena el cubo.
+despertador|The alarm clock is ringing.|O despertador está tocando.|El despertador está sonando.
+cuadro|I like that picture.|Gosto desse quadro.|Me gusta ese cuadro.
+papelera|The trash can is full.|A lixeira está cheia.|La papelera está llena.
+planta|Water the plant.|Regue a planta.|Riega la planta.
+caja|What's in the box?|O que tem na caixa?|¿Qué hay en la caja?
+regalo|This gift is for you.|Este presente é para você.|Este regalo es para ti.
+linterna|Turn on the flashlight.|Ligue a lanterna.|Enciende la linterna.
+pila|I need a new battery.|Preciso de uma pilha nova.|Necesito una pila nueva.
+enchufe|The plug is broken.|O plugue está quebrado.|El enchufe está roto.
+candado|The lock is closed.|O cadeado está fechado.|El candado está cerrado.
+leña|We need more wood.|Precisamos de mais lenha.|Necesitamos más leña.
+reloj|My watch is new.|Meu relógio é novo.|Mi reloj es nuevo.
+reloj de arena|Turn the hourglass.|Vire a ampulheta.|Dale la vuelta al reloj de arena.
+hilo|I need red thread.|Preciso de linha vermelha.|Necesito hilo rojo.
+aguja|The needle is sharp.|A agulha é afiada.|La aguja está afilada.
+imperdible|Use a safety pin.|Use um alfinete.|Usa un imperdible.
+ovillo de lana|The cat plays with yarn.|O gato brinca com o novelo.|El gato juega con el ovillo.
+ascensor|Take the elevator.|Pegue o elevador.|Coge el ascensor.
+bañera|The bathtub is full.|A banheira está cheia.|La bañera está llena.
+ducha|I take a shower.|O chuveiro está ligado.|Me doy una ducha.
+jabón|Use the soap.|Use o sabonete.|Usa el jabón.
+esponja|The sponge is wet.|A esponja está molhada.|La esponja está mojada.
+cepillo de dientes|This is my toothbrush.|Esta é minha escova de dentes.|Este es mi cepillo de dientes.
+váter|The toilet is clean.|O vaso sanitário está limpo.|El váter está limpio.
+desatascador|We need a plunger.|Precisamos de um desentupidor.|Necesitamos un desatascador.
+papel higiénico|There's no toilet paper!|Acabou o papel higiênico!|¡No hay papel higiénico!
+cuchilla de afeitar|The razor is sharp.|A lâmina de barbear é afiada.|La cuchilla está afilada.
+crema|Put on some lotion.|Passe um pouco de creme.|Ponte un poco de crema.
+burbujas|Look at the bubbles!|Olha as bolhas!|¡Mira las burbujas!
+pintalabios|Her lipstick is red.|O batom dela é vermelho.|Su pintalabios es rojo.
+camiseta|I wear a T-shirt.|Eu uso camiseta.|Llevo una camiseta.
+vaqueros|These jeans are new.|Essa calça jeans é nova.|Estos vaqueros son nuevos.
+vestido|Your dress is beautiful.|Seu vestido é lindo.|Tu vestido es precioso.
+abrigo|Put on your coat.|Vista o casaco.|Ponte el abrigo.
+bufanda|The scarf is warm.|O cachecol é quentinho.|La bufanda abriga.
+guantes|Where are my gloves?|Onde estão minhas luvas?|¿Dónde están mis guantes?
+calcetines|My socks are white.|Minhas meias são brancas.|Mis calcetines son blancos.
+corbata|He wears a tie.|Ele usa gravata.|Él lleva corbata.
+gorra|I like your cap.|Gostei do seu boné.|Me gusta tu gorra.
+sombrero de copa|The magician has a top hat.|O mágico tem uma cartola.|El mago tiene un sombrero de copa.
+sombrero|Take off your hat.|Tire o chapéu.|Quítate el sombrero.
+bota|I lost one boot.|Perdi uma bota.|Perdí una bota.
+bota de montaña|A hiking boot lasts long.||Una bota de montaña dura mucho.
+zapatilla|My sneaker is dirty.|Meu tênis está sujo.|Mi zapatilla está sucia.
+zapato|This shoe is small.|Este sapato está pequeno.|Este zapato me queda pequeño.
+zapato de tacón|She wears high heels.|Ela usa salto alto.|Ella lleva tacones.
+chancla|Where is my flip-flop?|Cadê meu chinelo?|¿Dónde está mi chancla?
+sandalia|I wear sandals in summer.|Uso sandália no verão.|Uso sandalias en verano.
+pantalones cortos|He wears shorts.|Ele usa bermuda.|Él lleva pantalones cortos.
+bañador|Bring your swimsuit.|Leve o maiô.|Trae el bañador.
+calzoncillos|Clean underwear, please.|Cueca limpa, por favor.|Ropa interior limpia, por favor.
+blusa|The blouse is elegant.|A blusa é elegante.|La blusa es elegante.
+bolso|Her handbag is big.|A bolsa dela é grande.|Su bolso es grande.
+mochila|My backpack is heavy.|Minha mochila está pesada.|Mi mochila pesa.
+maletín|He carries a briefcase.|Ele leva uma pasta.|Él lleva un maletín.
+gafas|I wear glasses.|Eu uso óculos.|Uso gafas.
+gafas de sol|Don't forget your sunglasses.|Não esqueça os óculos de sol.|No olvides las gafas de sol.
+anillo|What a pretty ring!|Que anel bonito!|¡Qué anillo tan bonito!
+corona|The king has a crown.|O rei tem uma coroa.|El rey tiene una corona.
+bata|The doctor wears a lab coat.|O médico usa jaleco.|El médico lleva bata.
+zapatillas de ballet|She has new ballet shoes.||Ella tiene zapatillas de ballet nuevas.
+chaleco|He wears a vest.|Ele usa um colete.|Él lleva chaleco.
+casco|Wear your helmet.|Use o capacete.|Ponte el casco.
+birrete|She throws her graduation cap.|Ela joga o capelo.|Ella lanza el birrete.
+oreja|My ear hurts.|Minha orelha dói.|Me duele la oreja.
+nariz|Touch your nose.|Toque o nariz.|Tócate la nariz.
+ojo|Close one eye.|Feche um olho.|Cierra un ojo.
+boca|Open your mouth.|Abra a boca.|Abre la boca.
+lengua|Show me your tongue.|Mostre a língua.|Enséñame la lengua.
+diente|I have a loose tooth.|Tenho um dente mole.|Tengo un diente flojo.
+pierna|He broke his leg.|Ele quebrou a perna.|Se rompió la pierna.
+pie|My foot is cold.|Meu pé está gelado.|Tengo el pie frío.
+cerebro|The brain never stops.|O cérebro nunca para.|El cerebro nunca se detiene.
+pulmones|Lungs help us breathe.|Os pulmões nos ajudam a respirar.|Los pulmones nos ayudan a respirar.
+corazón|My heart beats fast.|Meu coração bate forte.|Mi corazón late rápido.
+hueso|The dog has a bone.|O cachorro tem um osso.|El perro tiene un hueso.
+músculo|This muscle hurts.|Este músculo dói.|Me duele este músculo.
+perro|The dog runs.|O cachorro corre.|El perro corre.
+gato|The cat sleeps.|O gato dorme.|El gato duerme.
+vaca|The cow gives milk.|A vaca dá leite.|La vaca da leche.
+cerdo|The pig is dirty.|O porco está sujo.|El cerdo está sucio.
+caballo|I ride a horse.|Eu ando a cavalo.|Monto a caballo.
+oveja|The sheep has wool.|A ovelha tem lã.|La oveja tiene lana.
+cabra|The goat climbs rocks.|A cabra sobe nas pedras.|La cabra trepa rocas.
+gallina|The chicken lays eggs.|A galinha põe ovos.|La gallina pone huevos.
+gallo|The rooster sings early.|O galo canta cedo.|El gallo canta temprano.
+pollito|The chick is tiny.|O pintinho é pequenino.|El pollito es diminuto.
+pato|The duck can swim.|O pato sabe nadar.|El pato sabe nadar.
+pavo|The turkey is big.|O peru é grande.|El pavo es grande.
+burro|The donkey is strong.|O burro é forte.|El burro es fuerte.
+conejo|The rabbit jumps.|O coelho pula.|El conejo salta.
+ratón|The mouse likes cheese.|O rato gosta de queijo.|Al ratón le gusta el queso.
+ganso|The goose is noisy.|O ganso é barulhento.|El ganso es ruidoso.
+búfalo|The buffalo is heavy.|O búfalo é pesado.|El búfalo es pesado.
+paloma|A white dove.|Uma pomba branca.|Una paloma blanca.
+pájaro|The bird can fly.|O pássaro sabe voar.|El pájaro sabe volar.
+tractor|The farmer drives a tractor.|O fazendeiro dirige um trator.|El granjero conduce un tractor.
+león|The lion roars.|O leão ruge.|El león ruge.
+tigre|The tiger has stripes.|O tigre tem listras.|El tigre tiene rayas.
+elefante|The elephant is huge.|O elefante é enorme.|El elefante es enorme.
+jirafa|The giraffe is tall.|A girafa é alta.|La jirafa es alta.
+cebra|The zebra has stripes.|A zebra tem listras.|La cebra tiene rayas.
+mono|The monkey eats bananas.|O macaco come banana.|El mono come plátanos.
+oso|The bear is sleeping.|O urso está dormindo.|El oso está durmiendo.
+oso polar|Polar bears love snow.|O urso-polar adora neve.|Al oso polar le encanta la nieve.
+lobo|The wolf howls.|O lobo uiva.|El lobo aúlla.
+zorro|The fox is clever.|A raposa é esperta.|El zorro es astuto.
+ciervo|The deer runs fast.|O veado corre rápido.|El ciervo corre rápido.
+canguro|The kangaroo jumps high.|O canguru pula alto.|El canguro salta alto.
+hipopótamo|The hippo likes water.|O hipopótamo gosta de água.|Al hipopótamo le gusta el agua.
+rinoceronte|The rhino has a horn.|O rinoceronte tem um chifre.|El rinoceronte tiene un cuerno.
+camello|The camel crosses the desert.|O camelo atravessa o deserto.|El camello cruza el desierto.
+serpiente|The snake is long.|A cobra é comprida.|La serpiente es larga.
+cocodrilo|The crocodile has big teeth.|O crocodilo tem dentes grandes.|El cocodrilo tiene dientes grandes.
+tortuga|The turtle is slow.|A tartaruga é lenta.|La tortuga es lenta.
+rana|The frog jumps.|O sapo pula.|La rana salta.
+lagarto|The lizard likes the sun.|O lagarto gosta de sol.|Al lagarto le gusta el sol.
+murciélago|The bat flies at night.|O morcego voa à noite.|El murciélago vuela de noche.
+búho|The owl sees at night.|A coruja enxerga à noite.|El búho ve de noche.
+águila|The eagle flies high.|A águia voa alto.|El águila vuela alto.
+loro|The parrot can talk.|O papagaio sabe falar.|El loro sabe hablar.
+pingüino|The penguin walks funny.|O pinguim anda engraçado.|El pingüino camina gracioso.
+flamenco|The flamingo is pink.|O flamingo é rosa.|El flamenco es rosa.
+pavo real|The peacock is colorful.|O pavão é colorido.|El pavo real es colorido.
+cisne|The swan is elegant.|O cisne é elegante.|El cisne es elegante.
+erizo|The hedgehog has spikes.|O ouriço tem espinhos.|El erizo tiene púas.
+ardilla|The chipmunk hides nuts.|O esquilo esconde nozes.|La ardilla esconde nueces.
+mapache|The raccoon washes its food.|O guaxinim lava a comida.|El mapache lava su comida.
+mofeta|The skunk smells bad.|O gambá cheira mal.|La mofeta huele mal.
+perezoso|The sloth moves slowly.|O bicho-preguiça anda devagar.|El perezoso se mueve despacio.
+nutria|The otter swims well.|A lontra nada bem.|La nutria nada bien.
+castor|The beaver builds dams.|O castor constrói represas.|El castor construye presas.
+tejón|The badger digs holes.||El tejón cava agujeros.
+alce|The moose is very big.|O alce é muito grande.|El alce es muy grande.
+jabalí|The wild boar is strong.|O javali é forte.|El jabalí es fuerte.
+leopardo|The leopard has spots.|O leopardo tem manchas.|El leopardo tiene manchas.
+gorila|The gorilla is very strong.|O gorila é muito forte.|El gorila es muy fuerte.
+unicornio|The unicorn is magical.|O unicórnio é mágico.|El unicornio es mágico.
+dragón|The dragon breathes fire.|O dragão solta fogo.|El dragón echa fuego.
+dinosaurio|The dinosaur was giant.|O dinossauro era gigante.|El dinosaurio era gigante.
+mamut|The mammoth had long tusks.|O mamute tinha presas longas.|El mamut tenía colmillos largos.
+pez|The fish swims.|O peixe nada.|El pez nada.
+tiburón|The shark is fast.|O tubarão é rápido.|El tiburón es rápido.
+ballena|The whale is enormous.|A baleia é enorme.|La ballena es enorme.
+delfín|The dolphin is smart.|O golfinho é inteligente.|El delfín es inteligente.
+pulpo|The octopus has eight arms.|O polvo tem oito braços.|El pulpo tiene ocho brazos.
+cangrejo|The crab walks sideways.|O caranguejo anda de lado.|El cangrejo camina de lado.
+langosta|The lobster has claws.|A lagosta tem pinças.|La langosta tiene pinzas.
+calamar|The squid uses ink.|A lula solta tinta.|El calamar suelta tinta.
+medusa|The jellyfish can sting.|A água-viva pode queimar.|La medusa puede picar.
+foca|The seal loves fish.|A foca adora peixe.|A la foca le encanta el pescado.
+concha|I found a shell.|Achei uma concha.|Encontré una concha.
+ostra|The oyster has a pearl.|A ostra tem uma pérola.|La ostra tiene una perla.
+pez globo|The blowfish puffs up.|O baiacu fica inchado.|El pez globo se infla.
+pez tropical|This tropical fish is colorful.|Esse peixe tropical é colorido.|Este pez tropical es colorido.
+coral|Coral is alive.|O coral é um ser vivo.|El coral está vivo.
+hormiga|The ant works hard.|A formiga trabalha muito.|La hormiga trabaja mucho.
+abeja|The bee likes flowers.|A abelha gosta de flores.|A la abeja le gustan las flores.
+mariposa|The butterfly is beautiful.|A borboleta é linda.|La mariposa es preciosa.
+mariquita|The ladybug is red.|A joaninha é vermelha.|La mariquita es roja.
+araña|The spider has eight legs.|A aranha tem oito patas.|La araña tiene ocho patas.
+telaraña|Look at that spider web.|Olha aquela teia de aranha.|Mira esa telaraña.
+mosca|There's a fly in my soup.|Tem uma mosca na sopa.|Hay una mosca en mi sopa.
+mosquito|A mosquito bit me.|Um pernilongo me picou.|Me picó un mosquito.
+escarabajo|The beetle is shiny.|O besouro é brilhante.|El escarabajo brilla.
+grillo|The cricket sings at night.|O grilo canta à noite.|El grillo canta de noche.
+cucaracha|I saw a cockroach!|Vi uma barata!|¡Vi una cucaracha!
+gusano|The worm lives underground.|A minhoca vive na terra.|El gusano vive bajo tierra.
+escorpión|The scorpion is dangerous.|O escorpião é perigoso.|El escorpión es peligroso.
+oruga|The caterpillar eats leaves.|A lagarta come folhas.|La oruga come hojas.
+libro|I read a book.|Eu leio um livro.|Leo un libro.
+libros|These books are old.||Estos libros son antiguos.
+cuaderno|Write in your notebook.|Escreva no caderno.|Escribe en tu cuaderno.
+lápiz|Lend me your pencil.|Me empresta o lápis.|Préstame tu lápiz.
+bolígrafo|The pen is blue.|A caneta é azul.|El bolígrafo es azul.
+cera|I draw with a crayon.|Desenho com giz de cera.|Dibujo con una cera.
+regla|Use a ruler.|Use uma régua.|Usa una regla.
+escuadra|The set square is plastic.|O esquadro é de plástico.|La escuadra es de plástico.
+clip|I need a paperclip.|Preciso de um clipe.|Necesito un clip.
+chincheta|Careful with the pushpin.|Cuidado com a tachinha.|Cuidado con la chincheta.
+calendario|Check the calendar.|Olhe o calendário.|Mira el calendario.
+portapapeles|The list is on the clipboard.|A lista está na prancheta.|La lista está en el portapapeles.
+sobre|Open the envelope.|Abra o envelope.|Abre el sobre.
+buzón|Check the mailbox.|Veja a caixa de correio.|Mira el buzón.
+periódico|He reads the newspaper.|Ele lê o jornal.|Él lee el periódico.
+pincel|Clean the paintbrush.|Limpe o pincel.|Limpia el pincel.
+lupa|Use the magnifying glass.|Use a lupa.|Usa la lupa.
+microscopio|Look through the microscope.|Olhe no microscópio.|Mira por el microscopio.
+telescopio|I see stars with a telescope.|Vejo estrelas com o telescópio.|Veo estrellas con el telescopio.
+tubo de ensayo|The test tube is glass.|O tubo de ensaio é de vidro.|El tubo de ensayo es de vidrio.
+mapa|Look at the map.|Olhe o mapa.|Mira el mapa.
+etiqueta|Read the label.|Leia a etiqueta.|Lee la etiqueta.
+pergamino|The scroll is very old.|O pergaminho é muito antigo.|El pergamino es muy antiguo.
+recibo|Keep the receipt.|Guarde o recibo.|Guarda el recibo.
+ábaco|I count with an abacus.|Eu conto com o ábaco.|Cuento con un ábaco.
+archivador|It's in the filing cabinet.|Está no arquivo.|Está en el archivador.
+martillo|Hit it with the hammer.|Bata com o martelo.|Dale con el martillo.
+llave inglesa|Pass me the wrench.|Me passa a chave inglesa.|Pásame la llave inglesa.
+destornillador|I need a screwdriver.|Preciso de uma chave de fenda.|Necesito un destornillador.
+sierra|The saw cuts wood.|O serrote corta madeira.|La sierra corta madera.
+hacha|The axe is heavy.|O machado é pesado.|El hacha pesa.
+tuerca y tornillo|I need a nut and bolt.|Preciso de porca e parafuso.|Necesito una tuerca y un tornillo.
+engranaje|The gear is turning.|A engrenagem está girando.|El engranaje está girando.
+caja de herramientas|Bring the toolbox.|Traga a caixa de ferramentas.|Trae la caja de herramientas.
+pico|Miners use a pickaxe.|Os mineiros usam picareta.|Los mineros usan pico.
+gancho|Hang it on the hook.|Pendure no gancho.|Cuélgalo en el gancho.
+cadena|The chain is strong.|A corrente é forte.|La cadena es fuerte.
+ladrillo|The wall is made of brick.|A parede é de tijolo.|La pared es de ladrillo.
+nudo|Tie a knot.|Faça um nó.|Haz un nudo.
+escalera|Climb the ladder.|Suba na escada.|Sube por la escalera.
+imán|The magnet sticks.|O ímã gruda.|El imán se pega.
+tornillo de banco|Tighten the clamp.|Aperte o grampo.|Aprieta el tornillo.
+extintor|Where's the fire extinguisher?|Onde está o extintor?|¿Dónde está el extintor?
+coche|My car is red.|Meu carro é vermelho.|Mi coche es rojo.
+autobús|I take the bus.|Eu pego o ônibus.|Cojo el autobús.
+camión|The truck is big.|O caminhão é grande.|El camión es grande.
+bicicleta|I ride my bicycle.|Eu ando de bicicleta.|Monto en bicicleta.
+moto|The motorcycle is fast.|A moto é rápida.|La moto es rápida.
+avión|The airplane takes off.|O avião decola.|El avión despega.
+helicóptero|The helicopter lands.|O helicóptero pousa.|El helicóptero aterriza.
+barco|The ship is in the port.|O navio está no porto.|El barco está en el puerto.
+velero|The sailboat uses the wind.|O veleiro usa o vento.|El velero usa el viento.
+canoa|We paddle the canoe.|Nós remamos a canoa.|Remamos en la canoa.
+tren|The train is late.|O trem está atrasado.|El tren llega tarde.
+cohete|The rocket goes to space.|O foguete vai para o espaço.|El cohete va al espacio.
+ambulancia|Call an ambulance!|Chame uma ambulância!|¡Llama a una ambulancia!
+camión de bomberos|The fire truck is coming.|O caminhão de bombeiros está vindo.|Viene el camión de bomberos.
+patinete|He rides a scooter.|Ele anda de patinete.|Él va en patinete.
+monopatín|I learn to skateboard.|Aprendo a andar de skate.|Aprendo a montar en monopatín.
+patín|She has new roller skates.|Ela tem patins novos.|Ella tiene patines nuevos.
+trineo|The sled slides on snow.|O trenó desliza na neve.|El trineo se desliza en la nieve.
+paracaídas|Open the parachute!|Abra o paraquedas!|¡Abre el paracaídas!
+furgoneta|The van is white.||La furgoneta es blanca.
+semáforo|The traffic light is red.|O semáforo está vermelho.|El semáforo está en rojo.
+surtidor de gasolina|Stop at the gas pump.|Pare na bomba de gasolina.|Para en el surtidor.
+rueda|The wheel is flat.|A roda está furada.|La rueda está pinchada.
+lancha|The speedboat is very fast.|A lancha é muito rápida.|La lancha es muy rápida.
+satélite|The satellite orbits Earth.|O satélite gira em volta da Terra.|El satélite orbita la Tierra.
+camioneta|He drives a pickup truck.|Ele dirige uma caminhonete.|Él conduce una camioneta.
+guitarra|I play the guitar.|Eu toco guitarra.|Toco la guitarra.
+violín|The violin sounds sweet.|O violino tem um som doce.|El violín suena dulce.
+tambor|He beats the drum.|Ele bate o tambor.|Él toca el tambor.
+trompeta|The trumpet is loud.|O trompete é alto.|La trompeta suena fuerte.
+saxofón|She plays the saxophone.|Ela toca saxofone.|Ella toca el saxofón.
+acordeón|My uncle plays the accordion.|Meu tio toca sanfona.|Mi tío toca el acordeón.
+flauta|The flute is light.|A flauta é leve.|La flauta es ligera.
+micrófono|Speak into the microphone.|Fale no microfone.|Habla al micrófono.
+auriculares|Put on your headphones.|Coloque os fones de ouvido.|Ponte los auriculares.
+altavoz|The speaker is loud.|A caixa de som está alta.|El altavoz suena fuerte.
+radio|Turn on the radio.|Ligue o rádio.|Enciende la radio.
+nota musical|I hear a musical note.|Ouço uma nota musical.|Oigo una nota musical.
+campana|The bell is ringing.|O sino está tocando.|La campana está sonando.
+megáfono|He shouts into a megaphone.|Ele grita no megafone.|Él grita por el megáfono.
+piano|The piano has many keys.||El piano tiene muchas teclas.
+maracas|Shake the maracas.|Balance as maracas.|Agita las maracas.
+banjo|The banjo has strings.|O banjo tem cordas.|El banjo tiene cuerdas.
+partitura|I read the sheet music.|Eu leio a partitura.|Leo la partitura.
+balón de fútbol|Kick the soccer ball.|Chute a bola de futebol.|Patea el balón.
+baloncesto|I love basketball.|Eu adoro basquete.|Me encanta el baloncesto.
+béisbol|They play baseball.|Eles jogam beisebol.|Ellos juegan béisbol.
+voleibol|We play volleyball.|Nós jogamos vôlei.|Jugamos voleibol.
+bolos|Let's go bowling.|Vamos jogar boliche.|Vamos a jugar a los bolos.
+patín de hielo|Tie your ice skate.|Amarre os patins de gelo.|Átate el patín de hielo.
+esquís|My skis are long.|Meus esquis são compridos.|Mis esquís son largos.
+portería|What a great goal!|Que golaço!|¡Qué golazo!
+palo de hockey|He holds a hockey stick.|Ele segura um taco de hóquei.|Él sostiene un palo de hockey.
+raqueta|My racket is new.|Minha raquete é nova.|Mi raqueta es nueva.
+medalla de oro|She won a gold medal.|Ela ganhou a medalha de ouro.|Ella ganó la medalla de oro.
+caña de pescar|Take your fishing rod.|Leve a vara de pescar.|Lleva la caña de pescar.
+arco y flecha|He uses a bow and arrow.|Ele usa arco e flecha.|Él usa arco y flecha.
+trofeo|We won the trophy!|Ganhamos o troféu!|¡Ganamos el trofeo!
+medalla|I have a medal.|Eu tenho uma medalha.|Tengo una medalla.
+pelota de tenis|The tennis ball is yellow.|A bola de tênis é amarela.|La pelota de tenis es amarilla.
+balón de rugby|The rugby ball is oval.|A bola de rúgbi é oval.|El balón de rugby es ovalado.
+guantes de boxeo|He wears boxing gloves.|Ele usa luvas de boxe.|Él lleva guantes de boxeo.
+diana|Aim at the target.|Mire no alvo.|Apunta a la diana.
+sol|The sun is shining.|O sol está brilhando.|El sol brilla.
+luna|The moon is full.|A lua está cheia.|La luna está llena.
+estrella|I see a star.|Vejo uma estrela.|Veo una estrella.
+nube|That cloud is huge.|Aquela nuvem é enorme.|Esa nube es enorme.
+lluvia|I like the rain.|Eu gosto da chuva.|Me gusta la lluvia.
+nieve|The snow is white.|A neve é branca.|La nieve es blanca.
+rayo|Lightning hit the tree.|O raio atingiu a árvore.|Un rayo cayó en el árbol.
+arcoíris|Look, a rainbow!|Olha, um arco-íris!|¡Mira, un arcoíris!
+copo de nieve|Each snowflake is different.|Cada floco de neve é diferente.|Cada copo de nieve es distinto.
+muñeco de nieve|Let's build a snowman.|Vamos fazer um boneco de neve.|Hagamos un muñeco de nieve.
+fuego|The fire is hot.|O fogo está quente.|El fuego quema.
+gota|A drop of water.|Uma gota de água.|Una gota de agua.
+ola|A big wave is coming.|Vem uma onda grande.|Viene una ola grande.
+montaña|We climb the mountain.|Nós subimos a montanha.|Subimos la montaña.
+volcán|The volcano is active.|O vulcão está ativo.|El volcán está activo.
+isla|The island is small.|A ilha é pequena.|La isla es pequeña.
+desierto|The desert is dry.|O deserto é seco.|El desierto es seco.
+árbol|The tree is old.|A árvore é antiga.|El árbol es viejo.
+pino|The pine tree is tall.|O pinheiro é alto.|El pino es alto.
+flor|This flower smells nice.|Essa flor é cheirosa.|Esta flor huele bien.
+rosa|I give you a rose.|Te dou uma rosa.|Te regalo una rosa.
+girasol|The sunflower follows the sun.|O girassol segue o sol.|El girasol sigue al sol.
+tulipán|Tulips bloom in spring.|A tulipa floresce na primavera.|El tulipán florece en primavera.
+hoja|The leaf is falling.|A folha está caindo.|La hoja está cayendo.
+trébol|I found a clover.|Achei um trevo.|Encontré un trébol.
+seta|Don't touch that toadstool.||No toques esa seta.
+piedra|The rock is heavy.|A pedra é pesada.|La piedra pesa.
+pluma|It's light as a feather.|É leve como uma pena.|Es ligero como una pluma.
+nido|The bird is in the nest.|O pássaro está no ninho.|El pájaro está en el nido.
+planeta|Mars is a red planet.|Marte é um planeta vermelho.|Marte es un planeta rojo.
+cometa|The comet has a tail.|O cometa tem uma cauda.|El cometa tiene cola.
+hielo|I want some ice.|Quero um pouco de gelo.|Quiero un poco de hielo.
+niebla|The fog is thick.|A neblina está densa.|La niebla es espesa.
+brote|A new sprout appears.|Nasce um broto novo.|Sale un brote nuevo.
+cactus|The cactus has spines.|O cacto tem espinhos.|El cactus tiene espinas.
+tornado|The tornado is coming.|O tornado está chegando.|Viene el tornado.
+palmera|I rest under a palm tree.|Descanso embaixo da palmeira.|Descanso bajo una palmera.
+caracol|The snail is very slow.|O caracol é muito lento.|El caracol es muy lento.
+globo|The balloon popped.|O balão estourou.|El globo explotó.
+osito de peluche|She hugs her teddy bear.|Ela abraça o ursinho de pelúcia.|Ella abraza su osito.
+dado|Roll the dice.|Jogue o dado.|Tira el dado.
+pieza de puzle|One puzzle piece is missing.|Falta uma peça de quebra-cabeça.|Falta una pieza del puzle.
+fuegos artificiales|The fireworks are amazing.|Os fogos de artifício são incríveis.|Los fuegos artificiales son increíbles.
+muñecas rusas|Nesting dolls come from Russia.|A matriosca vem da Rússia.|Las muñecas rusas vienen de Rusia.
+pistola de agua|I have a water gun.|Tenho uma pistola de água.|Tengo una pistola de agua.
+mando|Give me the controller.|Me dá o controle.|Dame el mando.
+varita mágica|The fairy has a magic wand.|A fada tem uma varinha mágica.|El hada tiene una varita mágica.
+bola de cristal|I don't have a crystal ball.|Não tenho bola de cristal.|No tengo una bola de cristal.
+calabaza|The pumpkin is orange.|A abóbora é laranja.|La calabaza es naranja.
+árbol de Navidad|We decorate the Christmas tree.|Enfeitamos a árvore de Natal.|Decoramos el árbol de Navidad.
+noria|The Ferris wheel is very high.|A roda-gigante é muito alta.|La noria es muy alta.
+montaña rusa|I love the roller coaster.|Adoro a montanha-russa.|Me encanta la montaña rusa.
+tiovivo|The carousel goes round.|O carrossel gira.|El tiovivo da vueltas.
+circo|The circus is in town.|O circo chegou à cidade.|El circo llegó a la ciudad.
+ajedrez|Do you play chess?|Você joga xadrez?|¿Juegas al ajedrez?
+carta|Pick a card.|Escolha uma carta.|Elige una carta.
+bola de discoteca|The disco ball shines.|O globo espelhado brilha.|La bola de discoteca brilla.
+lazo|She wears a red ribbon.|Ela usa um laço vermelho.|Ella lleva un lazo rojo.
+bumerán|The boomerang comes back.|O bumerangue volta.|El bumerán vuelve.
+yoyó|My yo-yo goes up and down.|Meu ioiô sobe e desce.|Mi yoyó sube y baja.
+piñata|Break the piñata!|Quebre a pinhata!|¡Rompe la piñata!
+confeti|Confetti everywhere!|Confete por todo lado!|¡Confeti por todas partes!
+petardo|The firecracker is noisy.|A bombinha faz barulho.|El petardo hace ruido.
+farolillo|The lantern is red.|A lanterna de papel é vermelha.|El farolillo es rojo.
+ordenador|My computer is slow.|Meu computador está lento.|Mi ordenador va lento.
+portátil|I work on my laptop.||Trabajo en mi portátil.
+móvil|My cell phone has no battery.|Meu celular está sem bateria.|Mi móvil no tiene batería.
+teléfono|The telephone is ringing.|O telefone está tocando.|El teléfono está sonando.
+televisión|We watch television.|Nós vemos televisão.|Vemos la televisión.
+teclado|The keyboard is new.|O teclado é novo.|El teclado es nuevo.
+impresora|The printer is out of paper.|A impressora está sem papel.|La impresora no tiene papel.
+cámara de fotos|Smile for the camera.|Sorria para a câmera.|Sonríe a la cámara.
+videocámara|He records with a video camera.|Ele grava com a filmadora.|Él graba con la videocámara.
+antena parabólica|The satellite dish is on the roof.|A antena parabólica está no telhado.|La parabólica está en el tejado.
+disquete|The floppy disk is obsolete.|O disquete é antigo.|El disquete ya no se usa.
+tarjeta de crédito|I pay by credit card.|Pago com cartão de crédito.|Pago con tarjeta de crédito.
+moneda|I found a coin.|Achei uma moeda.|Encontré una moneda.
+billete|This banknote is new.|Essa cédula é nova.|Este billete es nuevo.
+bolsa de dinero|He carries a money bag.|Ele leva um saco de dinheiro.|Él lleva una bolsa de dinero.
+carrito de la compra|Push the shopping cart.|Empurre o carrinho de compras.|Empuja el carrito.
+bolsas de la compra|The shopping bags are heavy.|As sacolas de compras estão pesadas.|Las bolsas de la compra pesan.
+robot|The robot can walk.|O robô sabe andar.|El robot sabe caminar.
+joystick|Move the joystick.||Mueve el joystick.
+cinta de vídeo|I found an old videotape.|Achei uma fita de vídeo antiga.|Encontré una cinta de vídeo vieja.
+DVD|The disc is scratched.||El disco está rayado.
+cronómetro|Start the stopwatch.|Ligue o cronômetro.|Pon en marcha el cronómetro.
+castillo|A princess lives in the castle.|Uma princesa mora no castelo.|Una princesa vive en el castillo.
+escuela|I walk to school.|Vou a pé para a escola.|Voy andando a la escuela.
+hospital|She works at a hospital.|Ela trabalha num hospital.|Ella trabaja en un hospital.
+banco|The bank is closed.|O banco está fechado.|El banco está cerrado.
+iglesia|The church is old.|A igreja é antiga.|La iglesia es antigua.
+fábrica|The factory makes cars.|A fábrica faz carros.|La fábrica hace coches.
+tienda|The store is open.|A loja está aberta.|La tienda está abierta.
+oficina de correos|The post office is near.|Os correios ficam perto.|Correos está cerca.
+estadio|The stadium is full.|O estádio está lotado.|El estadio está lleno.
+puente|Cross the bridge.|Atravesse a ponte.|Cruza el puente.
+fuente|The fountain has clean water.|A fonte tem água limpa.|La fuente tiene agua limpia.
+cabaña|We sleep in a hut.|Dormimos numa cabana.|Dormimos en una cabaña.
+ciudad|The city never sleeps.|A cidade nunca dorme.|La ciudad nunca duerme.
+playa|Let's go to the beach.|Vamos à praia.|Vamos a la playa.
+estación|Meet me at the station.|Me encontre na estação.|Espérame en la estación.
+hotel|The hotel is cheap.|O hotel é barato.|El hotel es barato.
+casas|The houses are colorful.||Las casas son de colores.
+edificio de oficinas|He works in that office building.|Ele trabalha naquele prédio.|Él trabaja en ese edificio.
+grandes almacenes|The department store is huge.|A loja de departamentos é enorme.|Los almacenes son enormes.
+casa encantada|Don't enter the haunted house.|Não entre na casa mal-assombrada.|No entres en la casa encantada.
+casa con jardín|I want a house with a garden.|Quero uma casa com jardim.|Quiero una casa con jardín.
+maleta|Pack your suitcase.|Arrume a mala.|Haz la maleta.
+entrada|I have my ticket.|Tenho meu ingresso.|Tengo mi entrada.
+brújula|The compass points north.|A bússola aponta para o norte.|La brújula señala el norte.
+tienda de campaña|We sleep in a tent.|Dormimos numa barraca.|Dormimos en una tienda de campaña.
+ancla|Drop the anchor.|Jogue a âncora.|Echa el ancla.
+sombrilla|Open the beach umbrella.|Abra o guarda-sol.|Abre la sombrilla.
+paraguas|Take an umbrella.|Leve um guarda-chuva.|Lleva un paraguas.
+hoguera|We sit around the campfire.|Sentamos ao redor da fogueira.|Nos sentamos junto a la hoguera.
+billete de avión|Here is my plane ticket.|Aqui está minha passagem.|Aquí está mi billete de avión.
+tirita|I need a band-aid.|Preciso de um curativo.|Necesito una tirita.
+pastilla|Take one pill.|Tome um comprimido.|Toma una pastilla.
+jeringuilla|I'm afraid of the syringe.|Tenho medo da seringa.|Me da miedo la jeringuilla.
+estetoscopio|The doctor uses a stethoscope.|O médico usa o estetoscópio.|El médico usa el estetoscopio.
+muleta|He walks with a crutch.|Ele anda de muleta.|Él camina con muleta.
+termómetro|Where is the thermometer?|Onde está o termômetro?|¿Dónde está el termómetro?
+sangre|She gives blood.|Ela doa sangue.|Ella dona sangre.
+microbio|Soap kills germs.|O sabão mata os micróbios.|El jabón mata los microbios.
+radiografía|I need an X-ray.|Preciso de um raio-X.|Necesito una radiografía.
+silla de ruedas|He uses a wheelchair.|Ele usa cadeira de rodas.|Él usa silla de ruedas.
+ADN|DNA is unique.||El ADN es único.
