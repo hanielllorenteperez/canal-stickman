@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-16T08:49:31Z",
+ "leido": "2026-12-16T17:54:24Z",
  "canal": {
   "nombre": "¿Lo sabes en Inglés?",
   "suscriptores": 11,
   "suscriptores_ocultos": false,
   "vistas": 4528,
-  "videos": 41
+  "videos": 42
  },
  "videos": {
   "MAaKrB05TG8": {
@@ -251,7 +251,7 @@
   "j_Y3s1HXedU": {
    "titulo": "¿Sabes decir estas 5 cosas de casa en inglés? 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 2,
+   "vistas": 3,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -318,7 +318,7 @@
   "S-cKs-66wXM": {
    "titulo": "Quiz de inglés: ropa 🇺🇸 ¿Aciertas las 5? #shorts",
    "visible": "public",
-   "vistas": 378,
+   "vistas": 383,
    "likes": 3,
    "comentarios": 0,
    "ultimos": []
@@ -334,15 +334,15 @@
   "v_5F7yB5w9Q": {
    "titulo": "Aprende deportes en inglés jugando 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 278,
-   "likes": 3,
+   "vistas": 294,
+   "likes": 4,
    "comentarios": 0,
    "ultimos": []
   },
   "FY4Xps9VzQM": {
    "titulo": "Solo ves la silueta… ¿lo sabes en inglés? 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 88,
+   "vistas": 90,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -350,23 +350,23 @@
   "YclOVmJQQhs": {
    "titulo": "¿Sabrías decir «casa» en inglés? 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 17,
-   "likes": 0,
+   "vistas": 19,
+   "likes": 1,
    "comentarios": 0,
    "ultimos": []
   },
   "4Xw2aJA2DsA": {
    "titulo": "¿Sabrías decir «sol» en inglés? 🇺🇸 #shorts",
-   "visible": "private",
-   "vistas": 0,
-   "likes": 0,
+   "visible": "public",
+   "vistas": 4,
+   "likes": 1,
    "comentarios": 0,
    "ultimos": []
   },
   "0fyeJfI7k_4": {
    "titulo": "Quiz de inglés: juegos y fiestas 🇺🇸 ¿Aciertas las 5? #shorts",
-   "visible": "private",
-   "vistas": 0,
+   "visible": "public",
+   "vistas": 1,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
