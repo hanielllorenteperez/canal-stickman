@@ -47,6 +47,7 @@
   "card",
   "carousel",
   "castle",
+  "cat",
   "cell phone",
   "cereal",
   "chain",
@@ -79,6 +80,9 @@
   "dolphin",
   "door",
   "doughnut",
+  "dove",
+  "dress",
+  "duck",
   "eggplant",
   "elevator",
   "envelope",
@@ -107,6 +111,7 @@
   "haunted house",
   "headphones",
   "heart",
+  "helmet",
   "high heel",
   "hockey stick",
   "hourglass",
@@ -144,6 +149,7 @@
   "melon",
   "milk",
   "mosquito",
+  "mouse",
   "nest",
   "nut and bolt",
   "octopus",
@@ -178,6 +184,7 @@
   "rocket",
   "roller coaster",
   "roller skate",
+  "rooster",
   "rugby ball",
   "safety pin",
   "sailboat",
@@ -190,7 +197,9 @@
   "scooter",
   "scroll",
   "seal",
+  "shoe",
   "shopping cart",
+  "shorts",
   "skateboard",
   "sneaker",
   "soap",
@@ -207,6 +216,7 @@
   "strawberry",
   "suitcase",
   "sun",
+  "sunglasses",
   "sweet potato",
   "swimsuit",
   "syringe",
@@ -1010,6 +1020,38 @@
    "url": "https://youtube.com/shorts/RuB9NmgM0DU",
    "modo": "programado",
    "publica": "2026-12-17T12:00:00.000Z"
+  },
+  {
+   "nombre": "q20261216-0707-1",
+   "fecha": "2026-12-16T07:12:40.000Z",
+   "tema": "ropa",
+   "palabras": [
+    "Sunglasses",
+    "Shorts",
+    "Shoe",
+    "Dress",
+    "Helmet"
+   ],
+   "titulo": "Aprende ropa en inglés jugando 🇺🇸 #shorts",
+   "url": "https://youtube.com/shorts/Z0A2YP0hcUs",
+   "modo": "programado",
+   "publica": "2026-12-17T15:00:00.000Z"
+  },
+  {
+   "nombre": "q20261216-0707-2",
+   "fecha": "2026-12-16T07:12:43.000Z",
+   "tema": "granja",
+   "palabras": [
+    "Rooster",
+    "Cat",
+    "Dove",
+    "Duck",
+    "Mouse"
+   ],
+   "titulo": "¿Cómo se dice «gallo» en inglés? 🤔 #shorts",
+   "url": "https://youtube.com/shorts/P4k6H7tLsmg",
+   "modo": "programado",
+   "publica": "2026-12-17T18:00:00.000Z"
   }
  ]
 }

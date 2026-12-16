@@ -92,3 +92,7 @@ Las palabras ya usadas están en `quiz/estado-bot.json` (no se repiten hasta que
 
 ### 2026-12-16 04:57 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/canal-stickman/actions/runs/49721706160)
 - (nada subido)
+
+### 2026-12-16 07:12 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/canal-stickman/actions/runs/49740867039)
+- Aprende ropa en inglés jugando 🇺🇸 #shorts → https://youtube.com/shorts/Z0A2YP0hcUs (público el 2026-12-17T15:00:00.000Z UTC)
+- ¿Cómo se dice «gallo» en inglés? 🤔 #shorts → https://youtube.com/shorts/P4k6H7tLsmg (público el 2026-12-17T18:00:00.000Z UTC)
