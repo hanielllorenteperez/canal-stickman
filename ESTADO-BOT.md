@@ -96,3 +96,11 @@ Las palabras ya usadas están en `quiz/estado-bot.json` (no se repiten hasta que
 ### 2026-12-16 07:12 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/canal-stickman/actions/runs/49740867039)
 - Aprende ropa en inglés jugando 🇺🇸 #shorts → https://youtube.com/shorts/Z0A2YP0hcUs (público el 2026-12-17T15:00:00.000Z UTC)
 - ¿Cómo se dice «gallo» en inglés? 🤔 #shorts → https://youtube.com/shorts/P4k6H7tLsmg (público el 2026-12-17T18:00:00.000Z UTC)
+
+### 2026-12-17 01:14 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/canal-stickman/actions/runs/49946309786)
+- ¿Cómo se dice «piñata» en inglés? 🤔 #shorts → https://youtube.com/shorts/9yZ7d5IQJZM (público el 2026-12-17T21:00:00.000Z UTC)
+- ¿Qué es esta sombra? Dilo en inglés 🕵️ #shorts → https://youtube.com/shorts/NAZuZAr4I28 (público el 2026-12-18T00:00:00.000Z UTC)
+- Vocabulario de la naturaleza: ¿cuánto inglés sabes? 🧠 #shorts → https://youtube.com/shorts/2xIXi1qtFbo (público el 2026-12-18T03:00:00.000Z UTC)
+- Antes de que acabe el reloj: «chancla» en inglés ⏳ #shorts → https://youtube.com/shorts/pNtwMSvcX_4 (público el 2026-12-18T12:00:00.000Z UTC)
+- Mini clase de inglés: la cocina 📚 #shorts → https://youtube.com/shorts/loisGZVrY18 (público el 2026-12-18T15:00:00.000Z UTC)
+- Reto de sombras: comida en inglés 👤 #shorts → https://youtube.com/shorts/SJAnqxWmcTs (público el 2026-12-18T18:00:00.000Z UTC)
