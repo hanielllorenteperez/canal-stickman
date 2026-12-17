@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-17T14:15:13Z",
+ "leido": "2026-12-17T18:03:09Z",
  "canal": {
   "nombre": "¿Lo sabes en Inglés?",
-  "suscriptores": 11,
+  "suscriptores": 12,
   "suscriptores_ocultos": false,
-  "vistas": 6152,
-  "videos": 48
+  "vistas": 7611,
+  "videos": 50
  },
  "videos": {
   "MAaKrB05TG8": {
@@ -350,7 +350,7 @@
   "YclOVmJQQhs": {
    "titulo": "¿Sabrías decir «casa» en inglés? 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 35,
+   "vistas": 36,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -358,7 +358,7 @@
   "4Xw2aJA2DsA": {
    "titulo": "¿Sabrías decir «sol» en inglés? 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 23,
+   "vistas": 25,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -392,15 +392,15 @@
   "Qc8XXVfscHg": {
    "titulo": "Vocabulario de la cocina: ¿cuánto inglés sabes? 🧠 #shorts",
    "visible": "public",
-   "vistas": 826,
-   "likes": 7,
+   "vistas": 821,
+   "likes": 8,
    "comentarios": 0,
    "ultimos": []
   },
   "g1KMBANpOw8": {
    "titulo": "Aprende animales salvajes en inglés jugando 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 483,
+   "vistas": 494,
    "likes": 6,
    "comentarios": 0,
    "ultimos": []
@@ -408,7 +408,7 @@
   "yXxloJIrFmE": {
    "titulo": "Aprende frutas en inglés jugando 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 78,
+   "vistas": 87,
    "likes": 2,
    "comentarios": 0,
    "ultimos": []
@@ -416,22 +416,32 @@
   "RuB9NmgM0DU": {
    "titulo": "¿Qué es esta sombra? Dilo en inglés 🕵️ #shorts",
    "visible": "public",
-   "vistas": 0,
-   "likes": 0,
-   "comentarios": 0,
-   "ultimos": []
+   "vistas": 20,
+   "likes": 1,
+   "comentarios": 1,
+   "ultimos": [
+    {
+     "autor": "@SantiagoMancino-j2m",
+     "texto": "Primera",
+     "likes": 0,
+     "fecha": "2026-12-17T14:52:19Z",
+     "nuestro": false,
+     "respondido": false,
+     "respuesta": ""
+    }
+   ]
   },
   "Z0A2YP0hcUs": {
    "titulo": "Aprende ropa en inglés jugando 🇺🇸 #shorts",
-   "visible": "private",
-   "vistas": 0,
-   "likes": 0,
+   "visible": "public",
+   "vistas": 88,
+   "likes": 2,
    "comentarios": 0,
    "ultimos": []
   },
   "P4k6H7tLsmg": {
    "titulo": "¿Cómo se dice «gallo» en inglés? 🤔 #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
