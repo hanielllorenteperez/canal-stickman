@@ -1,13 +1,27 @@
 {
- "leido": "2026-12-16 20:33 UTC",
+ "leido": "2026-12-17 17:16 UTC",
  "max_respuestas_hoy": 7,
  "videos": {
+  "RuB9NmgM0DU": {
+   "titulo": "¿Qué es esta sombra? Dilo en inglés 🕵️ #shorts",
+   "descripcion": "¿Cuántas acertaste? 👇 Escríbelo en los comentarios.\nPalabras de hoy: galleta → Cookie, mantequilla → Butter, cereales → Cereal, hamburguesa → Hamburger, queso → Cheese\n#aprenderingles #ingles #inglesfacil #shorts\n\nMúsica: «Monkeys Spinning Monkeys» Kevin MacLeod (incompetech.com), licencia CC BY 4.0.\nDibujos 3D: Microsoft Fluent Emoji (MIT)."
+  },
   "gsXdSgEYuFE": {
    "titulo": "Adivina la sombra y dilo en inglés 🇺🇸 #shorts",
    "descripcion": "¿Cuántas acertaste? 👇 Escríbelo en los comentarios.\nPalabras de hoy: escuela → School, playa → Beach, fábrica → Factory, iglesia → Church, fuente → Fountain\n#aprenderingles #ingles #inglesfacil #shorts\n\nMúsica: «Monkeys Spinning Monkeys» Kevin MacLeod (incompetech.com), licencia CC BY 4.0.\nDibujos 3D: Microsoft Fluent Emoji (MIT)."
   }
  },
  "comentarios": [
+  {
+   "id": "Ugxy2jmDU74khhcdPpZ4AaABAg",
+   "video": "RuB9NmgM0DU",
+   "autor": "@SantiagoMancino-j2m",
+   "texto": "Primera",
+   "me_gusta": 0,
+   "fecha": "2026-12-17T14:52:19Z",
+   "respuestas_de_otros": [],
+   "video_titulo": "¿Qué es esta sombra? Dilo en inglés 🕵️ #shorts"
+  },
   {
    "id": "UgyP1g0Bp9BkJ-O-NXV4AaABAg",
    "video": "gsXdSgEYuFE",
