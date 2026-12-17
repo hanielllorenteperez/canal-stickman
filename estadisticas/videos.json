@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-17T01:54:58Z",
+ "leido": "2026-12-17T07:07:55Z",
  "canal": {
   "nombre": "¿Lo sabes en Inglés?",
-  "suscriptores": 12,
+  "suscriptores": 11,
   "suscriptores_ocultos": false,
-  "vistas": 4989,
-  "videos": 46
+  "vistas": 6152,
+  "videos": 47
  },
  "videos": {
   "MAaKrB05TG8": {
@@ -334,7 +334,7 @@
   "v_5F7yB5w9Q": {
    "titulo": "Aprende deportes en inglés jugando 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 833,
+   "vistas": 850,
    "likes": 5,
    "comentarios": 0,
    "ultimos": []
@@ -342,7 +342,7 @@
   "FY4Xps9VzQM": {
    "titulo": "Solo ves la silueta… ¿lo sabes en inglés? 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 114,
+   "vistas": 117,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -350,7 +350,7 @@
   "YclOVmJQQhs": {
    "titulo": "¿Sabrías decir «casa» en inglés? 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 30,
+   "vistas": 34,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -358,7 +358,7 @@
   "4Xw2aJA2DsA": {
    "titulo": "¿Sabrías decir «sol» en inglés? 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 21,
+   "vistas": 23,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -366,7 +366,7 @@
   "0fyeJfI7k_4": {
    "titulo": "Quiz de inglés: juegos y fiestas 🇺🇸 ¿Aciertas las 5? #shorts",
    "visible": "public",
-   "vistas": 25,
+   "vistas": 30,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -374,7 +374,7 @@
   "gsXdSgEYuFE": {
    "titulo": "Adivina la sombra y dilo en inglés 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 509,
+   "vistas": 534,
    "likes": 9,
    "comentarios": 1,
    "ultimos": [
@@ -392,7 +392,7 @@
   "Qc8XXVfscHg": {
    "titulo": "Vocabulario de la cocina: ¿cuánto inglés sabes? 🧠 #shorts",
    "visible": "public",
-   "vistas": 620,
+   "vistas": 817,
    "likes": 6,
    "comentarios": 0,
    "ultimos": []
@@ -400,16 +400,16 @@
   "g1KMBANpOw8": {
    "titulo": "Aprende animales salvajes en inglés jugando 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 175,
-   "likes": 3,
+   "vistas": 455,
+   "likes": 6,
    "comentarios": 0,
    "ultimos": []
   },
   "yXxloJIrFmE": {
    "titulo": "Aprende frutas en inglés jugando 🇺🇸 #shorts",
-   "visible": "private",
-   "vistas": 0,
-   "likes": 0,
+   "visible": "public",
+   "vistas": 52,
+   "likes": 1,
    "comentarios": 0,
    "ultimos": []
   },
