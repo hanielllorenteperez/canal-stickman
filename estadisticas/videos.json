@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-18T13:20:24Z",
+ "leido": "2026-12-18T18:03:31Z",
  "canal": {
   "nombre": "¿Lo sabes en Inglés?",
-  "suscriptores": 14,
+  "suscriptores": 16,
   "suscriptores_ocultos": false,
-  "vistas": 8463,
-  "videos": 54
+  "vistas": 9564,
+  "videos": 56
  },
  "videos": {
   "MAaKrB05TG8": {
@@ -251,7 +251,7 @@
   "j_Y3s1HXedU": {
    "titulo": "¿Sabes decir estas 5 cosas de casa en inglés? 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 4,
+   "vistas": 3,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -342,7 +342,7 @@
   "FY4Xps9VzQM": {
    "titulo": "Solo ves la silueta… ¿lo sabes en inglés? 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 138,
+   "vistas": 136,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -350,7 +350,7 @@
   "YclOVmJQQhs": {
    "titulo": "¿Sabrías decir «casa» en inglés? 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 49,
+   "vistas": 46,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -392,7 +392,7 @@
   "Qc8XXVfscHg": {
    "titulo": "Vocabulario de la cocina: ¿cuánto inglés sabes? 🧠 #shorts",
    "visible": "public",
-   "vistas": 844,
+   "vistas": 847,
    "likes": 9,
    "comentarios": 0,
    "ultimos": []
@@ -400,15 +400,15 @@
   "g1KMBANpOw8": {
    "titulo": "Aprende animales salvajes en inglés jugando 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 759,
-   "likes": 9,
+   "vistas": 772,
+   "likes": 10,
    "comentarios": 0,
    "ultimos": []
   },
   "yXxloJIrFmE": {
    "titulo": "Aprende frutas en inglés jugando 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 167,
+   "vistas": 168,
    "likes": 2,
    "comentarios": 0,
    "ultimos": []
@@ -434,7 +434,7 @@
   "Z0A2YP0hcUs": {
    "titulo": "Aprende ropa en inglés jugando 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 281,
+   "vistas": 289,
    "likes": 6,
    "comentarios": 0,
    "ultimos": []
@@ -442,8 +442,8 @@
   "P4k6H7tLsmg": {
    "titulo": "¿Cómo se dice «gallo» en inglés? 🤔 #shorts",
    "visible": "public",
-   "vistas": 689,
-   "likes": 11,
+   "vistas": 691,
+   "likes": 12,
    "comentarios": 0,
    "ultimos": []
   },
@@ -451,22 +451,22 @@
    "titulo": "¿Cómo se dice «piñata» en inglés? 🤔 #shorts",
    "visible": "public",
    "vistas": 335,
-   "likes": 1,
+   "likes": 2,
    "comentarios": 0,
    "ultimos": []
   },
   "NAZuZAr4I28": {
    "titulo": "¿Qué es esta sombra? Dilo en inglés 🕵️ #shorts",
    "visible": "public",
-   "vistas": 51,
-   "likes": 0,
+   "vistas": 52,
+   "likes": 1,
    "comentarios": 0,
    "ultimos": []
   },
   "2xIXi1qtFbo": {
    "titulo": "Vocabulario de la naturaleza: ¿cuánto inglés sabes? 🧠 #shorts",
    "visible": "public",
-   "vistas": 33,
+   "vistas": 37,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -474,21 +474,69 @@
   "pNtwMSvcX_4": {
    "titulo": "Antes de que acabe el reloj: «chancla» en inglés ⏳ #shorts",
    "visible": "public",
-   "vistas": 0,
-   "likes": 0,
+   "vistas": 20,
+   "likes": 2,
    "comentarios": 0,
    "ultimos": []
   },
   "loisGZVrY18": {
    "titulo": "Mini clase de inglés: la cocina 📚 #shorts",
+   "visible": "public",
+   "vistas": 103,
+   "likes": 2,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "SJAnqxWmcTs": {
+   "titulo": "Reto de sombras: comida en inglés 👤 #shorts",
+   "visible": "public",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "2zAkN2DkOaA": {
+   "titulo": "¿Sabes decir estos 5 animales salvajes en inglés? 🇺🇸 #shorts",
    "visible": "private",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
   },
-  "SJAnqxWmcTs": {
-   "titulo": "Reto de sombras: comida en inglés 👤 #shorts",
+  "_5sYjf1RERI": {
+   "titulo": "¿Sabrías decir «tambor» en inglés? 🇺🇸 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "nrDEyNAWwAA": {
+   "titulo": "Aprende el baño en inglés jugando 🇺🇸 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "CvL2508rNmE": {
+   "titulo": "Reto de sombras: el mar en inglés 👤 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "ncH9TD2czNU": {
+   "titulo": "Quiz de inglés: el médico 🇺🇸 ¿Aciertas las 5? #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "7n-zm8fP-JE": {
+   "titulo": "Quiz de inglés: tecnología 🇺🇸 ¿Aciertas las 5? #shorts",
    "visible": "private",
    "vistas": 0,
    "likes": 0,
