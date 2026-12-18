@@ -104,3 +104,11 @@ Las palabras ya usadas están en `quiz/estado-bot.json` (no se repiten hasta que
 - Antes de que acabe el reloj: «chancla» en inglés ⏳ #shorts → https://youtube.com/shorts/pNtwMSvcX_4 (público el 2026-12-18T12:00:00.000Z UTC)
 - Mini clase de inglés: la cocina 📚 #shorts → https://youtube.com/shorts/loisGZVrY18 (público el 2026-12-18T15:00:00.000Z UTC)
 - Reto de sombras: comida en inglés 👤 #shorts → https://youtube.com/shorts/SJAnqxWmcTs (público el 2026-12-18T18:00:00.000Z UTC)
+
+### 2026-12-18 15:34 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/canal-stickman/actions/runs/50322812458)
+- ¿Sabes decir estos 5 animales salvajes en inglés? 🇺🇸 #shorts → https://youtube.com/shorts/2zAkN2DkOaA (público el 2026-12-18T21:00:00.000Z UTC)
+- ¿Sabrías decir «tambor» en inglés? 🇺🇸 #shorts → https://youtube.com/shorts/_5sYjf1RERI (público el 2026-12-19T00:00:00.000Z UTC)
+- Aprende el baño en inglés jugando 🇺🇸 #shorts → https://youtube.com/shorts/nrDEyNAWwAA (público el 2026-12-19T03:00:00.000Z UTC)
+- Reto de sombras: el mar en inglés 👤 #shorts → https://youtube.com/shorts/CvL2508rNmE (público el 2026-12-19T12:00:00.000Z UTC)
+- Quiz de inglés: el médico 🇺🇸 ¿Aciertas las 5? #shorts → https://youtube.com/shorts/ncH9TD2czNU (público el 2026-12-19T15:00:00.000Z UTC)
+- Quiz de inglés: tecnología 🇺🇸 ¿Aciertas las 5? #shorts → https://youtube.com/shorts/7n-zm8fP-JE (público el 2026-12-19T18:00:00.000Z UTC)
