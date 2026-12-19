@@ -1,8 +1,8 @@
 {
- "leido": "2026-12-19T15:11:09Z",
+ "leido": "2026-12-19T17:34:36Z",
  "canal": {
   "nombre": "¿Lo sabes en Inglés?",
-  "suscriptores": 19,
+  "suscriptores": 20,
   "suscriptores_ocultos": false,
   "vistas": 11114,
   "videos": 61
@@ -27,7 +27,7 @@
   "jLGL0w956UI": {
    "titulo": "Quiz de inglés: el cuerpo 🇺🇸 ¿Aciertas las 5? #shorts",
    "visible": "public",
-   "vistas": 1226,
+   "vistas": 1227,
    "likes": 12,
    "comentarios": 0,
    "ultimos": []
@@ -350,7 +350,7 @@
   "YclOVmJQQhs": {
    "titulo": "¿Sabrías decir «casa» en inglés? 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 46,
+   "vistas": 47,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -442,10 +442,20 @@
   "P4k6H7tLsmg": {
    "titulo": "¿Cómo se dice «gallo» en inglés? 🤔 #shorts",
    "visible": "public",
-   "vistas": 799,
-   "likes": 12,
-   "comentarios": 0,
-   "ultimos": []
+   "vistas": 801,
+   "likes": 13,
+   "comentarios": 1,
+   "ultimos": [
+    {
+     "autor": "@LucianaLondoñovargas",
+     "texto": "2 acepte😅😅😅😅",
+     "likes": 0,
+     "fecha": "2026-12-19T15:44:08Z",
+     "nuestro": false,
+     "respondido": false,
+     "respuesta": ""
+    }
+   ]
   },
   "9yZ7d5IQJZM": {
    "titulo": "¿Cómo se dice «piñata» en inglés? 🤔 #shorts",
@@ -474,7 +484,7 @@
   "pNtwMSvcX_4": {
    "titulo": "Antes de que acabe el reloj: «chancla» en inglés ⏳ #shorts",
    "visible": "public",
-   "vistas": 155,
+   "vistas": 157,
    "likes": 2,
    "comentarios": 0,
    "ultimos": []
@@ -490,7 +500,7 @@
   "SJAnqxWmcTs": {
    "titulo": "Reto de sombras: comida en inglés 👤 #shorts",
    "visible": "public",
-   "vistas": 227,
+   "vistas": 229,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -514,15 +524,15 @@
   "nrDEyNAWwAA": {
    "titulo": "Aprende el baño en inglés jugando 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 81,
-   "likes": 4,
+   "vistas": 86,
+   "likes": 5,
    "comentarios": 0,
    "ultimos": []
   },
   "CvL2508rNmE": {
    "titulo": "Reto de sombras: el mar en inglés 👤 #shorts",
    "visible": "public",
-   "vistas": 70,
+   "vistas": 71,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -530,7 +540,7 @@
   "ncH9TD2czNU": {
    "titulo": "Quiz de inglés: el médico 🇺🇸 ¿Aciertas las 5? #shorts",
    "visible": "public",
-   "vistas": 0,
+   "vistas": 3,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -569,6 +579,22 @@
   },
   "CApTkpvirhs": {
    "titulo": "Antes de que acabe el reloj: «corbata» en inglés ⏳ #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "k2-bxkYi-oE": {
+   "titulo": "¿Sabes decir estas 5 verduras en inglés? 🇺🇸 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "HsWr1DRRuuE": {
+   "titulo": "Reto de sombras: frutas en inglés 👤 #shorts",
    "visible": "private",
    "vistas": 0,
    "likes": 0,
