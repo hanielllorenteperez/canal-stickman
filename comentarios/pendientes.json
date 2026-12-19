@@ -1,7 +1,11 @@
 {
- "leido": "2026-12-18 17:03 UTC",
+ "leido": "2026-12-19 15:58 UTC",
  "max_respuestas_hoy": 7,
  "videos": {
+  "P4k6H7tLsmg": {
+   "titulo": "¿Cómo se dice «gallo» en inglés? 🤔 #shorts",
+   "descripcion": "¿Cuántas acertaste? 👇 Escríbelo en los comentarios.\nPalabras de hoy: gallo → Rooster, gato → Cat, paloma → Dove, pato → Duck, ratón → Mouse\n#aprenderingles #ingles #inglesfacil #shorts\n\nMúsica: «Sneaky Snitch» Kevin MacLeod (incompetech.com), licencia CC BY 4.0.\nDibujos 3D: Microsoft Fluent Emoji (MIT)."
+  },
   "RuB9NmgM0DU": {
    "titulo": "¿Qué es esta sombra? Dilo en inglés 🕵️ #shorts",
    "descripcion": "¿Cuántas acertaste? 👇 Escríbelo en los comentarios.\nPalabras de hoy: galleta → Cookie, mantequilla → Butter, cereales → Cereal, hamburguesa → Hamburger, queso → Cheese\n#aprenderingles #ingles #inglesfacil #shorts\n\nMúsica: «Monkeys Spinning Monkeys» Kevin MacLeod (incompetech.com), licencia CC BY 4.0.\nDibujos 3D: Microsoft Fluent Emoji (MIT)."
@@ -12,6 +16,16 @@
   }
  },
  "comentarios": [
+  {
+   "id": "UgxhqRXsuprA2li7V4R4AaABAg",
+   "video": "P4k6H7tLsmg",
+   "autor": "@LucianaLondoñovargas",
+   "texto": "2 acepte😅😅😅😅",
+   "me_gusta": 0,
+   "fecha": "2026-12-19T15:44:08Z",
+   "respuestas_de_otros": [],
+   "video_titulo": "¿Cómo se dice «gallo» en inglés? 🤔 #shorts"
+  },
   {
    "id": "Ugxy2jmDU74khhcdPpZ4AaABAg",
    "video": "RuB9NmgM0DU",
