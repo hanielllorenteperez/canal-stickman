@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-19T17:34:36Z",
+ "leido": "2026-12-19T19:17:12Z",
  "canal": {
   "nombre": "¿Lo sabes en Inglés?",
-  "suscriptores": 20,
+  "suscriptores": 21,
   "suscriptores_ocultos": false,
   "vistas": 11114,
-  "videos": 61
+  "videos": 62
  },
  "videos": {
   "MAaKrB05TG8": {
@@ -107,7 +107,7 @@
   "bhJVQosxc-o": {
    "titulo": "¿Sabes decir estas 5 herramientas en inglés? 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 1,
+   "vistas": 2,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -476,7 +476,7 @@
   "2xIXi1qtFbo": {
    "titulo": "Vocabulario de la naturaleza: ¿cuánto inglés sabes? 🧠 #shorts",
    "visible": "public",
-   "vistas": 70,
+   "vistas": 71,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -492,15 +492,25 @@
   "loisGZVrY18": {
    "titulo": "Mini clase de inglés: la cocina 📚 #shorts",
    "visible": "public",
-   "vistas": 350,
+   "vistas": 364,
    "likes": 4,
-   "comentarios": 0,
-   "ultimos": []
+   "comentarios": 1,
+   "ultimos": [
+    {
+     "autor": "@MaríafranciscaMartínezPatiño",
+     "texto": "Primero one",
+     "likes": 0,
+     "fecha": "2026-12-19T19:13:53Z",
+     "nuestro": false,
+     "respondido": false,
+     "respuesta": ""
+    }
+   ]
   },
   "SJAnqxWmcTs": {
    "titulo": "Reto de sombras: comida en inglés 👤 #shorts",
    "visible": "public",
-   "vistas": 229,
+   "vistas": 239,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -508,7 +518,7 @@
   "2zAkN2DkOaA": {
    "titulo": "¿Sabes decir estos 5 animales salvajes en inglés? 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 89,
+   "vistas": 103,
    "likes": 2,
    "comentarios": 0,
    "ultimos": []
@@ -516,7 +526,7 @@
   "_5sYjf1RERI": {
    "titulo": "¿Sabrías decir «tambor» en inglés? 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 378,
+   "vistas": 392,
    "likes": 2,
    "comentarios": 0,
    "ultimos": []
@@ -524,15 +534,15 @@
   "nrDEyNAWwAA": {
    "titulo": "Aprende el baño en inglés jugando 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 86,
-   "likes": 5,
+   "vistas": 101,
+   "likes": 4,
    "comentarios": 0,
    "ultimos": []
   },
   "CvL2508rNmE": {
    "titulo": "Reto de sombras: el mar en inglés 👤 #shorts",
    "visible": "public",
-   "vistas": 71,
+   "vistas": 116,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -547,8 +557,8 @@
   },
   "7n-zm8fP-JE": {
    "titulo": "Quiz de inglés: tecnología 🇺🇸 ¿Aciertas las 5? #shorts",
-   "visible": "private",
-   "vistas": 0,
+   "visible": "public",
+   "vistas": 1,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
