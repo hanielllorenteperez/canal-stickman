@@ -122,3 +122,11 @@ Las palabras ya usadas están en `quiz/estado-bot.json` (no se repiten hasta que
 ### 2026-12-19 15:43 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/canal-stickman/actions/runs/50505858865)
 - ¿Sabes decir estas 5 verduras en inglés? 🇺🇸 #shorts → https://youtube.com/shorts/k2-bxkYi-oE (público el 2026-12-20T15:00:00.000Z UTC)
 - Reto de sombras: frutas en inglés 👤 #shorts → https://youtube.com/shorts/HsWr1DRRuuE (público el 2026-12-20T18:00:00.000Z UTC)
+
+### 2026-12-20 15:03 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/canal-stickman/actions/runs/50638808015)
+- Antes de que acabe el reloj: «trineo» en inglés ⏳ #shorts → https://youtube.com/shorts/d1zbmptS37g (público el 2026-12-20T21:00:00.000Z UTC)
+- ¿Cómo se dice «conejo» en inglés? 🤔 #shorts → https://youtube.com/shorts/7wtLnhdMJDU (público el 2026-12-21T00:00:00.000Z UTC)
+- Quiz de inglés: el cuerpo 🇺🇸 ¿Aciertas las 5? #shorts → https://youtube.com/shorts/rhfEGvLMYlQ (público el 2026-12-21T03:00:00.000Z UTC)
+- Reto de sombras: animales salvajes en inglés 👤 #shorts → https://youtube.com/shorts/kyzCjCH0Cqs (público el 2026-12-21T12:00:00.000Z UTC)
+- Quiz de inglés: lugares 🇺🇸 ¿Aciertas las 5? #shorts → https://youtube.com/shorts/X2Cv6tgEAUA (público el 2026-12-21T15:00:00.000Z UTC)
+- Mini clase de inglés: transportes 📚 #shorts → https://youtube.com/shorts/hh0OVKNgNbs (público el 2026-12-21T18:00:00.000Z UTC)
