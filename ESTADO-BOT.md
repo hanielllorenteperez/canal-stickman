@@ -130,3 +130,11 @@ Las palabras ya usadas están en `quiz/estado-bot.json` (no se repiten hasta que
 - Reto de sombras: animales salvajes en inglés 👤 #shorts → https://youtube.com/shorts/kyzCjCH0Cqs (público el 2026-12-21T12:00:00.000Z UTC)
 - Quiz de inglés: lugares 🇺🇸 ¿Aciertas las 5? #shorts → https://youtube.com/shorts/X2Cv6tgEAUA (público el 2026-12-21T15:00:00.000Z UTC)
 - Mini clase de inglés: transportes 📚 #shorts → https://youtube.com/shorts/hh0OVKNgNbs (público el 2026-12-21T18:00:00.000Z UTC)
+
+### 2026-12-21 18:25 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/canal-stickman/actions/runs/50863879947)
+- Antes de que acabe el reloj: «mando» en inglés ⏳ #shorts → https://youtube.com/shorts/kq5unhL7bEc (público el 2026-12-21T21:00:00.000Z UTC)
+- Reto de sombras: la granja en inglés 👤 #shorts → https://youtube.com/shorts/7gkk4AA0A3A (público el 2026-12-22T00:00:00.000Z UTC)
+- ¿Cómo se dice «tubo de ensayo» en inglés? 🤔 #shorts → https://youtube.com/shorts/kROBd8yZY7o (público el 2026-12-22T03:00:00.000Z UTC)
+- Vocabulario de animales salvajes: ¿cuánto inglés sabes? 🧠 #shorts → https://youtube.com/shorts/eHqTF4OOydk (público el 2026-12-22T12:00:00.000Z UTC)
+- 5 palabras de la naturaleza en inglés en 30 segundos ⏱️ #shorts → https://youtube.com/shorts/dXn55SJHlfQ (público el 2026-12-22T15:00:00.000Z UTC)
+- Reto de sombras: tecnología en inglés 👤 #shorts → https://youtube.com/shorts/D0HAd8Szjvo (público el 2026-12-22T18:00:00.000Z UTC)
