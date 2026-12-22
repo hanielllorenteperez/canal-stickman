@@ -150,3 +150,7 @@ Las palabras ya usadas están en `quiz/estado-bot.json` (no se repiten hasta que
 
 ### 2026-12-22 17:55 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/canal-stickman/actions/runs/51126402749)
 - (nada subido)
+
+### 2026-12-22 20:40 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/canal-stickman/actions/runs/51162200390)
+- ¿Sabes decir estos 5 bichos en inglés? 🇺🇸 #shorts → https://youtube.com/shorts/Mxl6MkA-4nw (público el 2026-12-23T15:00:00.000Z UTC)
+- ¿Aciertas estas 5 palabras en inglés? (la naturaleza) 🇺🇸 #shorts → https://youtube.com/shorts/-tNJR5emrBg (público el 2026-12-23T18:00:00.000Z UTC)

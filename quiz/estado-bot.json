@@ -5,6 +5,7 @@
   "accordion",
   "airplane",
   "alarm clock",
+  "ant",
   "axe",
   "baby bottle",
   "backpack",
@@ -55,6 +56,8 @@
   "buffalo",
   "bus",
   "butter",
+  "butterfly",
+  "cactus",
   "cake",
   "calendar",
   "camel",
@@ -107,6 +110,7 @@
   "crab",
   "crayon",
   "credit card",
+  "cricket",
   "crocodile",
   "crutch",
   "crystal ball",
@@ -143,6 +147,7 @@
   "feather",
   "ferris wheel",
   "filing cabinet",
+  "fire",
   "fire extinguisher",
   "fire truck",
   "firecracker",
@@ -303,6 +308,7 @@
   "racket",
   "radio",
   "rain",
+  "rainbow",
   "razor",
   "receipt",
   "rhino",
@@ -348,11 +354,13 @@
   "sled",
   "sloth",
   "sneaker",
+  "snowman",
   "soap",
   "socks",
   "spaghetti",
   "speaker",
   "speedboat",
+  "spider web",
   "sponge",
   "spoon",
   "sprout",
@@ -366,6 +374,7 @@
   "strawberry",
   "suitcase",
   "sun",
+  "sunflower",
   "sunglasses",
   "swan",
   "sweet potato",
@@ -418,6 +427,7 @@
   "wine glass",
   "wolf",
   "wood",
+  "worm",
   "wrench",
   "yo-yo",
   "zebra"
@@ -1766,6 +1776,38 @@
    "url": "https://youtube.com/shorts/5mkQnlsEBiI",
    "modo": "programado",
    "publica": "2026-12-23T12:00:00.000Z"
+  },
+  {
+   "nombre": "q20261222-2030-1",
+   "fecha": "2026-12-22T20:40:54.000Z",
+   "tema": "bichos",
+   "palabras": [
+    "Ant",
+    "Spider web",
+    "Worm",
+    "Cricket",
+    "Butterfly"
+   ],
+   "titulo": "¿Sabes decir estos 5 bichos en inglés? 🇺🇸 #shorts",
+   "url": "https://youtube.com/shorts/Mxl6MkA-4nw",
+   "modo": "programado",
+   "publica": "2026-12-23T15:00:00.000Z"
+  },
+  {
+   "nombre": "q20261222-2030-2",
+   "fecha": "2026-12-22T20:40:56.000Z",
+   "tema": "naturaleza",
+   "palabras": [
+    "Fire",
+    "Rainbow",
+    "Cactus",
+    "Snowman",
+    "Sunflower"
+   ],
+   "titulo": "¿Aciertas estas 5 palabras en inglés? (la naturaleza) 🇺🇸 #shorts",
+   "url": "https://youtube.com/shorts/-tNJR5emrBg",
+   "modo": "programado",
+   "publica": "2026-12-23T18:00:00.000Z"
   }
  ]
 }
