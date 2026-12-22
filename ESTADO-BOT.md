@@ -144,3 +144,6 @@ Las palabras ya usadas están en `quiz/estado-bot.json` (no se repiten hasta que
 - ¿Aciertas estas 5 palabras en inglés? (el colegio) 🇺🇸 #shorts → https://youtube.com/shorts/oGzMJI7dl90 (público el 2026-12-23T00:00:00.000Z UTC)
 - 5 palabras de animales salvajes en inglés en 30 segundos ⏱️ #shorts → https://youtube.com/shorts/TEDSmZjkcVI (público el 2026-12-23T03:00:00.000Z UTC)
 - Reto de sombras: herramientas en inglés 👤 #shorts → https://youtube.com/shorts/5mkQnlsEBiI (público el 2026-12-23T12:00:00.000Z UTC)
+
+### 2026-12-22 16:11 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/canal-stickman/actions/runs/51102652092)
+- (nada subido)
