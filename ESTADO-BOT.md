@@ -138,3 +138,9 @@ Las palabras ya usadas están en `quiz/estado-bot.json` (no se repiten hasta que
 - Vocabulario de animales salvajes: ¿cuánto inglés sabes? 🧠 #shorts → https://youtube.com/shorts/eHqTF4OOydk (público el 2026-12-22T12:00:00.000Z UTC)
 - 5 palabras de la naturaleza en inglés en 30 segundos ⏱️ #shorts → https://youtube.com/shorts/dXn55SJHlfQ (público el 2026-12-22T15:00:00.000Z UTC)
 - Reto de sombras: tecnología en inglés 👤 #shorts → https://youtube.com/shorts/D0HAd8Szjvo (público el 2026-12-22T18:00:00.000Z UTC)
+
+### 2026-12-22 02:17 UTC · pedidos 6 · montados 5 · subida: programado · [run](https://github.com/hanielllorenteperez/canal-stickman/actions/runs/50946543186)
+- 5 palabras de comida en inglés en 30 segundos ⏱️ #shorts → https://youtube.com/shorts/dAED2PLrjbQ (público el 2026-12-22T21:00:00.000Z UTC)
+- ¿Aciertas estas 5 palabras en inglés? (el colegio) 🇺🇸 #shorts → https://youtube.com/shorts/oGzMJI7dl90 (público el 2026-12-23T00:00:00.000Z UTC)
+- 5 palabras de animales salvajes en inglés en 30 segundos ⏱️ #shorts → https://youtube.com/shorts/TEDSmZjkcVI (público el 2026-12-23T03:00:00.000Z UTC)
+- Reto de sombras: herramientas en inglés 👤 #shorts → https://youtube.com/shorts/5mkQnlsEBiI (público el 2026-12-23T12:00:00.000Z UTC)
