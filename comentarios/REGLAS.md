@@ -15,7 +15,7 @@ El canal: Shorts de concurso para hispanohablantes que aprenden inglés. Sale un
   "ignorar":   [{"id": "<id>", "motivo": "spam | insulto | solo emojis | ..."}]
 }
 ```
-Cada comentario de `pendientes.json` va en UNA de las tres listas. **Máximo 7** en "responder" (`max_respuestas_hoy`; los más útiles primero: más "me gusta" y más recientes). Los que no quepan no van en ninguna lista: saldrán otra vez mañana.
+Cada comentario de `pendientes.json` va en UNA de las tres listas. **Máximo 20** en "responder" (`max_respuestas_hoy`; los más útiles primero: más "me gusta" y más recientes). Los que no quepan no van en ninguna lista: saldrán otra vez mañana.
 
 ## RESPONDER (voz del canal: profe simpático y animado)
 - 1–2 frases. Máximo 1 emoji. Tutea. Responde en el idioma del comentario (normalmente español).
