@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-23T11:22:37Z",
+ "leido": "2026-12-23T19:17:13Z",
  "canal": {
   "nombre": "¿Lo sabes en Inglés?",
-  "suscriptores": 23,
+  "suscriptores": 24,
   "suscriptores_ocultos": false,
-  "vistas": 15456,
-  "videos": 83
+  "vistas": 15695,
+  "videos": 86
  },
  "videos": {
   "MAaKrB05TG8": {
@@ -139,7 +139,7 @@
   "C1TdSN-Gh2c": {
    "titulo": "¿Cómo se dice «diana» en inglés? 🤔 Quiz de deportes #shorts",
    "visible": "public",
-   "vistas": 13,
+   "vistas": 14,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -358,7 +358,7 @@
   "4Xw2aJA2DsA": {
    "titulo": "¿Sabrías decir «sol» en inglés? 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 35,
+   "vistas": 36,
    "likes": 2,
    "comentarios": 0,
    "ultimos": []
@@ -598,7 +598,7 @@
   "k2-bxkYi-oE": {
    "titulo": "¿Sabes decir estas 5 verduras en inglés? 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 906,
+   "vistas": 907,
    "likes": 7,
    "comentarios": 0,
    "ultimos": []
@@ -646,7 +646,7 @@
   "X2Cv6tgEAUA": {
    "titulo": "Quiz de inglés: lugares 🇺🇸 ¿Aciertas las 5? #shorts",
    "visible": "public",
-   "vistas": 121,
+   "vistas": 122,
    "likes": 4,
    "comentarios": 0,
    "ultimos": []
@@ -654,7 +654,7 @@
   "hh0OVKNgNbs": {
    "titulo": "Mini clase de inglés: transportes 📚 #shorts",
    "visible": "public",
-   "vistas": 46,
+   "vistas": 45,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -686,7 +686,7 @@
   "eHqTF4OOydk": {
    "titulo": "Vocabulario de animales salvajes: ¿cuánto inglés sabes? 🧠 #shorts",
    "visible": "public",
-   "vistas": 247,
+   "vistas": 252,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -694,7 +694,7 @@
   "dXn55SJHlfQ": {
    "titulo": "5 palabras de la naturaleza en inglés en 30 segundos ⏱️ #shorts",
    "visible": "public",
-   "vistas": 282,
+   "vistas": 285,
    "likes": 6,
    "comentarios": 0,
    "ultimos": []
@@ -702,15 +702,15 @@
   "D0HAd8Szjvo": {
    "titulo": "Reto de sombras: tecnología en inglés 👤 #shorts",
    "visible": "public",
-   "vistas": 20,
-   "likes": 0,
+   "vistas": 22,
+   "likes": 1,
    "comentarios": 0,
    "ultimos": []
   },
   "dAED2PLrjbQ": {
    "titulo": "5 palabras de comida en inglés en 30 segundos ⏱️ #shorts",
    "visible": "public",
-   "vistas": 23,
+   "vistas": 24,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -718,7 +718,7 @@
   "oGzMJI7dl90": {
    "titulo": "¿Aciertas estas 5 palabras en inglés? (el colegio) 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 37,
+   "vistas": 49,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -726,29 +726,77 @@
   "TEDSmZjkcVI": {
    "titulo": "5 palabras de animales salvajes en inglés en 30 segundos ⏱️ #shorts",
    "visible": "public",
-   "vistas": 65,
+   "vistas": 92,
    "likes": 3,
    "comentarios": 0,
    "ultimos": []
   },
   "5mkQnlsEBiI": {
    "titulo": "Reto de sombras: herramientas en inglés 👤 #shorts",
-   "visible": "private",
-   "vistas": 0,
+   "visible": "public",
+   "vistas": 18,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
   },
   "Mxl6MkA-4nw": {
    "titulo": "¿Sabes decir estos 5 bichos en inglés? 🇺🇸 #shorts",
+   "visible": "public",
+   "vistas": 14,
+   "likes": 1,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "-tNJR5emrBg": {
+   "titulo": "¿Aciertas estas 5 palabras en inglés? (la naturaleza) 🇺🇸 #shorts",
+   "visible": "public",
+   "vistas": 11,
+   "likes": 1,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "j4dzGMS6Pg4": {
+   "titulo": "¿Sabrías decir «aguacate» en inglés? 🇺🇸 #shorts",
    "visible": "private",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
   },
-  "-tNJR5emrBg": {
-   "titulo": "¿Aciertas estas 5 palabras en inglés? (la naturaleza) 🇺🇸 #shorts",
+  "udRaNB_tSvg": {
+   "titulo": "Adivina la sombra y dilo en inglés 🇺🇸 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "boeWQA19TH0": {
+   "titulo": "Quiz de inglés: animales salvajes 🇺🇸 ¿Aciertas las 5? #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "AJomTXHk2K8": {
+   "titulo": "Quiz de inglés: la naturaleza 🇺🇸 ¿Aciertas las 5? #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "EkRL3o8UCvk": {
+   "titulo": "Reto de sombras: mezcla en inglés 👤 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "qnqMfUSPslY": {
+   "titulo": "Reto de sombras: la naturaleza en inglés 👤 #shorts",
    "visible": "private",
    "vistas": 0,
    "likes": 0,
