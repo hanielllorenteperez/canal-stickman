@@ -154,3 +154,10 @@ Las palabras ya usadas están en `quiz/estado-bot.json` (no se repiten hasta que
 ### 2026-12-22 20:40 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/canal-stickman/actions/runs/51162200390)
 - ¿Sabes decir estos 5 bichos en inglés? 🇺🇸 #shorts → https://youtube.com/shorts/Mxl6MkA-4nw (público el 2026-12-23T15:00:00.000Z UTC)
 - ¿Aciertas estas 5 palabras en inglés? (la naturaleza) 🇺🇸 #shorts → https://youtube.com/shorts/-tNJR5emrBg (público el 2026-12-23T18:00:00.000Z UTC)
+
+### 2026-12-23 16:21 UTC · pedidos 6 · montados 5 · subida: programado · [run](https://github.com/hanielllorenteperez/canal-stickman/actions/runs/51374169194)
+- ¿Sabrías decir «aguacate» en inglés? 🇺🇸 #shorts → https://youtube.com/shorts/j4dzGMS6Pg4 (público el 2026-12-23T21:00:00.000Z UTC)
+- Adivina la sombra y dilo en inglés 🇺🇸 #shorts → https://youtube.com/shorts/udRaNB_tSvg (público el 2026-12-24T00:00:00.000Z UTC)
+- Quiz de inglés: animales salvajes 🇺🇸 ¿Aciertas las 5? #shorts → https://youtube.com/shorts/boeWQA19TH0 (público el 2026-12-24T03:00:00.000Z UTC)
+- Quiz de inglés: la naturaleza 🇺🇸 ¿Aciertas las 5? #shorts → https://youtube.com/shorts/AJomTXHk2K8 (público el 2026-12-24T12:00:00.000Z UTC)
+- Reto de sombras: mezcla en inglés 👤 #shorts → https://youtube.com/shorts/EkRL3o8UCvk (público el 2026-12-24T15:00:00.000Z UTC)
