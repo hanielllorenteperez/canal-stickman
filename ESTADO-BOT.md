@@ -161,3 +161,6 @@ Las palabras ya usadas están en `quiz/estado-bot.json` (no se repiten hasta que
 - Quiz de inglés: animales salvajes 🇺🇸 ¿Aciertas las 5? #shorts → https://youtube.com/shorts/boeWQA19TH0 (público el 2026-12-24T03:00:00.000Z UTC)
 - Quiz de inglés: la naturaleza 🇺🇸 ¿Aciertas las 5? #shorts → https://youtube.com/shorts/AJomTXHk2K8 (público el 2026-12-24T12:00:00.000Z UTC)
 - Reto de sombras: mezcla en inglés 👤 #shorts → https://youtube.com/shorts/EkRL3o8UCvk (público el 2026-12-24T15:00:00.000Z UTC)
+
+### 2026-12-23 17:41 UTC · pedidos 1 · montados 1 · subida: programado · [run](https://github.com/hanielllorenteperez/canal-stickman/actions/runs/51396345574)
+- Reto de sombras: la naturaleza en inglés 👤 #shorts → https://youtube.com/shorts/qnqMfUSPslY (público el 2026-12-24T18:00:00.000Z UTC)

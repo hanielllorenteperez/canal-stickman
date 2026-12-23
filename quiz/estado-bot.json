@@ -102,6 +102,7 @@
   "coconut",
   "coffee",
   "coin",
+  "comet",
   "compass",
   "computer",
   "confetti",
@@ -159,6 +160,7 @@
   "flamingo",
   "flip-flop",
   "floppy disk",
+  "flower",
   "fly",
   "fog",
   "fountain",
@@ -286,6 +288,7 @@
   "owl",
   "oyster",
   "paintbrush",
+  "palm tree",
   "pancakes",
   "paperclip",
   "parachute",
@@ -305,6 +308,7 @@
   "pie",
   "pig",
   "pill",
+  "pine tree",
   "pineapple",
   "piñata",
   "plane ticket",
@@ -372,6 +376,7 @@
   "skunk",
   "sled",
   "sloth",
+  "snail",
   "sneaker",
   "snow",
   "snowflake",
@@ -1913,6 +1918,22 @@
    "url": "https://youtube.com/shorts/EkRL3o8UCvk",
    "modo": "programado",
    "publica": "2026-12-24T15:00:00.000Z"
+  },
+  {
+   "nombre": "q20261223-1737-1",
+   "fecha": "2026-12-23T17:41:12.000Z",
+   "tema": "naturaleza",
+   "palabras": [
+    "Snail",
+    "Flower",
+    "Comet",
+    "Palm tree",
+    "Pine tree"
+   ],
+   "titulo": "Reto de sombras: la naturaleza en inglés 👤 #shorts",
+   "url": "https://youtube.com/shorts/qnqMfUSPslY",
+   "modo": "programado",
+   "publica": "2026-12-24T18:00:00.000Z"
   }
  ]
 }
