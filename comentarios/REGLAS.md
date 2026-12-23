@@ -39,3 +39,7 @@ Spam, enlaces raros, estafas, "mira mi canal", insultos, solo emojis o texto sin
 1. Valida con `python -m json.tool comentarios/respuestas.json`.
 2. Commit SOLO de `comentarios/respuestas.json` (mensaje "Respuestas a comentarios <fecha>") y `git push origin main` (si falla: `git pull --rebase` y otra vez push).
 3. Si `pendientes.json` no tiene comentarios o no existe, no hagas nada.
+
+## Sonar como una persona (23/12/2026)
+- Varía saludo, estructura y cierre; nunca repitas la misma frase aunque el resultado sea igual.
+- Primero preguntas y comentarios que discutan una respuesta, luego gente nueva; máximo 2 respuestas al mismo usuario por día.
