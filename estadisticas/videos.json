@@ -1,17 +1,17 @@
 {
- "leido": "2026-12-23T19:33:21Z",
+ "leido": "2026-12-24T01:51:57Z",
  "canal": {
   "nombre": "¿Lo sabes en Inglés?",
   "suscriptores": 24,
   "suscriptores_ocultos": false,
   "vistas": 15695,
-  "videos": 86
+  "videos": 88
  },
  "videos": {
   "MAaKrB05TG8": {
    "titulo": "Quiz de inglés: música 🇺🇸 ¿Aciertas las 5? #shorts",
    "visible": "public",
-   "vistas": 9,
+   "vistas": 11,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -286,7 +286,7 @@
   "ySAYjTp6GFo": {
    "titulo": "Antes de que acabe el reloj: «patinete» en inglés ⏳ #shorts",
    "visible": "public",
-   "vistas": 307,
+   "vistas": 308,
    "likes": 2,
    "comentarios": 0,
    "ultimos": []
@@ -366,7 +366,7 @@
   "0fyeJfI7k_4": {
    "titulo": "Quiz de inglés: juegos y fiestas 🇺🇸 ¿Aciertas las 5? #shorts",
    "visible": "public",
-   "vistas": 40,
+   "vistas": 41,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -376,7 +376,7 @@
    "visible": "public",
    "vistas": 553,
    "likes": 9,
-   "comentarios": 1,
+   "comentarios": 2,
    "ultimos": [
     {
      "autor": "@Isabel-n3e7l",
@@ -384,8 +384,8 @@
      "likes": 0,
      "fecha": "2026-12-16T20:07:23Z",
      "nuestro": false,
-     "respondido": false,
-     "respuesta": ""
+     "respondido": true,
+     "respuesta": "¡Jajaja, para eso estamos aquí! Poco a poco: school, beach, factory... y pronto hablas como un nativo."
     }
    ]
   },
@@ -418,7 +418,7 @@
    "visible": "public",
    "vistas": 57,
    "likes": 1,
-   "comentarios": 1,
+   "comentarios": 2,
    "ultimos": [
     {
      "autor": "@SantiagoMancino-j2m",
@@ -426,8 +426,8 @@
      "likes": 0,
      "fecha": "2026-12-17T14:52:19Z",
      "nuestro": false,
-     "respondido": false,
-     "respuesta": ""
+     "respondido": true,
+     "respuesta": "¡Llegaste de las primeras, genial! 🕵️ Ahora dime: ¿cuántas sombras adivinaste?"
     }
    ]
   },
@@ -442,9 +442,9 @@
   "P4k6H7tLsmg": {
    "titulo": "¿Cómo se dice «gallo» en inglés? 🤔 #shorts",
    "visible": "public",
-   "vistas": 835,
+   "vistas": 839,
    "likes": 13,
-   "comentarios": 1,
+   "comentarios": 2,
    "ultimos": [
     {
      "autor": "@LucianaLondoñovargas",
@@ -452,8 +452,8 @@
      "likes": 0,
      "fecha": "2026-12-19T15:44:08Z",
      "nuestro": false,
-     "respondido": false,
-     "respuesta": ""
+     "respondido": true,
+     "respuesta": "¡2 ya es un buen comienzo! 😄 Rooster, cat, dove, duck, mouse: repásalas y la próxima sacas más."
     }
    ]
   },
@@ -484,7 +484,7 @@
   "pNtwMSvcX_4": {
    "titulo": "Antes de que acabe el reloj: «chancla» en inglés ⏳ #shorts",
    "visible": "public",
-   "vistas": 202,
+   "vistas": 205,
    "likes": 2,
    "comentarios": 0,
    "ultimos": []
@@ -492,9 +492,9 @@
   "loisGZVrY18": {
    "titulo": "Mini clase de inglés: la cocina 📚 #shorts",
    "visible": "public",
-   "vistas": 484,
+   "vistas": 485,
    "likes": 4,
-   "comentarios": 1,
+   "comentarios": 2,
    "ultimos": [
     {
      "autor": "@MaríafranciscaMartínezPatiño",
@@ -502,15 +502,15 @@
      "likes": 0,
      "fecha": "2026-12-19T19:13:53Z",
      "nuestro": false,
-     "respondido": false,
-     "respuesta": ""
+     "respondido": true,
+     "respuesta": "¡Primero y en inglés, qué crack! 🏆 Hoy toca cocina: spoon, cup, glass... ¿cuántas acertaste?"
     }
    ]
   },
   "SJAnqxWmcTs": {
    "titulo": "Reto de sombras: comida en inglés 👤 #shorts",
    "visible": "public",
-   "vistas": 286,
+   "vistas": 287,
    "likes": 2,
    "comentarios": 0,
    "ultimos": []
@@ -518,7 +518,7 @@
   "2zAkN2DkOaA": {
    "titulo": "¿Sabes decir estos 5 animales salvajes en inglés? 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 129,
+   "vistas": 131,
    "likes": 2,
    "comentarios": 0,
    "ultimos": []
@@ -526,15 +526,15 @@
   "_5sYjf1RERI": {
    "titulo": "¿Sabrías decir «tambor» en inglés? 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 463,
-   "likes": 2,
+   "vistas": 464,
+   "likes": 3,
    "comentarios": 0,
    "ultimos": []
   },
   "nrDEyNAWwAA": {
    "titulo": "Aprende el baño en inglés jugando 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 180,
+   "vistas": 181,
    "likes": 4,
    "comentarios": 0,
    "ultimos": []
@@ -542,7 +542,7 @@
   "CvL2508rNmE": {
    "titulo": "Reto de sombras: el mar en inglés 👤 #shorts",
    "visible": "public",
-   "vistas": 224,
+   "vistas": 225,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -550,7 +550,7 @@
   "ncH9TD2czNU": {
    "titulo": "Quiz de inglés: el médico 🇺🇸 ¿Aciertas las 5? #shorts",
    "visible": "public",
-   "vistas": 78,
+   "vistas": 79,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -558,7 +558,7 @@
   "7n-zm8fP-JE": {
    "titulo": "Quiz de inglés: tecnología 🇺🇸 ¿Aciertas las 5? #shorts",
    "visible": "public",
-   "vistas": 62,
+   "vistas": 63,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -566,7 +566,7 @@
   "nFUQmqQAi4w": {
    "titulo": "5 palabras de música en inglés en 30 segundos ⏱️ #shorts",
    "visible": "public",
-   "vistas": 36,
+   "vistas": 37,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -574,23 +574,23 @@
   "TJIMenRbO1I": {
    "titulo": "Reto de sombras: la granja en inglés 👤 #shorts",
    "visible": "public",
-   "vistas": 264,
-   "likes": 1,
+   "vistas": 265,
+   "likes": 2,
    "comentarios": 0,
    "ultimos": []
   },
   "2i47XrKXey8": {
    "titulo": "Vocabulario de el colegio: ¿cuánto inglés sabes? 🧠 #shorts",
    "visible": "public",
-   "vistas": 148,
-   "likes": 1,
+   "vistas": 149,
+   "likes": 2,
    "comentarios": 0,
    "ultimos": []
   },
   "CApTkpvirhs": {
    "titulo": "Antes de que acabe el reloj: «corbata» en inglés ⏳ #shorts",
    "visible": "public",
-   "vistas": 302,
+   "vistas": 303,
    "likes": 2,
    "comentarios": 0,
    "ultimos": []
@@ -598,7 +598,7 @@
   "k2-bxkYi-oE": {
    "titulo": "¿Sabes decir estas 5 verduras en inglés? 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 907,
+   "vistas": 908,
    "likes": 7,
    "comentarios": 0,
    "ultimos": []
@@ -606,7 +606,7 @@
   "HsWr1DRRuuE": {
    "titulo": "Reto de sombras: frutas en inglés 👤 #shorts",
    "visible": "public",
-   "vistas": 218,
+   "vistas": 220,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -614,7 +614,7 @@
   "d1zbmptS37g": {
    "titulo": "Antes de que acabe el reloj: «trineo» en inglés ⏳ #shorts",
    "visible": "public",
-   "vistas": 201,
+   "vistas": 203,
    "likes": 5,
    "comentarios": 0,
    "ultimos": []
@@ -622,23 +622,23 @@
   "7wtLnhdMJDU": {
    "titulo": "¿Cómo se dice «conejo» en inglés? 🤔 #shorts",
    "visible": "public",
-   "vistas": 194,
-   "likes": 2,
+   "vistas": 196,
+   "likes": 3,
    "comentarios": 0,
    "ultimos": []
   },
   "rhfEGvLMYlQ": {
    "titulo": "Quiz de inglés: el cuerpo 🇺🇸 ¿Aciertas las 5? #shorts",
    "visible": "public",
-   "vistas": 41,
-   "likes": 0,
+   "vistas": 43,
+   "likes": 1,
    "comentarios": 0,
    "ultimos": []
   },
   "kyzCjCH0Cqs": {
    "titulo": "Reto de sombras: animales salvajes en inglés 👤 #shorts",
    "visible": "public",
-   "vistas": 260,
+   "vistas": 261,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -646,7 +646,7 @@
   "X2Cv6tgEAUA": {
    "titulo": "Quiz de inglés: lugares 🇺🇸 ¿Aciertas las 5? #shorts",
    "visible": "public",
-   "vistas": 122,
+   "vistas": 123,
    "likes": 4,
    "comentarios": 0,
    "ultimos": []
@@ -663,7 +663,7 @@
    "titulo": "Antes de que acabe el reloj: «mando» en inglés ⏳ #shorts",
    "visible": "public",
    "vistas": 37,
-   "likes": 0,
+   "likes": 1,
    "comentarios": 0,
    "ultimos": []
   },
@@ -678,15 +678,15 @@
   "kROBd8yZY7o": {
    "titulo": "¿Cómo se dice «tubo de ensayo» en inglés? 🤔 #shorts",
    "visible": "public",
-   "vistas": 55,
-   "likes": 0,
+   "vistas": 56,
+   "likes": 1,
    "comentarios": 0,
    "ultimos": []
   },
   "eHqTF4OOydk": {
    "titulo": "Vocabulario de animales salvajes: ¿cuánto inglés sabes? 🧠 #shorts",
    "visible": "public",
-   "vistas": 252,
+   "vistas": 253,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -694,7 +694,7 @@
   "dXn55SJHlfQ": {
    "titulo": "5 palabras de la naturaleza en inglés en 30 segundos ⏱️ #shorts",
    "visible": "public",
-   "vistas": 285,
+   "vistas": 289,
    "likes": 6,
    "comentarios": 0,
    "ultimos": []
@@ -702,39 +702,39 @@
   "D0HAd8Szjvo": {
    "titulo": "Reto de sombras: tecnología en inglés 👤 #shorts",
    "visible": "public",
-   "vistas": 22,
-   "likes": 1,
+   "vistas": 24,
+   "likes": 2,
    "comentarios": 0,
    "ultimos": []
   },
   "dAED2PLrjbQ": {
    "titulo": "5 palabras de comida en inglés en 30 segundos ⏱️ #shorts",
    "visible": "public",
-   "vistas": 24,
-   "likes": 0,
+   "vistas": 31,
+   "likes": 1,
    "comentarios": 0,
    "ultimos": []
   },
   "oGzMJI7dl90": {
    "titulo": "¿Aciertas estas 5 palabras en inglés? (el colegio) 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 49,
-   "likes": 1,
+   "vistas": 56,
+   "likes": 2,
    "comentarios": 0,
    "ultimos": []
   },
   "TEDSmZjkcVI": {
    "titulo": "5 palabras de animales salvajes en inglés en 30 segundos ⏱️ #shorts",
    "visible": "public",
-   "vistas": 92,
-   "likes": 3,
+   "vistas": 112,
+   "likes": 4,
    "comentarios": 0,
    "ultimos": []
   },
   "5mkQnlsEBiI": {
    "titulo": "Reto de sombras: herramientas en inglés 👤 #shorts",
    "visible": "public",
-   "vistas": 18,
+   "vistas": 19,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -742,30 +742,30 @@
   "Mxl6MkA-4nw": {
    "titulo": "¿Sabes decir estos 5 bichos en inglés? 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 14,
-   "likes": 1,
+   "vistas": 35,
+   "likes": 3,
    "comentarios": 0,
    "ultimos": []
   },
   "-tNJR5emrBg": {
    "titulo": "¿Aciertas estas 5 palabras en inglés? (la naturaleza) 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 15,
-   "likes": 1,
+   "vistas": 39,
+   "likes": 2,
    "comentarios": 0,
    "ultimos": []
   },
   "j4dzGMS6Pg4": {
    "titulo": "¿Sabrías decir «aguacate» en inglés? 🇺🇸 #shorts",
-   "visible": "private",
-   "vistas": 0,
+   "visible": "public",
+   "vistas": 12,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
   },
   "udRaNB_tSvg": {
    "titulo": "Adivina la sombra y dilo en inglés 🇺🇸 #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
