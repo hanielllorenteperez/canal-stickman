@@ -164,3 +164,11 @@ Las palabras ya usadas están en `quiz/estado-bot.json` (no se repiten hasta que
 
 ### 2026-12-23 17:41 UTC · pedidos 1 · montados 1 · subida: programado · [run](https://github.com/hanielllorenteperez/canal-stickman/actions/runs/51396345574)
 - Reto de sombras: la naturaleza en inglés 👤 #shorts → https://youtube.com/shorts/qnqMfUSPslY (público el 2026-12-24T18:00:00.000Z UTC)
+
+### 2026-12-24 16:25 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/canal-stickman/actions/runs/51617834795)
+- ¿Cómo se dice en inglés? 🤔 5 palabras, 3 segundos #shorts → https://youtube.com/shorts/aL5UhWXifSQ (público el 2026-12-24T21:00:00.000Z UTC)
+- ¿Aciertas estas 5 palabras en inglés? 🇺🇸 #shorts → https://youtube.com/shorts/Lxt5uaRrgq8 (público el 2026-12-25T00:00:00.000Z UTC)
+- «Cesta», «cometa» y 3 más en inglés 🇺🇸 #shorts → https://youtube.com/shorts/pqKgUEt2xCA (público el 2026-12-25T03:00:00.000Z UTC)
+- Solo ves la silueta… ¿lo sabes en inglés? 🇺🇸 #shorts → https://youtube.com/shorts/TrKFuqS0NSQ (público el 2026-12-25T12:00:00.000Z UTC)
+- «Pie», «linterna» y 3 más en inglés 🇺🇸 #shorts → https://youtube.com/shorts/yaQOatiB8Kk (público el 2026-12-25T15:00:00.000Z UTC)
+- «Violín», «árbol» y 3 más en inglés 🇺🇸 #shorts → https://youtube.com/shorts/g7XUfHW8fOI (público el 2026-12-25T18:00:00.000Z UTC)
