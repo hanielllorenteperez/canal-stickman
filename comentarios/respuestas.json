@@ -1,11 +1,11 @@
 {
-  "fecha": "2026-12-23",
-  "responder": [
-    {"id": "Ugz_MqjR2QVKRe64uVx4AaABAg", "texto": "¡Primero y en inglés, qué crack! 🏆 Hoy toca cocina: spoon, cup, glass... ¿cuántas acertaste?"},
-    {"id": "UgxhqRXsuprA2li7V4R4AaABAg", "texto": "¡2 ya es un buen comienzo! 😄 Rooster, cat, dove, duck, mouse: repásalas y la próxima sacas más."},
-    {"id": "Ugxy2jmDU74khhcdPpZ4AaABAg", "texto": "¡Llegaste de las primeras, genial! 🕵️ Ahora dime: ¿cuántas sombras adivinaste?"},
-    {"id": "UgyP1g0Bp9BkJ-O-NXV4AaABAg", "texto": "¡Jajaja, para eso estamos aquí! Poco a poco: school, beach, factory... y pronto hablas como un nativo."}
-  ],
-  "avisar": [],
-  "ignorar": []
+ "fecha": "2026-12-25",
+ "responder": [],
+ "avisar": [],
+ "ignorar": [
+  {
+   "id": "UgzpVZEvgAkaOMJteRN4AaABAg",
+   "motivo": "insulto"
+  }
+ ]
 }
