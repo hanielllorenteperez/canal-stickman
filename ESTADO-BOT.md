@@ -178,3 +178,7 @@ Las palabras ya usadas están en `quiz/estado-bot.json` (no se repiten hasta que
 - Reto de sombras: mezcla en inglés 👤 #shorts → https://youtube.com/shorts/ZvvKyV109js (público el 2026-12-26T00:00:00.000Z UTC)
 - ¿Sabrías decir «nudo» en inglés? 🇺🇸 #shorts → https://youtube.com/shorts/9KBLqWV4xBE (público el 2026-12-26T03:00:00.000Z UTC)
 - ¿Aciertas estas 5 palabras en inglés? (animales salvajes) 🇺🇸 #shorts → https://youtube.com/shorts/upc-PEQYeu0 (público el 2026-12-26T12:00:00.000Z UTC)
+
+### 2026-12-25 17:36 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/canal-stickman/actions/runs/51821479050)
+- Vocabulario de música: ¿cuánto inglés sabes? 🧠 #shorts → https://youtube.com/shorts/rXTm6ldLOYE (público el 2026-12-26T15:00:00.000Z UTC)
+- Reto de sombras: la casa en inglés 👤 #shorts → https://youtube.com/shorts/WXJ7urv8qtI (público el 2026-12-26T18:00:00.000Z UTC)
