@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-25T11:27:27Z",
+ "leido": "2026-12-25T18:58:58Z",
  "canal": {
   "nombre": "¿Lo sabes en Inglés?",
   "suscriptores": 26,
   "suscriptores_ocultos": false,
-  "vistas": 16545,
-  "videos": 95
+  "vistas": 16805,
+  "videos": 98
  },
  "videos": {
   "MAaKrB05TG8": {
@@ -566,7 +566,7 @@
   "nFUQmqQAi4w": {
    "titulo": "5 palabras de música en inglés en 30 segundos ⏱️ #shorts",
    "visible": "public",
-   "vistas": 37,
+   "vistas": 38,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -590,7 +590,7 @@
   "CApTkpvirhs": {
    "titulo": "Antes de que acabe el reloj: «corbata» en inglés ⏳ #shorts",
    "visible": "public",
-   "vistas": 303,
+   "vistas": 306,
    "likes": 2,
    "comentarios": 0,
    "ultimos": []
@@ -758,7 +758,7 @@
   "j4dzGMS6Pg4": {
    "titulo": "¿Sabrías decir «aguacate» en inglés? 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 45,
+   "vistas": 52,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -766,7 +766,7 @@
   "udRaNB_tSvg": {
    "titulo": "Adivina la sombra y dilo en inglés 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 60,
+   "vistas": 59,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -774,7 +774,7 @@
   "boeWQA19TH0": {
    "titulo": "Quiz de inglés: animales salvajes 🇺🇸 ¿Aciertas las 5? #shorts",
    "visible": "public",
-   "vistas": 136,
+   "vistas": 137,
    "likes": 6,
    "comentarios": 0,
    "ultimos": []
@@ -782,7 +782,7 @@
   "AJomTXHk2K8": {
    "titulo": "Quiz de inglés: la naturaleza 🇺🇸 ¿Aciertas las 5? #shorts",
    "visible": "public",
-   "vistas": 21,
+   "vistas": 22,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -806,7 +806,7 @@
   "aL5UhWXifSQ": {
    "titulo": "¿Cómo se dice en inglés? 🤔 5 palabras, 3 segundos #shorts",
    "visible": "public",
-   "vistas": 86,
+   "vistas": 88,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -814,7 +814,7 @@
   "Lxt5uaRrgq8": {
    "titulo": "¿Aciertas estas 5 palabras en inglés? 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 12,
+   "vistas": 19,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -822,7 +822,7 @@
   "pqKgUEt2xCA": {
    "titulo": "«Cesta», «cometa» y 3 más en inglés 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 44,
+   "vistas": 48,
    "likes": 0,
    "comentarios": 1,
    "ultimos": [
@@ -839,22 +839,70 @@
   },
   "TrKFuqS0NSQ": {
    "titulo": "Solo ves la silueta… ¿lo sabes en inglés? 🇺🇸 #shorts",
-   "visible": "private",
-   "vistas": 0,
-   "likes": 0,
+   "visible": "public",
+   "vistas": 48,
+   "likes": 1,
    "comentarios": 0,
    "ultimos": []
   },
   "yaQOatiB8Kk": {
    "titulo": "«Pie», «linterna» y 3 más en inglés 🇺🇸 #shorts",
-   "visible": "private",
-   "vistas": 0,
+   "visible": "public",
+   "vistas": 8,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
   },
   "g7XUfHW8fOI": {
    "titulo": "«Violín», «árbol» y 3 más en inglés 🇺🇸 #shorts",
+   "visible": "public",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "nT0JCj8ct64": {
+   "titulo": "Mezcla de palabras en inglés: ¿cuántas sabes? 🧠 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "ZvvKyV109js": {
+   "titulo": "Reto de sombras: mezcla en inglés 👤 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "9KBLqWV4xBE": {
+   "titulo": "¿Sabrías decir «nudo» en inglés? 🇺🇸 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "upc-PEQYeu0": {
+   "titulo": "¿Aciertas estas 5 palabras en inglés? (animales salvajes) 🇺🇸 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "rXTm6ldLOYE": {
+   "titulo": "Vocabulario de música: ¿cuánto inglés sabes? 🧠 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "WXJ7urv8qtI": {
+   "titulo": "Reto de sombras: la casa en inglés 👤 #shorts",
    "visible": "private",
    "vistas": 0,
    "likes": 0,
