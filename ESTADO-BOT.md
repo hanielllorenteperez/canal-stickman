@@ -172,3 +172,9 @@ Las palabras ya usadas están en `quiz/estado-bot.json` (no se repiten hasta que
 - Solo ves la silueta… ¿lo sabes en inglés? 🇺🇸 #shorts → https://youtube.com/shorts/TrKFuqS0NSQ (público el 2026-12-25T12:00:00.000Z UTC)
 - «Pie», «linterna» y 3 más en inglés 🇺🇸 #shorts → https://youtube.com/shorts/yaQOatiB8Kk (público el 2026-12-25T15:00:00.000Z UTC)
 - «Violín», «árbol» y 3 más en inglés 🇺🇸 #shorts → https://youtube.com/shorts/g7XUfHW8fOI (público el 2026-12-25T18:00:00.000Z UTC)
+
+### 2026-12-25 16:12 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/canal-stickman/actions/runs/51809816180)
+- Mezcla de palabras en inglés: ¿cuántas sabes? 🧠 #shorts → https://youtube.com/shorts/nT0JCj8ct64 (público el 2026-12-25T21:00:00.000Z UTC)
+- Reto de sombras: mezcla en inglés 👤 #shorts → https://youtube.com/shorts/ZvvKyV109js (público el 2026-12-26T00:00:00.000Z UTC)
+- ¿Sabrías decir «nudo» en inglés? 🇺🇸 #shorts → https://youtube.com/shorts/9KBLqWV4xBE (público el 2026-12-26T03:00:00.000Z UTC)
+- ¿Aciertas estas 5 palabras en inglés? (animales salvajes) 🇺🇸 #shorts → https://youtube.com/shorts/upc-PEQYeu0 (público el 2026-12-26T12:00:00.000Z UTC)

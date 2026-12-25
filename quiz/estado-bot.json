@@ -5,6 +5,7 @@
   "accordion",
   "airplane",
   "alarm clock",
+  "ambulance",
   "anchor",
   "ant",
   "apple",
@@ -44,6 +45,7 @@
   "blowfish",
   "blueberries",
   "bone",
+  "book",
   "books",
   "boomerang",
   "boot",
@@ -52,6 +54,7 @@
   "box",
   "boxing gloves",
   "brain",
+  "bread",
   "brick",
   "bridge",
   "briefcase",
@@ -174,6 +177,7 @@
   "flip-flop",
   "floppy disk",
   "flower",
+  "flute",
   "fly",
   "fog",
   "foot",
@@ -353,6 +357,7 @@
   "receipt",
   "rhino",
   "ribbon",
+  "rice",
   "ring",
   "robot",
   "rock",
@@ -409,6 +414,7 @@
   "spaghetti",
   "speaker",
   "speedboat",
+  "spider",
   "spider web",
   "sponge",
   "spoon",
@@ -449,9 +455,11 @@
   "toadstool",
   "toilet",
   "toilet paper",
+  "tomato",
   "tongue",
   "toolbox",
   "tooth",
+  "toothbrush",
   "top hat",
   "tornado",
   "tractor",
@@ -459,8 +467,10 @@
   "train",
   "trash can",
   "tree",
+  "trophy",
   "tropical fish",
   "truck",
+  "trumpet",
   "tulip",
   "turkey",
   "turtle",
@@ -2060,6 +2070,70 @@
    "url": "https://youtube.com/shorts/g7XUfHW8fOI",
    "modo": "programado",
    "publica": "2026-12-25T18:00:00.000Z"
+  },
+  {
+   "nombre": "q20261225-1550-1",
+   "fecha": "2026-12-25T16:12:30.000Z",
+   "tema": "mezcla",
+   "palabras": [
+    "Toothbrush",
+    "Tomato",
+    "Ambulance",
+    "Rice",
+    "Trophy"
+   ],
+   "titulo": "Mezcla de palabras en inglés: ¿cuántas sabes? 🧠 #shorts",
+   "url": "https://youtube.com/shorts/nT0JCj8ct64",
+   "modo": "programado",
+   "publica": "2026-12-25T21:00:00.000Z"
+  },
+  {
+   "nombre": "q20261225-1550-2",
+   "fecha": "2026-12-25T16:12:32.000Z",
+   "tema": "mezcla",
+   "palabras": [
+    "Trumpet",
+    "Bread",
+    "Flute",
+    "Book",
+    "Spider"
+   ],
+   "titulo": "Reto de sombras: mezcla en inglés 👤 #shorts",
+   "url": "https://youtube.com/shorts/ZvvKyV109js",
+   "modo": "programado",
+   "publica": "2026-12-26T00:00:00.000Z"
+  },
+  {
+   "nombre": "q20261225-1550-3",
+   "fecha": "2026-12-25T16:12:35.000Z",
+   "tema": "herramientas",
+   "palabras": [
+    "Saw",
+    "Toolbox",
+    "Knot",
+    "Nut and bolt",
+    "Screwdriver"
+   ],
+   "titulo": "¿Sabrías decir «nudo» en inglés? 🇺🇸 #shorts",
+   "url": "https://youtube.com/shorts/9KBLqWV4xBE",
+   "modo": "programado",
+   "publica": "2026-12-26T03:00:00.000Z"
+  },
+  {
+   "nombre": "q20261225-1550-4",
+   "fecha": "2026-12-25T16:12:40.000Z",
+   "tema": "salvajes",
+   "palabras": [
+    "Owl",
+    "Fox",
+    "Sloth",
+    "Deer",
+    "Tiger"
+   ],
+   "titulo": "¿Aciertas estas 5 palabras en inglés? (animales salvajes) 🇺🇸 #shorts",
+   "url": "https://youtube.com/shorts/upc-PEQYeu0",
+   "modo": "programado",
+   "publica": "2026-12-26T12:00:00.000Z"
   }
  ]
 }
