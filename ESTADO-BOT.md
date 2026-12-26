@@ -182,3 +182,11 @@ Las palabras ya usadas están en `quiz/estado-bot.json` (no se repiten hasta que
 ### 2026-12-25 17:36 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/canal-stickman/actions/runs/51821479050)
 - Vocabulario de música: ¿cuánto inglés sabes? 🧠 #shorts → https://youtube.com/shorts/rXTm6ldLOYE (público el 2026-12-26T15:00:00.000Z UTC)
 - Reto de sombras: la casa en inglés 👤 #shorts → https://youtube.com/shorts/WXJ7urv8qtI (público el 2026-12-26T18:00:00.000Z UTC)
+
+### 2026-12-26 15:35 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/canal-stickman/actions/runs/51964696928)
+- 5 palabras de el colegio en inglés en 30 segundos ⏱️ #shorts → https://youtube.com/shorts/aVXVZg-CN30 (público el 2026-12-26T21:00:00.000Z UTC)
+- «Arcoíris» y «hoja» en inglés, ¿las sabes? 🇺🇸 #shorts → https://youtube.com/shorts/uSHI53Mbfk8 (público el 2026-12-27T00:00:00.000Z UTC)
+- Antes de que acabe el reloj: «flamenco» en inglés ⏳ #shorts → https://youtube.com/shorts/AnY7skbLSWk (público el 2026-12-27T03:00:00.000Z UTC)
+- Reto de sombras: la cocina en inglés 👤 #shorts → https://youtube.com/shorts/tREGvEmmkyE (público el 2026-12-27T12:00:00.000Z UTC)
+- ¿Cómo se dice «abrigo» en inglés? 🤔 #shorts → https://youtube.com/shorts/DzZZf7K096s (público el 2026-12-27T15:00:00.000Z UTC)
+- Quiz de inglés: juegos y fiestas 🇺🇸 ¿Aciertas las 5? #shorts → https://youtube.com/shorts/WUQoC995y8w (público el 2026-12-27T18:00:00.000Z UTC)
