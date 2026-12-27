@@ -190,3 +190,11 @@ Las palabras ya usadas están en `quiz/estado-bot.json` (no se repiten hasta que
 - Reto de sombras: la cocina en inglés 👤 #shorts → https://youtube.com/shorts/tREGvEmmkyE (público el 2026-12-27T12:00:00.000Z UTC)
 - ¿Cómo se dice «abrigo» en inglés? 🤔 #shorts → https://youtube.com/shorts/DzZZf7K096s (público el 2026-12-27T15:00:00.000Z UTC)
 - Quiz de inglés: juegos y fiestas 🇺🇸 ¿Aciertas las 5? #shorts → https://youtube.com/shorts/WUQoC995y8w (público el 2026-12-27T18:00:00.000Z UTC)
+
+### 2026-12-27 15:57 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/canal-stickman/actions/runs/52130188277)
+- 5 palabras de la granja en inglés en 30 segundos ⏱️ #shorts → https://youtube.com/shorts/tTqvFvvYrN4 (público el 2026-12-27T21:00:00.000Z UTC)
+- Reto de sombras: el cuerpo en inglés 👤 #shorts → https://youtube.com/shorts/jLJyWYilUwo (público el 2026-12-28T00:00:00.000Z UTC)
+- «Camioneta» y «trineo» en inglés, ¿las sabes? 🇺🇸 #shorts → https://youtube.com/shorts/0cWGSyp4oWg (público el 2026-12-28T03:00:00.000Z UTC)
+- Mini clase de inglés: el colegio 📚 #shorts → https://youtube.com/shorts/oGWj5Us5W2E (público el 2026-12-28T12:00:00.000Z UTC)
+- Aprende herramientas en inglés jugando 🇺🇸 #shorts → https://youtube.com/shorts/XtOPPknYmXw (público el 2026-12-28T15:00:00.000Z UTC)
+- Adivina la sombra y dilo en inglés 🇺🇸 #shorts → https://youtube.com/shorts/-Z_UaxOiJyw (público el 2026-12-28T18:00:00.000Z UTC)
