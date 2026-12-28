@@ -198,3 +198,11 @@ Las palabras ya usadas están en `quiz/estado-bot.json` (no se repiten hasta que
 - Mini clase de inglés: el colegio 📚 #shorts → https://youtube.com/shorts/oGWj5Us5W2E (público el 2026-12-28T12:00:00.000Z UTC)
 - Aprende herramientas en inglés jugando 🇺🇸 #shorts → https://youtube.com/shorts/XtOPPknYmXw (público el 2026-12-28T15:00:00.000Z UTC)
 - Adivina la sombra y dilo en inglés 🇺🇸 #shorts → https://youtube.com/shorts/-Z_UaxOiJyw (público el 2026-12-28T18:00:00.000Z UTC)
+
+### 2026-12-28 19:41 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/canal-stickman/actions/runs/52366296719)
+- 5 palabras de el médico en inglés en 30 segundos ⏱️ #shorts → https://youtube.com/shorts/fENC029dFFY (público el 2026-12-28T21:00:00.000Z UTC)
+- ¿Aciertas estas 5 palabras en inglés? (lugares) 🇺🇸 #shorts → https://youtube.com/shorts/N27JAoiJudk (público el 2026-12-29T00:00:00.000Z UTC)
+- Aprende transportes en inglés jugando 🇺🇸 #shorts → https://youtube.com/shorts/_hMZY8jY2zU (público el 2026-12-29T03:00:00.000Z UTC)
+- Reto de sombras: deportes en inglés 👤 #shorts → https://youtube.com/shorts/-Np_C5UHAcM (público el 2026-12-29T12:00:00.000Z UTC)
+- ¿Sabes decir estas 5 cosas de la naturaleza en inglés? 🇺🇸 #shorts → https://youtube.com/shorts/jtMXeImjYWw (público el 2026-12-29T15:00:00.000Z UTC)
+- ¿Sabrías decir «tarta» en inglés? 🇺🇸 #shorts → https://youtube.com/shorts/gH9xcJtXM7Y (público el 2026-12-29T18:00:00.000Z UTC)
