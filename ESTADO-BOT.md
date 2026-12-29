@@ -212,3 +212,6 @@ Las palabras ya usadas están en `quiz/estado-bot.json` (no se repiten hasta que
 - ¿Qué es esta sombra? Dilo en inglés 🕵️ #shorts → https://youtube.com/shorts/ZPsBiYpq6Og (público el 2026-12-30T00:00:00.000Z UTC)
 - ¿Sabes decir estos 5 medios de transporte en inglés? 🇺🇸 #shorts → https://youtube.com/shorts/tmdfYeCP5f0 (público el 2026-12-30T03:00:00.000Z UTC)
 - Vocabulario de el baño: ¿cuánto inglés sabes? 🧠 #shorts → https://youtube.com/shorts/wrFDcFBhsn8 (público el 2026-12-30T12:00:00.000Z UTC)
+
+### 2026-12-29 16:48 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/canal-stickman/actions/runs/52565632919)
+- (nada subido)
