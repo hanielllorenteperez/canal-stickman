@@ -206,3 +206,9 @@ Las palabras ya usadas están en `quiz/estado-bot.json` (no se repiten hasta que
 - Reto de sombras: deportes en inglés 👤 #shorts → https://youtube.com/shorts/-Np_C5UHAcM (público el 2026-12-29T12:00:00.000Z UTC)
 - ¿Sabes decir estas 5 cosas de la naturaleza en inglés? 🇺🇸 #shorts → https://youtube.com/shorts/jtMXeImjYWw (público el 2026-12-29T15:00:00.000Z UTC)
 - ¿Sabrías decir «tarta» en inglés? 🇺🇸 #shorts → https://youtube.com/shorts/gH9xcJtXM7Y (público el 2026-12-29T18:00:00.000Z UTC)
+
+### 2026-12-29 03:00 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/canal-stickman/actions/runs/52433726685)
+- ¿Cómo se dice «tomate» en inglés? 🤔 #shorts → https://youtube.com/shorts/uovj37SxwTs (público el 2026-12-29T21:00:00.000Z UTC)
+- ¿Qué es esta sombra? Dilo en inglés 🕵️ #shorts → https://youtube.com/shorts/ZPsBiYpq6Og (público el 2026-12-30T00:00:00.000Z UTC)
+- ¿Sabes decir estos 5 medios de transporte en inglés? 🇺🇸 #shorts → https://youtube.com/shorts/tmdfYeCP5f0 (público el 2026-12-30T03:00:00.000Z UTC)
+- Vocabulario de el baño: ¿cuánto inglés sabes? 🧠 #shorts → https://youtube.com/shorts/wrFDcFBhsn8 (público el 2026-12-30T12:00:00.000Z UTC)
