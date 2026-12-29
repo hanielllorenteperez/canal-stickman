@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-29T08:10:00Z",
+ "leido": "2026-12-29T17:31:49Z",
  "canal": {
   "nombre": "¿Lo sabes en Inglés?",
   "suscriptores": 29,
   "suscriptores_ocultos": false,
-  "vistas": 18035,
-  "videos": 119
+  "vistas": 18214,
+  "videos": 121
  },
  "videos": {
   "MAaKrB05TG8": {
@@ -131,7 +131,7 @@
   "dRC2sGWy2vg": {
    "titulo": "¿Cómo se dice «ventana» en inglés? 🤔 Quiz de la casa #shorts",
    "visible": "public",
-   "vistas": 22,
+   "vistas": 23,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -286,7 +286,7 @@
   "ySAYjTp6GFo": {
    "titulo": "Antes de que acabe el reloj: «patinete» en inglés ⏳ #shorts",
    "visible": "public",
-   "vistas": 309,
+   "vistas": 310,
    "likes": 2,
    "comentarios": 0,
    "ultimos": []
@@ -726,7 +726,7 @@
   "TEDSmZjkcVI": {
    "titulo": "5 palabras de animales salvajes en inglés en 30 segundos ⏱️ #shorts",
    "visible": "public",
-   "vistas": 186,
+   "vistas": 187,
    "likes": 4,
    "comentarios": 0,
    "ultimos": []
@@ -944,7 +944,7 @@
   "DzZZf7K096s": {
    "titulo": "¿Cómo se dice «abrigo» en inglés? 🤔 #shorts",
    "visible": "public",
-   "vistas": 18,
+   "vistas": 19,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -960,7 +960,7 @@
   "tTqvFvvYrN4": {
    "titulo": "5 palabras de la granja en inglés en 30 segundos ⏱️ #shorts",
    "visible": "public",
-   "vistas": 47,
+   "vistas": 48,
    "likes": 2,
    "comentarios": 0,
    "ultimos": []
@@ -984,7 +984,7 @@
   "oGWj5Us5W2E": {
    "titulo": "Mini clase de inglés: el colegio 📚 #shorts",
    "visible": "public",
-   "vistas": 33,
+   "vistas": 36,
    "likes": 3,
    "comentarios": 0,
    "ultimos": []
@@ -992,7 +992,7 @@
   "XtOPPknYmXw": {
    "titulo": "Aprende herramientas en inglés jugando 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 34,
+   "vistas": 37,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -1000,7 +1000,7 @@
   "-Z_UaxOiJyw": {
    "titulo": "Adivina la sombra y dilo en inglés 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 30,
+   "vistas": 33,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -1008,7 +1008,7 @@
   "fENC029dFFY": {
    "titulo": "5 palabras de el médico en inglés en 30 segundos ⏱️ #shorts",
    "visible": "public",
-   "vistas": 25,
+   "vistas": 41,
    "likes": 2,
    "comentarios": 0,
    "ultimos": []
@@ -1016,7 +1016,7 @@
   "N27JAoiJudk": {
    "titulo": "¿Aciertas estas 5 palabras en inglés? (lugares) 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 25,
+   "vistas": 28,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -1024,14 +1024,14 @@
   "_hMZY8jY2zU": {
    "titulo": "Aprende transportes en inglés jugando 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 6,
+   "vistas": 14,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
   },
   "-Np_C5UHAcM": {
    "titulo": "Reto de sombras: deportes en inglés 👤 #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
@@ -1039,7 +1039,7 @@
   },
   "jtMXeImjYWw": {
    "titulo": "¿Sabes decir estas 5 cosas de la naturaleza en inglés? 🇺🇸 #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
