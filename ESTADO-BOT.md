@@ -218,3 +218,7 @@ Las palabras ya usadas están en `quiz/estado-bot.json` (no se repiten hasta que
 
 ### 2026-12-29 18:25 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/canal-stickman/actions/runs/52584143106)
 - (nada subido)
+
+### 2026-12-29 21:34 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/canal-stickman/actions/runs/52617495938)
+- Aprende la naturaleza en inglés jugando 🇺🇸 #shorts → https://youtube.com/shorts/nkzcSi2Tryo (público el 2026-12-30T15:00:00.000Z UTC)
+- Reto de sombras: el médico en inglés 👤 #shorts → https://youtube.com/shorts/560NJ6QrOqM (público el 2026-12-30T18:00:00.000Z UTC)
