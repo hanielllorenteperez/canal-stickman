@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-30T00:25:42Z",
+ "leido": "2026-12-30T07:13:38Z",
  "canal": {
   "nombre": "¿Lo sabes en Inglés?",
   "suscriptores": 30,
   "suscriptores_ocultos": false,
-  "vistas": 18214,
-  "videos": 124
+  "vistas": 18289,
+  "videos": 125
  },
  "videos": {
   "MAaKrB05TG8": {
@@ -115,7 +115,7 @@
   "JmIFL6s_ghs": {
    "titulo": "¿Sabes decir estos 5 animales del mar en inglés? 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 14,
+   "vistas": 15,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -155,7 +155,7 @@
   "GVO---BJS6c": {
    "titulo": "¿Sabes decir estos 5 bichos en inglés? 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 10,
+   "vistas": 11,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -442,7 +442,7 @@
   "P4k6H7tLsmg": {
    "titulo": "¿Cómo se dice «gallo» en inglés? 🤔 #shorts",
    "visible": "public",
-   "vistas": 851,
+   "vistas": 852,
    "likes": 13,
    "comentarios": 2,
    "ultimos": [
@@ -534,7 +534,7 @@
   "nrDEyNAWwAA": {
    "titulo": "Aprende el baño en inglés jugando 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 181,
+   "vistas": 182,
    "likes": 4,
    "comentarios": 0,
    "ultimos": []
@@ -598,7 +598,7 @@
   "k2-bxkYi-oE": {
    "titulo": "¿Sabes decir estas 5 verduras en inglés? 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 909,
+   "vistas": 911,
    "likes": 7,
    "comentarios": 0,
    "ultimos": []
@@ -742,7 +742,7 @@
   "Mxl6MkA-4nw": {
    "titulo": "¿Sabes decir estos 5 bichos en inglés? 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 76,
+   "vistas": 77,
    "likes": 4,
    "comentarios": 0,
    "ultimos": []
@@ -960,7 +960,7 @@
   "tTqvFvvYrN4": {
    "titulo": "5 palabras de la granja en inglés en 30 segundos ⏱️ #shorts",
    "visible": "public",
-   "vistas": 48,
+   "vistas": 49,
    "likes": 2,
    "comentarios": 0,
    "ultimos": []
@@ -984,7 +984,7 @@
   "oGWj5Us5W2E": {
    "titulo": "Mini clase de inglés: el colegio 📚 #shorts",
    "visible": "public",
-   "vistas": 39,
+   "vistas": 40,
    "likes": 4,
    "comentarios": 0,
    "ultimos": []
@@ -992,7 +992,7 @@
   "XtOPPknYmXw": {
    "titulo": "Aprende herramientas en inglés jugando 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 39,
+   "vistas": 42,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -1008,7 +1008,7 @@
   "fENC029dFFY": {
    "titulo": "5 palabras de el médico en inglés en 30 segundos ⏱️ #shorts",
    "visible": "public",
-   "vistas": 49,
+   "vistas": 57,
    "likes": 2,
    "comentarios": 0,
    "ultimos": []
@@ -1024,7 +1024,7 @@
   "_hMZY8jY2zU": {
    "titulo": "Aprende transportes en inglés jugando 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 17,
+   "vistas": 22,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1048,7 +1048,7 @@
   "gH9xcJtXM7Y": {
    "titulo": "¿Sabrías decir «tarta» en inglés? 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 32,
+   "vistas": 43,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -1056,7 +1056,7 @@
   "uovj37SxwTs": {
    "titulo": "¿Cómo se dice «tomate» en inglés? 🤔 #shorts",
    "visible": "public",
-   "vistas": 28,
+   "vistas": 65,
    "likes": 2,
    "comentarios": 0,
    "ultimos": []
@@ -1071,8 +1071,8 @@
   },
   "tmdfYeCP5f0": {
    "titulo": "¿Sabes decir estos 5 medios de transporte en inglés? 🇺🇸 #shorts",
-   "visible": "private",
-   "vistas": 0,
+   "visible": "public",
+   "vistas": 7,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1095,6 +1095,54 @@
   },
   "560NJ6QrOqM": {
    "titulo": "Reto de sombras: el médico en inglés 👤 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "0oCeNqWlmrM": {
+   "titulo": "¿Cómo se dice «pulpo» en inglés? 🤔 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "_l0QBooJheE": {
+   "titulo": "Mini clase de inglés: comida 📚 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "HE7epdtwy48": {
+   "titulo": "¿Cómo se dice «castillo» en inglés? 🤔 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "eASex8dWUqM": {
+   "titulo": "Reto de sombras: juegos y fiestas en inglés 👤 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "UrcCpyHsVoo": {
+   "titulo": "¿Sabes decir estas 5 cosas de casa en inglés? 🇺🇸 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "3DNbapO3h-s": {
+   "titulo": "¿Sabrías decir «sandía» en inglés? 🇺🇸 #shorts",
    "visible": "private",
    "vistas": 0,
    "likes": 0,
