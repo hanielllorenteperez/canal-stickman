@@ -222,3 +222,11 @@ Las palabras ya usadas están en `quiz/estado-bot.json` (no se repiten hasta que
 ### 2026-12-29 21:34 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/canal-stickman/actions/runs/52617495938)
 - Aprende la naturaleza en inglés jugando 🇺🇸 #shorts → https://youtube.com/shorts/nkzcSi2Tryo (público el 2026-12-30T15:00:00.000Z UTC)
 - Reto de sombras: el médico en inglés 👤 #shorts → https://youtube.com/shorts/560NJ6QrOqM (público el 2026-12-30T18:00:00.000Z UTC)
+
+### 2026-12-30 01:09 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/canal-stickman/actions/runs/52649320534)
+- ¿Cómo se dice «pulpo» en inglés? 🤔 #shorts → https://youtube.com/shorts/0oCeNqWlmrM (público el 2026-12-30T21:00:00.000Z UTC)
+- Mini clase de inglés: comida 📚 #shorts → https://youtube.com/shorts/_l0QBooJheE (público el 2026-12-31T00:00:00.000Z UTC)
+- ¿Cómo se dice «castillo» en inglés? 🤔 #shorts → https://youtube.com/shorts/HE7epdtwy48 (público el 2026-12-31T03:00:00.000Z UTC)
+- Reto de sombras: juegos y fiestas en inglés 👤 #shorts → https://youtube.com/shorts/eASex8dWUqM (público el 2026-12-31T12:00:00.000Z UTC)
+- ¿Sabes decir estas 5 cosas de casa en inglés? 🇺🇸 #shorts → https://youtube.com/shorts/UrcCpyHsVoo (público el 2026-12-31T15:00:00.000Z UTC)
+- ¿Sabrías decir «sandía» en inglés? 🇺🇸 #shorts → https://youtube.com/shorts/3DNbapO3h-s (público el 2026-12-31T18:00:00.000Z UTC)
