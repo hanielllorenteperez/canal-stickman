@@ -230,3 +230,11 @@ Las palabras ya usadas están en `quiz/estado-bot.json` (no se repiten hasta que
 - Reto de sombras: juegos y fiestas en inglés 👤 #shorts → https://youtube.com/shorts/eASex8dWUqM (público el 2026-12-31T12:00:00.000Z UTC)
 - ¿Sabes decir estas 5 cosas de casa en inglés? 🇺🇸 #shorts → https://youtube.com/shorts/UrcCpyHsVoo (público el 2026-12-31T15:00:00.000Z UTC)
 - ¿Sabrías decir «sandía» en inglés? 🇺🇸 #shorts → https://youtube.com/shorts/3DNbapO3h-s (público el 2026-12-31T18:00:00.000Z UTC)
+
+### 2026-12-31 00:48 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/canal-stickman/actions/runs/52871042671)
+- ¿Cómo se dice «ola» en inglés? 🤔 #shorts → https://youtube.com/shorts/aAv-nKbt62I (público el 2026-12-31T21:00:00.000Z UTC)
+- Reto de sombras: ropa en inglés 👤 #shorts → https://youtube.com/shorts/_T7DUAskiEA (público el 2027-01-01T00:00:00.000Z UTC)
+- Mini clase de inglés: transportes 📚 #shorts → https://youtube.com/shorts/tkGM84ljRQE (público el 2027-01-01T03:00:00.000Z UTC)
+- 5 palabras de verduras en inglés en 30 segundos ⏱️ #shorts → https://youtube.com/shorts/pdtdvWbR7T4 (público el 2027-01-01T12:00:00.000Z UTC)
+- 5 palabras de frutas en inglés en 30 segundos ⏱️ #shorts → https://youtube.com/shorts/JOpZaeeDnqo (público el 2027-01-01T15:00:00.000Z UTC)
+- Reto de sombras: lugares en inglés 👤 #shorts → https://youtube.com/shorts/bxWIG5uyfxA (público el 2027-01-01T18:00:00.000Z UTC)
