@@ -238,3 +238,11 @@ Las palabras ya usadas están en `quiz/estado-bot.json` (no se repiten hasta que
 - 5 palabras de verduras en inglés en 30 segundos ⏱️ #shorts → https://youtube.com/shorts/pdtdvWbR7T4 (público el 2027-01-01T12:00:00.000Z UTC)
 - 5 palabras de frutas en inglés en 30 segundos ⏱️ #shorts → https://youtube.com/shorts/JOpZaeeDnqo (público el 2027-01-01T15:00:00.000Z UTC)
 - Reto de sombras: lugares en inglés 👤 #shorts → https://youtube.com/shorts/bxWIG5uyfxA (público el 2027-01-01T18:00:00.000Z UTC)
+
+### 2027-01-01 01:04 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/canal-stickman/actions/runs/53064727682)
+- 5 palabras de la naturaleza en inglés en 30 segundos ⏱️ #shorts → https://youtube.com/shorts/zN_3Zorj4jo (público el 2027-01-01T21:00:00.000Z UTC)
+- ¿Sabrías decir «nota musical» en inglés? 🇺🇸 #shorts → https://youtube.com/shorts/G_yLgQ80Go8 (público el 2027-01-02T00:00:00.000Z UTC)
+- ¿Sabes decir estas 5 cosas del médico en inglés? 🇺🇸 #shorts → https://youtube.com/shorts/1T0-QuyRcvc (público el 2027-01-02T03:00:00.000Z UTC)
+- Reto de sombras: animales salvajes en inglés 👤 #shorts → https://youtube.com/shorts/ubhzl5jwfhM (público el 2027-01-02T12:00:00.000Z UTC)
+- Vocabulario de el cuerpo: ¿cuánto inglés sabes? 🧠 #shorts → https://youtube.com/shorts/cTTk7l3TAoA (público el 2027-01-02T15:00:00.000Z UTC)
+- Quiz de inglés: el mar 🇺🇸 ¿Aciertas las 5? #shorts → https://youtube.com/shorts/vAuKvKvPjXc (público el 2027-01-02T18:00:00.000Z UTC)
