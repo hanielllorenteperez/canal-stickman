@@ -1,11 +1,11 @@
 {
- "leido": "2027-01-01T18:06:59Z",
+ "leido": "2027-01-02T00:07:15Z",
  "canal": {
   "nombre": "¿Lo sabes en Inglés?",
   "suscriptores": 30,
   "suscriptores_ocultos": false,
   "vistas": 18927,
-  "videos": 140
+  "videos": 142
  },
  "videos": {
   "MAaKrB05TG8": {
@@ -187,7 +187,7 @@
   "K7y-Lp1GsyE": {
    "titulo": "¿Sabes decir estos 5 lugares en inglés? 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 10,
+   "vistas": 11,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -460,7 +460,7 @@
   "9yZ7d5IQJZM": {
    "titulo": "¿Cómo se dice «piñata» en inglés? 🤔 #shorts",
    "visible": "public",
-   "vistas": 395,
+   "vistas": 396,
    "likes": 2,
    "comentarios": 0,
    "ultimos": []
@@ -534,7 +534,7 @@
   "nrDEyNAWwAA": {
    "titulo": "Aprende el baño en inglés jugando 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 182,
+   "vistas": 181,
    "likes": 4,
    "comentarios": 0,
    "ultimos": []
@@ -1056,7 +1056,7 @@
   "uovj37SxwTs": {
    "titulo": "¿Cómo se dice «tomate» en inglés? 🤔 #shorts",
    "visible": "public",
-   "vistas": 113,
+   "vistas": 112,
    "likes": 2,
    "comentarios": 0,
    "ultimos": []
@@ -1136,7 +1136,7 @@
   "UrcCpyHsVoo": {
    "titulo": "¿Sabes decir estas 5 cosas de casa en inglés? 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 63,
+   "vistas": 68,
    "likes": 4,
    "comentarios": 0,
    "ultimos": []
@@ -1144,7 +1144,7 @@
   "3DNbapO3h-s": {
    "titulo": "¿Sabrías decir «sandía» en inglés? 🇺🇸 #shorts",
    "visible": "public",
-   "vistas": 31,
+   "vistas": 38,
    "likes": 2,
    "comentarios": 0,
    "ultimos": []
@@ -1152,7 +1152,7 @@
   "aAv-nKbt62I": {
    "titulo": "¿Cómo se dice «ola» en inglés? 🤔 #shorts",
    "visible": "public",
-   "vistas": 81,
+   "vistas": 91,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -1160,7 +1160,7 @@
   "_T7DUAskiEA": {
    "titulo": "Reto de sombras: ropa en inglés 👤 #shorts",
    "visible": "public",
-   "vistas": 15,
+   "vistas": 18,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -1168,7 +1168,7 @@
   "tkGM84ljRQE": {
    "titulo": "Mini clase de inglés: transportes 📚 #shorts",
    "visible": "public",
-   "vistas": 0,
+   "vistas": 1,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1176,7 +1176,7 @@
   "pdtdvWbR7T4": {
    "titulo": "5 palabras de verduras en inglés en 30 segundos ⏱️ #shorts",
    "visible": "public",
-   "vistas": 32,
+   "vistas": 46,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1199,7 +1199,7 @@
   },
   "zN_3Zorj4jo": {
    "titulo": "5 palabras de la naturaleza en inglés en 30 segundos ⏱️ #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
@@ -1207,7 +1207,7 @@
   },
   "G_yLgQ80Go8": {
    "titulo": "¿Sabrías decir «nota musical» en inglés? 🇺🇸 #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
